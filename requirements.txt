@@ -1,0 +1,4 @@
+requests>=2.31
+xmltodict>=0.13
+openai>=1.66
+python-dotenv>=1.0

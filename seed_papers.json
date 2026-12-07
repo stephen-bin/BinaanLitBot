@@ -1,0 +1,27 @@
+{
+  "_note": "Seed papers for the 'papers like these' stream (Semantic Scholar recommendations). Taken from the PDP reading list, refs 7 to 28. Add or remove entries freely. 'id' can be DOI:..., ARXIV:... or PMID:...; 'title' is used if the id is not found. Set \"use\": false to keep an entry but not seed with it. The LSTM and Transformer papers are switched off because they pull in general deep learning and language model papers.",
+  "seeds": [
+    {"ref": 7,  "theme": "R1", "id": "DOI:10.1093/gigascience/gix019", "title": "The need to approximate the use-case in clinical machine learning"},
+    {"ref": 8,  "theme": "R1", "id": "DOI:10.1016/j.patter.2023.100804", "title": "Leakage and the reproducibility crisis in machine-learning-based science"},
+    {"ref": 9,  "theme": "R1", "id": "DOI:10.1186/1471-2105-7-91", "title": "Bias in error estimation when using cross-validation for model selection"},
+    {"ref": 10, "theme": "R1", "title": "On over-fitting in model selection and subsequent selection bias in performance evaluation"},
+    {"ref": 11, "theme": "R1", "id": "DOI:10.1111/ecog.02881", "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure"},
+    {"ref": 12, "theme": "R1", "id": "DOI:10.1016/j.ins.2011.12.028", "title": "On the use of cross-validation for time series predictor evaluation"},
+    {"ref": 13, "theme": "R2", "id": "ARXIV:2207.08815", "title": "Why do tree-based models still outperform deep learning on typical tabular data?"},
+    {"ref": 14, "theme": "R2", "id": "DOI:10.1186/s12864-019-6413-7", "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation"},
+    {"ref": 15, "theme": "R3", "id": "DOI:10.1162/neco.1997.9.8.1735", "title": "Long short-term memory", "use": false},
+    {"ref": 16, "theme": "R3", "id": "ARXIV:1803.01271", "title": "An empirical evaluation of generic convolutional and recurrent networks for sequence modeling"},
+    {"ref": 17, "theme": "R3", "id": "ARXIV:1706.03762", "title": "Attention is all you need", "use": false},
+    {"ref": 18, "theme": "R3", "id": "ARXIV:1809.04356", "title": "Deep learning for time series classification: a review"},
+    {"ref": 19, "theme": "R3", "id": "ARXIV:2205.13504", "title": "Are Transformers effective for time series forecasting?"},
+    {"ref": 20, "theme": "R4", "id": "ARXIV:2403.07815", "title": "Chronos: learning the language of time series"},
+    {"ref": 21, "theme": "R4", "id": "ARXIV:2402.03885", "title": "MOMENT: a family of open time-series foundation models"},
+    {"ref": 22, "theme": "R5", "id": "DOI:10.1177/0748730417728663", "title": "Guidelines for genome-scale analysis of biological rhythms"},
+    {"ref": 23, "theme": "R5", "id": "DOI:10.1093/nar/gkw030", "title": "ZeitZeiger: supervised learning for high-dimensional data from an oscillatory system"},
+    {"ref": 24, "theme": "R5", "id": "DOI:10.1073/pnas.1800314115", "title": "Universal method for robust detection of circadian state from gene expression"},
+    {"ref": 25, "theme": "R5", "id": "DOI:10.1007/s11306-006-0037-z", "title": "Statistical strategies for avoiding false discoveries in metabolomics and related experiments"},
+    {"ref": 26, "theme": "R5", "id": "DOI:10.1073/pnas.1118726109", "title": "The human circadian metabolome"},
+    {"ref": 27, "theme": "R5", "id": "DOI:10.1073/pnas.1801183115", "title": "Separation of circadian- and behavior-driven metabolite rhythms in humans provides a window on peripheral oscillators and metabolism"},
+    {"ref": 28, "theme": "R5", "id": "DOI:10.1136/bmj-2023-078378", "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods"}
+  ]
+}
