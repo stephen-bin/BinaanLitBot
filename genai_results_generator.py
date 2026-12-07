@@ -13,7 +13,12 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 load_dotenv()
-client = OpenAI(base_url=os.environ.get("LITBOT_BASE_URL", "https://elm.edina.ac.uk/api/v1"))
+# A 3 minute timeout per call, so a stuck request fails and is retried instead of hanging.
+client = OpenAI(
+    base_url=os.environ.get("LITBOT_BASE_URL", "https://elm.edina.ac.uk/api/v1"),
+    timeout=180,
+    max_retries=1,
+)
 MODEL = os.environ.get("LITBOT_MODEL", "gpt-5.5")
 
 FETCHED_FILE = "todays_fetched_papers.txt"
@@ -122,7 +127,7 @@ def score_batch(blocks):
             response = client.responses.create(model=MODEL, input=prompt)
             return parse_json(response.output_text).get("papers", [])
         except Exception as exc:  # network error, bad JSON, rate limit
-            print(f"Batch failed (attempt {attempt + 1}): {exc!r}")
+            print(f"Batch failed (attempt {attempt + 1}): {exc!r}", flush=True)
             time.sleep(10)
     print("Skipping this batch; these papers will be fetched again on the next run.")
     return []
@@ -157,6 +162,14 @@ def clean_paper(paper):
     }
 
 
+def normalise(title):
+    return " ".join((title or "").lower().split())
+
+
+def block_title(block):
+    return normalise(block.split("\n", 1)[0].replace("Title:", "", 1))
+
+
 def main():
     if os.path.exists(FETCHED_FILE):
         with open(FETCHED_FILE, "r", encoding="utf-8") as file:
@@ -164,22 +177,29 @@ def main():
     else:
         blocks = []
 
-    new_papers = []
-    for i in range(0, len(blocks), BATCH_SIZE):
-        batch = blocks[i:i + BATCH_SIZE]
-        print(f"Scoring papers {i + 1} to {i + len(batch)} of {len(blocks)}")
-        new_papers.extend(clean_paper(p) for p in score_batch(batch) if p.get("title"))
-
     if not os.path.exists(TODAYS_PAPERS) or os.path.getsize(TODAYS_PAPERS) == 0:
         data = {"papers": []}
     else:
         with open(TODAYS_PAPERS, "r", encoding="utf-8") as file:
             data = json.load(file)
 
-    data["papers"].extend(new_papers)
+    # Skip papers already scored, so an interrupted run can be restarted without paying twice.
+    done = {normalise(p.get("title")) for p in data["papers"]}
+    blocks = [b for b in blocks if block_title(b) not in done]
 
-    with open(TODAYS_PAPERS, "w", encoding="utf-8") as file:
-        json.dump(data, file, indent=4)
+    new_papers = []
+    for i in range(0, len(blocks), BATCH_SIZE):
+        batch = blocks[i:i + BATCH_SIZE]
+        print(f"Scoring papers {i + 1} to {i + len(batch)} of {len(blocks)}", flush=True)
+        started = time.time()
+        scored = [clean_paper(p) for p in score_batch(batch) if p.get("title")]
+        new_papers.extend(scored)
+        data["papers"].extend(scored)
+
+        # Save after every batch, so progress is never lost.
+        with open(TODAYS_PAPERS, "w", encoding="utf-8") as file:
+            json.dump(data, file, indent=4)
+        print(f"  {len(scored)} scored in {time.time() - started:.0f}s", flush=True)
 
     kept = sum(not p["filtered"] for p in new_papers)
     print(f"Scored {len(new_papers)} papers, {kept} passed the filter.")
