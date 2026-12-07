@@ -50,7 +50,7 @@ Papers scoring under 5, or with no Arc, are moved to the "Filtered out" section.
 1. Install Python 3.11 or later, then `pip install -r requirements.txt`.
 2. Create a `.env` file in the project folder containing your ELM API key. It is gitignored and must never be committed:
    ```
-   OPENAI_API_KEY=your-elm-key-here
+   OPENAI_API_KEY=your-api-key-here
    ```
 3. Optional: get a free Semantic Scholar API key for higher rate limits and add `S2_API_KEY=...` to `.env`.
 
