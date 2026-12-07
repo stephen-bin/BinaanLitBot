@@ -4239,6 +4239,1646 @@
             "filtered": false,
             "reason": "The study provides a careful omics benchmark showing an autoencoder beating transformer pipelines under shared features, targets, metrics and cross-validation, useful as background on strong baselines versus deep models although not longitudinal.",
             "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "An FPGA-Based Spiking Neural Network for Spatiotemporal Pattern Learning and Classification",
+            "link": "https://arxiv.org/abs/2610.17463v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It presents a temporal neural-network approach evaluated on multivariate time-series classification datasets, but the focus is hardware-efficient SNN training rather than biomedical longitudinal modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "On Sleep-Wake Disorder Identification from Polysomnographic Representations",
+            "link": "https://arxiv.org/abs/2610.17451v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It compares self-supervised and supervised pretrained PSG foundation-model representations for sleep-wake and circadian disorder classification using whole-night physiological time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Moment-Based Anomaly Detection in High-Dimensional Mixed Data",
+            "link": "https://arxiv.org/abs/2610.16285v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it includes a multi-omics application, the method is general high-dimensional anomaly detection rather than longitudinal biomedical time-series, metabolomics processing, or rhythm analysis.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "ARO: Aligned Representation learning for multi-Omics data",
+            "link": "https://arxiv.org/abs/2610.06443v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It addresses missing and unpaired modalities in static cancer multi-omics representation learning, with no time-course, circadian, LC-MS processing, or repeated-measures evaluation component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "WIPSNet: Deep Learning for Paediatric Wheeze Detection from Overnight Impedance Pneumography",
+            "link": "https://arxiv.org/abs/2610.00398v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It develops and benchmarks a deep temporal model on a small repeated overnight physiological cohort, directly relevant to modelling and evaluating small biomedical time-series datasets.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Can Protein-Derived Knowledge Improve Pathology Foundation Models?",
+            "link": "https://arxiv.org/abs/2609.33178v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It concerns pathology foundation models guided by static proteomic profiles for cancer tasks, without longitudinal time series, metabolomics processing, circadian biology, or relevant validation methodology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Using Machine Learning to Investigate Predictors of Fasting Blood Glucose: Insights into Circadian Timing and Age Interactions",
+            "link": "https://arxiv.org/abs/2609.32386v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "It uses a leakage-resistant machine-learning pipeline with circadian interaction terms in a biomedical dataset, but the data are static NHANES predictors rather than repeated-measures omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "SOTER: A Generative Time-Series Foundation Model for Wearable Human Physiological Signals",
+            "link": "https://arxiv.org/abs/2609.16804v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It introduces a pretrained foundation model for irregular, noisy, multichannel wearable physiological time series with forecasting, classification, and imputation evaluations.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "LatentVerse: A Framework for Understanding Shared and Modality-Specific Information in Multimodal Latent Representations",
+            "link": "https://arxiv.org/abs/2609.12364v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It provides general diagnostics for multimodal latent representations in biomedicine but does not target longitudinal biomedical time series, circadian omics, or LC-MS metabolomics workflows.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Maximizing the magnitude of Strictly Standardized Mean Difference of a Linear Combination",
+            "link": "https://arxiv.org/abs/2609.11981v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It proposes an interpretable multivariable effect-size and biomarker scoring framework applicable to metabolomics and paired designs, but it is not specific to longitudinal or circadian data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "TSPFN: A Temporal Tabular Foundation Model for Physiological Time Series Classification",
+            "link": "https://arxiv.org/abs/2608.31013v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It develops a time-series foundation model for low- to medium-data physiological classification and benchmarks it against tabular and deep temporal baselines.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Curriculum-Aware Interpolate-then-Refine: Learned Physiological Time-Series Imputation under Realistic Missingness",
+            "link": "https://arxiv.org/abs/2608.21207v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It proposes and carefully evaluates a GRU-Transformer imputation framework for physiological time series under realistic missingness mechanisms, including continuous glucose data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The Trade-off Between Covariate Dependence and Latent Structure in Representation Learning",
+            "link": "https://arxiv.org/abs/2608.16245v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It studies supervised disentangled representation learning with multi-omics examples, but it lacks longitudinal, rhythm, LC-MS processing, or biomedical time-series evaluation relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "DoGMA: A Central-Dogma-Guided Foundation Model for Multi-Omics Alignment and Multi-Task Learning in Oncology",
+            "link": "https://arxiv.org/abs/2608.08148v2",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It is a static pan-cancer multi-omics foundation model with biologically directed attention, not a method for time-resolved metabolomics, circadian analysis, or longitudinal evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "bioMoR: Biology-Guided Mixture-of-Recursions for Effective Genomic Learning",
+            "link": "https://arxiv.org/abs/2608.06727v2",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It benchmarks biologically structured Transformer-style models for high-dimensional omics classification with balanced accuracy, but the tasks are static genomic benchmarks rather than longitudinal cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Neonatal Hypoxic-ischaemic Encephalopathy Classification from the EEG and HRV Signals Using a Conformer based Masked Autoencoder",
+            "link": "https://arxiv.org/abs/2607.23554v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It uses self-supervised Conformer masked autoencoders for EEG and HRV time-series representation learning and transfer to biomedical classification tasks.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Interior interpretability with attention rollout: contraction and propagation profiles in Transformers",
+            "link": "https://arxiv.org/abs/2607.22367v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It includes Transformer interpretability experiments on metabolomic age prediction, but the setting is not longitudinal, circadian, LC-MS processing, or directly about robust small-cohort evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Structured Gaussian Processes for Uncertainty-Aware Classification of High-Dimensional, Small-Sampled Omics Data",
+            "link": "https://arxiv.org/abs/2607.02103v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It targets high-dimensional small-sample omics classification with class imbalance handling, calibrated uncertainty, and conventional probabilistic baselines relevant to small biomedical cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem",
+            "link": "https://arxiv.org/abs/2606.29161v2",
+            "relevance_score": 5,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "It improves MS/MS spectrum prediction from molecular structures, which is useful for metabolite annotation but not specifically about LC-IM-MS time-course processing or QC.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Probing, Fusion, and Trustworthiness: A Systematic Evaluation of Foundation Model Representations for Multimodal Cancer Analysis",
+            "link": "https://arxiv.org/abs/2606.17115v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It evaluates biomedical foundation-model representations, fusion baselines, distribution shift, and conformal uncertainty, but the data are static pathology-transcriptomics cancer cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Informative Missingness to Generate Irregular Clinical Time Series",
+            "link": "https://arxiv.org/abs/2606.17106v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It models irregular clinical laboratory time series and observation indicators jointly with diffusion, making it relevant background for missingness in biomedical longitudinal data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "OCOO-T : A Simple and Scalable Virtual Cell Model for Transcriptional Perturbation Response Prediction",
+            "link": "https://arxiv.org/abs/2606.12838v2",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It predicts static single-cell transcriptional perturbation responses using Transformer-based denoising, with no circadian, metabolomics time-course, or longitudinal biomedical evaluation focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The Challenge of Cell Segmentation in Spatially Resolved Transcriptomics",
+            "link": "https://arxiv.org/abs/2606.09675v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It reviews cell segmentation challenges in spatial transcriptomics, which is outside rhythm detection, mood-disorder biology, LC-MS metabolomics processing, and longitudinal time-series ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Integrating gene regulatory priors into Transformer attention with scTransformer for interpretable scRNA-seq analysis",
+            "link": "https://arxiv.org/abs/2606.09558v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It incorporates gene regulatory priors into Transformer attention for static single-cell RNA-seq classification, without longitudinal, circadian, metabolomics, or repeated-measures relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A spectral audit framework reveals task-dependent aperiodic reliance across EEG and ECG deep learning",
+            "link": "https://arxiv.org/abs/2606.08583v2",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It provides an evaluation framework for deep learning on physiological time series, testing spectral confounds across EEG, ECG, multiple architectures, and foundation models.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Single-Cell Cross-Modal Transfer by Adversarial Fine-Tuning of Foundation Models",
+            "link": "https://arxiv.org/abs/2606.07676v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a single-cell and spatial transcriptomics cross-modal foundation-model method with no circadian, metabolomics, LC-MS processing, or longitudinal time-series evaluation component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "RePercENT: Scaling Disentangled Representation Learning Beyond Two Modalities",
+            "link": "https://arxiv.org/abs/2606.05109v2",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper proposes general multimodal disentangled representation learning across modalities including omics, but it is not about biomedical time series, circadian analysis, metabolomics processing, or mood disorders.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The Language of Elution: Autoregressive Prediction of the Next Feature in Untargeted LC-HRMS Lipidomics",
+            "link": "https://arxiv.org/abs/2606.05225v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "It develops LSTM and Transformer models for predicting chromatographic elution order in untargeted LC-HRMS lipidomics, directly relevant to LC-MS feature annotation and acquisition though not specifically time-course metabolomics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Development of a scalable polystore architecture for medical big data and an evaluation benchmark based on real-world clinical use cases",
+            "link": "https://doi.org/10.7717/peerj-cs.4183",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a medical big-data storage and query architecture benchmark, not a method for rhythm analysis, LC-MS metabolomics processing, mood-disorder biology, or longitudinal ML modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "TimePatch-SSL: Contrastive Self-Supervised Learning with Hierarchical Time-Patch Transformers for Multimodal Stress Detection",
+            "link": "https://doi.org/10.3390/s26237654",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It evaluates self-supervised Transformer-style models for multimodal physiological time-series stress detection under subject-independent and cross-dataset protocols, making it relevant to temporal biomedical ML evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST.",
+            "link": "https://doi.org/10.1016/j.cels.2026.101786",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "PAST is a histopathology and single-cell transcriptomics foundation model for spatial oncology, without time-series, circadian, LC-MS metabolomics, or mood-disorder relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Computational drug discovery for acute kidney injury: An integrated omics-to-therapeutics pipeline targeting purinergic signaling.",
+            "link": "https://doi.org/10.1016/j.drudis.2026.104867",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a review of omics-driven drug discovery for acute kidney injury and purinergic signalling, with no circadian, LC-MS metabolomics processing, longitudinal ML, or mood-disorder focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "ERA26-RES-2681 Machine learning-based real-time hyperkalemia risk stratification: a comprehensive LSTM model integrating clinical time-series data",
+            "link": "https://doi.org/10.1093/ndt/gfag160.237",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It applies an LSTM with attention to heterogeneous hospital clinical time-series for dynamic hyperkalemia prediction, useful as biomedical temporal ML background but far from metabolomics or circadian data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A collection of human single-cell transcriptomic datasets with hierarchical cell annotations for foundational models",
+            "link": "https://doi.org/10.1038/s41597-026-08961-y",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This dataset resource supports single-cell foundation models and cell-type annotation, but lacks circadian, metabolomics, LC-MS processing, or longitudinal time-series content.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "1868P A pretrained multi-omic AI foundation model identifies eight prognostically distinct breast cancer subgroups in METABRIC",
+            "link": "https://doi.org/10.1016/j.annonc.2026.08.2160",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and only a title indicating static multi-omic cancer subgrouping, it has no clear relevance to circadian metabolomics, LC-MS processing, mood disorders, or longitudinal ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "350P A self-supervised multi-omic AI foundation model recovers prognostic subgroups across seven independent Solid tumour cohorts",
+            "link": "https://doi.org/10.1016/j.annonc.2026.08.444",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and only a title describing static multi-omic tumour subgrouping, it lacks evidence of relevance to the specified rhythm, metabolomics-processing, mood-disorder, or longitudinal time-series arcs.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Artificial intelligence-driven integration of tissue and circulating biomarkers in precision medicine: From histopathology to molecular signatures",
+            "link": "https://doi.org/10.25259/jhsr_61_2026",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review discusses multimodal AI integration of histopathology, liquid biopsy, and omics with validation limitations, but it is not focused on longitudinal time series, metabolomics processing, rhythms, or mood disorders.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "\u200bIntegrating imaging, omics, and clinical data in oncology: a critical review of multimodal artificial intelligence fusion strategies and translational challenges",
+            "link": "https://doi.org/10.3389/fonc.2026.1996779",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it notes small cohorts, external validation, and multimodal AI in oncology, the review is not about longitudinal biomedical time series, circadian modelling, metabolomics workflows, or severe mental illness.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Misidentified cell lines pervade public sequencing archives and can be stopped at deposition",
+            "link": "https://doi.org/10.64898/2026.11.27.769708",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It addresses quality control of public sequencing and foundation-model corpora through cell-line authentication, but not LC-MS metabolomics QC, time-course processing, or circadian biology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Next-generation proteomic platforms for hepatocellular carcinoma: bridging technology and clinical application",
+            "link": "https://doi.org/10.3389/fonc.2026.2026689",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad review of proteomic platforms and ML in hepatocellular carcinoma, with only generic mass-spectrometry and omics overlap and no time-course metabolomics or rhythm analysis.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Multi-Omics Integration for Accurate Blood Cancer Subtype Classification HemoNet-XL",
+            "link": "https://doi.org/10.18421/tem154-05",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "HemoNet-XL is a static graph-transformer multi-omics classifier for blood cancer subtypes, not a longitudinal time-series, circadian, metabolomics-processing, or mood-disorder study.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Chrono\u2010Therapeutics in Type 2 Diabetes: Translational Perspectives Using Continuous Glucose Monitoring for Integrated Optimization of Pharmacological, Nutritional, and Lifestyle Interventions",
+            "link": "https://doi.org/10.1096/fj.202603064R",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "The review connects circadian timing with dense within-person continuous glucose monitoring and proposes a chronotherapeutic algorithm, making it useful background for frequently sampled metabolic time-series analysis despite lacking omics ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Structure-Aware Synthetic Data Generation for Imbalanced Biological Machine Learning: A Review of Clustering-Guided Approaches",
+            "link": "https://doi.org/10.3390/mcb1010004",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It reviews synthetic oversampling and imbalance handling for high-dimensional biological ML, relevant to evaluation and modelling in small imbalanced biomedical datasets though not specific to longitudinal time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "System-Independent Retention Index Prediction via Multimodal Molecular Representation Learning.",
+            "link": "https://doi.org/10.1021/acs.analchem.6c05729",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "It presents a deep-learning retention-index prediction framework for untargeted metabolomics annotation and candidate filtering, directly relevant to LC-MS metabolite identification though not time-course-specific.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Pathway-Transformer: Integrating Transcript Variants and Biological Pathways for Cancer Phenotype Prediction.",
+            "link": "https://doi.org/10.1093/bioinformatics/btag864",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static transcript-variant and pathway-based Transformer model for cancer phenotype prediction, with no longitudinal time-series, circadian, metabolomics-processing, or mood-disorder component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Deciphering Molecular Language for Spectral Interpretation with a Foundation Model Pretrained on Repository-Wide Metabolomics Data",
+            "link": "https://doi.org/10.64898/2026.11.14.766667",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "UltraMS is a large dual-polarity MS/MS foundation model for molecular identification and spectral interpretation in untargeted metabolomics, highly relevant to annotation but not specifically to time-course LC-IM-MS processing.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Deep learning inference of plant GRNs at single-cell level: from cis-elements to spatially programmable promoters.",
+            "link": "https://doi.org/10.1093/jxb/erag592",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a plant single-cell gene-regulatory-network and deep-learning review with no transferable circadian rhythm method, human metabolomics, LC-MS processing, or longitudinal biomedical time-series focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "FiberTron enables regulatory variant effect prediction and testing from multi-omic long reads of a single sample",
+            "link": "https://doi.org/10.64898/2026.11.13.762587",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "FiberTron models single-sample long-read multi-omic regulatory activity and variant effects, but it is unrelated to circadian omics time courses, LC-MS metabolomics, mood disorders, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Statistical tests for bivariate spatial association across multi-omics data with disjoint coordinates",
+            "link": "https://doi.org/10.64898/2026.06.19.732250",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper develops spatial association tests for multi-omics including spatial metabolomics, but it concerns spatial rather than temporal structure and does not address LC-MS time-course processing or circadian rhythms.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "OS11.4.A The Pediatric Brain Tumor Galaxy: An integrated multimodal spatial omics and Digital Pathology dashboard for Diffuse Midline Glioma",
+            "link": "https://doi.org/10.1093/neuonc/noag245.066",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a spatial proteomics, spatial transcriptomics, and digital pathology dashboard for pediatric brain tumours, with no circadian, metabolomics time-course, LC-MS processing, or longitudinal ML focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Predicting Proteomics Data From Transcriptomics Data With MintOmics",
+            "link": "https://doi.org/10.21769/BioProtoc.5873",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This small-sample cross-omics transformer workflow explicitly partitions biological units to prevent leakage, which is useful background for BioTimeLab evaluation practice but is not longitudinal or circadian.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification.",
+            "link": "https://doi.org/10.1007/s12539-026-00887-8",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this appears to be a static cancer driver gene prediction model using attention and graph convolution, with no longitudinal time series, circadian biology, metabolomics processing, or mood-disorder focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Multicenter CT-Based Deep Learning for Preoperative Nodal Risk Stratification in Papillary Thyroid Carcinoma.",
+            "link": "https://doi.org/10.1177/10507256261502920",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is mainly CT-image deep learning for thyroid cancer risk stratification with exploratory omics context, not longitudinal biomedical time series or metabolomics/circadian methodology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Melatonin-mediated protection against emerging contaminant toxicity: circadian regulation and a proposed Chrono-Melatonin framework",
+            "link": "https://doi.org/10.1007/s10565-026-10334-5",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests a circadian-toxicology review around melatonin, but it lacks mood-disorder biology, omics rhythm analysis, or LC-MS processing relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Precious3GPT: multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery",
+            "link": "https://doi.org/10.18632/aging.206447",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it is a multimodal multi-omics transformer, it is aimed at aging and drug discovery rather than time-series modelling, circadian phase prediction, metabolomics processing, or mood disorders.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
+            "link": "https://doi.org/10.1016/j.cels.2026.101786",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This pathology foundation model links histology images with single-cell transcriptomics, but it is not a longitudinal time-series, circadian, metabolomics-processing, or psychiatric-biology paper.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Vaginal Microbiome Pharmacology Foundation Model for Microbiome-Based Drug Development and Reproductive Health Insights",
+            "link": "https://doi.org/10.1007/s12195-026-00932-y",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This microbiome pharmacology autoencoder uses vaginal multi-omics for drug-development predictions, with no circadian, LC-MS time-course, mood-disorder, or longitudinal time-series method focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Context Perception Attention Generative Adversarial Network With Large Foundation Models for Alzheimer's Disease Risk Prediction",
+            "link": "https://doi.org/10.1109/tmi.2026.3727077",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": true,
+            "reason": "It models temporal disease-progression patterns for biomedical risk prediction, but the application is Alzheimer's disease and not small repeated-measures metabolomics or circadian data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "System-Independent Retention Index Prediction via Multimodal Molecular Representation Learning",
+            "link": "https://doi.org/10.1021/acs.analchem.6c05729",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "This provides a deep-learning retention-index prediction method for improving metabolite annotation in untargeted LC-MS, directly relevant to metabolomics processing though not specific to longitudinal LC-IM-MS.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Early prediction of preeclampsia using multi-modal transformer models integrating clinical, multi-omics data",
+            "link": "https://doi.org/10.1093/bib/bbag658",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "This is a biomedical multi-omics transformer prediction study with external validation and targeted metabolomics, but it is a static pregnancy-risk application rather than longitudinal time-series modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Treatment Selection in Pancreatic Ductal Adenocarcinoma: A Conceptual Framework for Precision Therapy",
+            "link": "https://doi.org/10.3390/jpm16110580",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This narrative precision-oncology framework discusses AI, multi-omics, uncertainty, and causal treatment selection, but lacks concrete longitudinal biomedical time-series methods or metabolomics/circadian content.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Pathway-Transformer: Integrating Transcript Variants and Biological Pathways for Cancer Phenotype Prediction",
+            "link": "https://doi.org/10.1093/bioinformatics/btag864",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static cancer transcriptomics phenotype-prediction model using pathway-informed transformers, with no time-course, circadian, metabolomics-processing, or mood-disorder component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification",
+            "link": "https://doi.org/10.1007/s12539-026-00887-8",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This multi-omics attention and graph-convolution model predicts cancer driver genes from static omics and networks, which does not address longitudinal time series, circadian rhythms, LC-MS processing, or mood disorders.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "DNNGP-Pro: A multi-omics data integration platform for predictive modeling of complex traits and crop hybrid breeding",
+            "link": "https://doi.org/10.1016/j.molp.2026.11.006",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This crop-breeding multi-omics prediction platform is plant-focused and not about circadian rhythm detection, biomedical longitudinal ML, or LC-MS metabolomics processing.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Multicenter CT-Based Deep Learning for Preoperative Nodal Risk Stratification in Papillary Thyroid Carcinoma",
+            "link": "https://doi.org/10.1177/10507256261502920",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is primarily a multicenter CT deep-learning study for thyroid cancer with exploratory multi-omics analysis, not a longitudinal time-series or metabolomics/circadian methods paper.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "FedDeepRiskNet-Audit: Privacy and attack-aware federated learning for clinical time series analysis",
+            "link": "https://doi.org/10.1177/09287329261506175",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This evaluates a CNN-LSTM federated-learning framework on clinical time-series data, useful as temporal biomedical ML background but focused on privacy/security rather than small-cohort metabolomics evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "From Identification to Integration: Twenty-Five Years of Proteomics and Metabolomics through the Pages of the Journal of Proteome Research",
+            "link": "https://doi.org/10.1021/acs.jproteome.6c00542",
+            "relevance_score": 3,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": true,
+            "reason": "This broad perspective covers proteomics and metabolomics analytical and computational developments, but it does not provide a specific LC-MS processing, QC, or time-course workflow.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Protocol for Lab-Scale Production of &lt;sup&gt;13&lt;/sup&gt;C-Labeled Yeast Extract as Internal Standard for Metabolomics and Quantification of Intracellular Metabolites",
+            "link": "https://doi.org/10.1002/cpz1.70470",
+            "relevance_score": 6,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "This protocol describes isotope-labelled internal standards and LC-MS/GC-MS quantification steps that are relevant to metabolomics QC and artifact correction, though it is yeast-focused and not longitudinal LC-IM-MS.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Federated Learning for Early Cancer Detection: Opportunities, Challenges, and Future Directions",
+            "link": "https://doi.org/10.1158/1940-6207.capr-25-0480",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "This review discusses federated biomedical AI, generalization, external validation, and longitudinal extensions, but it is cancer-screening focused and not specifically repeated-measures time-series modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "FusionEP: Adaptive Cross-Modal Deep Fusion Network for Essential Protein Identification via Multi-Omics Integration and Contrastive Learning",
+            "link": "https://doi.org/10.3390/e28101117",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static multi-omics deep-learning model for essential-protein identification, without longitudinal biomedical time series, circadian rhythms, metabolomics processing, or psychiatric biology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Stomatal biology meets multimodal foundation model-driven AI",
+            "link": "https://doi.org/10.1016/j.tplants.2026.09.008",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This plant-focused review of stomatal phenotyping and multimodal foundation models is outside human biomedical time-series, metabolomics processing, and circadian mood-disorder biology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The predictive dermatome: a technical framework for spatial AI mapping of molecular skin aging",
+            "link": "https://doi.org/10.3389/fdgth.2026.1764342",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This conceptual spatial-AI framework integrates skin imaging and spatial omics for aging, but it is not a concrete longitudinal time-series or metabolomics/circadian analysis method.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comprehensive artificial intelligence-assisted mental health program for university students in China (CAMPUS): study protocol for a multi-center prospective cohort with planned embedded randomized intervention trials",
+            "link": "https://doi.org/10.3389/fpsyg.2026.1877887",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This mental-health cohort protocol includes planned physiological and exploratory multi-omics components, but it has no reported molecular circadian or metabolomic findings and is not focused on severe mental illness.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Proximal Causal Inference for Time Series from N-of-1Mobile Device Data",
+            "link": "https://arxiv.org/abs/2610.22647v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This develops causal-inference methods for intensive longitudinal N-of-1 mobile data and demonstrates them in bipolar patients, making it useful for BioTimeLab-style repeated-measures methodology despite not using omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Progress and Prospect of AI in ARPES Workflow",
+            "link": "https://arxiv.org/abs/2610.10140v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review concerns AI for angle-resolved photoemission spectroscopy in materials science and has no biomedical time-series, metabolomics, circadian, or mental-health relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Active Feature Acquisition for Cost-Efficient Temporal Prediction with Reduced Participant Burden",
+            "link": "https://arxiv.org/abs/2610.07452v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "Develops neural-network-based longitudinal active feature acquisition and tree distillation for temporal prediction in EMA data, relevant to reducing burden in dense within-person studies but not specific to omics or circadian rhythms.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Latent Similarity Gaussian Processes: A Theory-Grounded Approach to Personalized Suicide-Risk Forecasting for Clinical Decision-Support",
+            "link": "https://arxiv.org/abs/2610.06355v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "Presents a Gaussian-process approach for individualized forecasting in intensive longitudinal suicide-risk data with attention to low-base-rate events, useful for longitudinal biomedical prediction but distant from metabolomics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Annual Earth-observation embeddings encode wildfire disturbance and support simplified burned area mapping",
+            "link": "https://arxiv.org/abs/2609.25731v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Remote-sensing wildfire mapping with Earth-observation embeddings is unrelated to biomedical time series, metabolomics, circadian biology or relevant validation methods.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Within-person variability in reflective processes and concurrent and future physical activity engagement: an ecological momentary assessment study in emerging adults",
+            "link": "https://doi.org/10.1080/08870446.2026.2764731",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Uses intensive longitudinal EMA and mixed-effects location scale models, but lacks machine learning, omics, circadian analysis or mood-disorder biology.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Deep Learning-based Subject-specific Time-resolved Segmentation for Accurate Hemodynamic Quantification in 4D Flow MRI",
+            "link": "https://doi.org/10.1016/j.jocmr.2026.103717",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Medical image segmentation and image-to-image enhancement for 4D flow MRI is outside the metabolomics, circadian and longitudinal biomedical time-series ML scope.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Non-invasive estimation of hepatic necrosis from circulating alanine aminotransferase kinetics in acetaminophen-treated mice in vivo",
+            "link": "https://doi.org/10.1016/j.toxrep.2026.102378",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "Models serial biomarker kinetics with leave-one-animal-out validation and multiple regression or ML comparators, relevant to grouped evaluation of longitudinal biomedical signals though in mice and not omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Day-level mediators of change in a brief motivational intervention for alcohol use and liver health",
+            "link": "https://doi.org/10.1016/j.drugalcdep.2026.113403",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Applies multilevel interrupted time-series mediation to daily alcohol-use surveys, but has no ML, omics, circadian or LC-MS processing component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Empirical dynamic modeling for forecasting psychological time series",
+            "link": "https://doi.org/10.3758/s13428-026-03236-1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "Benchmarks empirical dynamic modeling against OU, VAR and a lightweight transformer on short intensive longitudinal psychological time series, directly useful for BioTimeLab temporal-model comparisons.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "It's About Time: Intensive Longitudinal Modeling with Machine Learning Methods",
+            "link": "https://doi.org/10.1080/00273171.2026.2755902",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "Provides methodological guidance and simulations for ML on intensive longitudinal data, including XGBoost, VAE-SDEs, hyperparameter tuning and multiple performance criteria.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "In Vitro Hemodynamic Assessment of a Novel Pulmonary Visceral Pleura (PVP) Transcatheter Aortic Valve Replacement Prototype Based on Optical and Acoustic Measurements",
+            "link": "https://doi.org/10.3390/bioengineering13111323",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "An in vitro valve-material hemodynamics study with imaging and ultrasound measurements has no relevant circadian, metabolomics, LC-MS or longitudinal ML content.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Microneedle-Based Optical Biosensors for Point-of-Care Glucose Monitoring in Interstitial Fluid: Recent Advances, Current Challenges, and Future Perspectives",
+            "link": "https://doi.org/10.3390/bios16110624",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": true,
+            "reason": "Reviews continuous interstitial-fluid glucose sensing, signal drift and AI-based calibration or prediction, giving background for time-resolved biosensing but not LC-MS metabolomics or circadian modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Smart electrochemical sensors for point-of-care and personalized health monitoring",
+            "link": "https://doi.org/10.1016/j.talanta.2026.130950",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": true,
+            "reason": "Reviews wearable and point-of-care electrochemical biomarker sensors with signal processing, calibration and AI interpretation, broadly relevant to frequent biomedical monitoring but not specific to omics time courses.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Wearable interstitial fluid sensing of time-resolved uric acid for early prediction of flare-associated pain in an induced mouse model",
+            "link": "https://doi.org/10.1073/pnas.2622418123",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "Uses time-resolved interstitial-fluid uric-acid dynamics and ML time-series features to predict later pain in a mouse model, relevant to dense metabolic monitoring though not human LC-MS or circadian data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Advancements in biosensor-integrated biomedical devices for early detection of metabolic disorders: a comprehensive review",
+            "link": "https://doi.org/10.1039/d6an00231e",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": true,
+            "reason": "Broadly reviews biosensor-based monitoring of metabolic biomarkers with AI, ML, drift and calibration issues, but lacks specific longitudinal omics analysis or validated time-series modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Negative Affect, but Not Inhibitory Control, Predicts Real-World Smoking: A Prospective Ecological Momentary Assessment Study",
+            "link": "https://doi.org/10.1093/ntr/ntag239",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "A prospective EMA study using multilevel models for affect and smoking, but it lacks ML, biological measurements, omics or circadian analysis.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Adverse childhood family environment is associated with altered cardiovascular regulation during exercise: the CARDIA study",
+            "link": "https://doi.org/10.1152/ajpheart.90247.2026",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Uses stage-level mixed-effects models for cardiovascular exercise responses, but has no ML, circadian biology, metabolomics or LC-MS processing relevance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Time-varying associations of temperature and sleep as a marker of heat adaptation: A case study of Spanish outdoor workers over one summer of continuous monitoring",
+            "link": "https://doi.org/10.1016/j.joclim.2026.100747",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Examines temperature and sleep with daily monitoring and mixed-effects models, but is not a molecular circadian, omics or ML time-series paper.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Intelligent diagnostics: AI-augmented microfluidic devices for non-invasive and minimally invasive disease biomarker monitoring",
+            "link": "https://doi.org/10.1039/d6an00751a",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "Reviews AI-augmented microfluidic biomarker monitoring, including CNNs and LSTMs for denoising, dynamic calibration, drift compensation and multiplexed signal decoding in frequent biosensing data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Latitudinal Variation in the Phenology of the Emergent Species &lt;i&gt;Phragmites australis&lt;/i&gt; and the Submerged Species &lt;i&gt;Potamogeton crispus&lt;/i&gt; in Shallow Lakes of the North China Plain",
+            "link": "https://doi.org/10.3390/plants15203240",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Plant phenology from satellite NDVI with XGBoost-SHAP is ecological remote sensing and does not address circadian omics, biomedical metabolomics or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Examining Measurement Agreement Between Momentary and Retrospective Measures of Depression and Anxiety and Their Associations with Vaping in Young Adults",
+            "link": "https://doi.org/10.1080/10826084.2026.2747704",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Compares EMA and retrospective questionnaire measures of anxiety and depression with mixed models, but questionnaire-only mood data do not meet the mood-disorder biology arc and there is no ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Advances in monitoring the injured brain",
+            "link": "https://doi.org/10.1080/02688697.2026.2743496",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": true,
+            "reason": "Reviews multimodal neuromonitoring, cerebral microdialysis and AI or ML prognostic modelling in continuous biomedical data, but is broad and not metabolomics- or circadian-specific.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "VVCS: a compact and resource-efficient system for pulsatile-pressure culture of human saphenous veins",
+            "link": "https://doi.org/10.1088/1873-4030/aea227",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "An ex vivo pulsatile-pressure vascular culture system with histology is unrelated to metabolomics processing, circadian rhythms or ML for longitudinal biomedical time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Nocturnal heart rate variability across the menstrual cycle and its within-subject coupling with daily premenstrual symptoms: an intensive longitudinal wearable study",
+            "link": "https://doi.org/10.3389/fdgth.2026.1992950",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Uses wearable HRV and mixed-effects models for menstrual-cycle and symptom associations, but contains no ML, omics, LC-MS or circadian molecular analysis.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The day-7 prognostic divergence: ferritin trajectories separate survivors from non-survivors in a decade-long cohort of 9,746 hospitalised adults",
+            "link": "https://doi.org/10.3389/fmed.2026.1952601",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Analyses serial ferritin trajectories with Cox, landmark and mixed-effects models, offering some longitudinal biomarker background but not ML, metabolomics or circadian analysis.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Psychological flexibility in the work-caregiving interplay of employed family caregivers of people with dementia (DAILY-FLEX): Protocol of an experience sampling study",
+            "link": "https://doi.org/10.1371/journal.pone.0361760",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "A protocol for ESM and multilevel longitudinal mediation in caregivers, but it lacks biological measurements, ML, omics or circadian methods.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Nonparametric inference of stability landscapes from intensive longitudinal data",
+            "link": "https://doi.org/10.31234/osf.io/tbxue_v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It proposes bootstrapped inference for intensive longitudinal psychological dynamics, but it is not omics, circadian biology, LC-MS processing, or one of the specified BioTimeLab ML evaluation themes.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Fast or Slow? Individual and Symptom Differences in the Dynamic Speed of Psychopathological Symptoms",
+            "link": "https://doi.org/10.31234/osf.io/y9zdt_v2",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It analyzes intensive longitudinal symptom questionnaires using autocorrelation and Lomb-Scargle spectra, but lacks biological measurements, omics data, or applicable ML validation guidance.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Deep learning-based prediction of wall shear stress throughout the cardiac cycle in middle cerebral artery bifurcation aneurysms",
+            "link": "https://doi.org/10.64898/2026.10.12.758700",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It uses a temporally conditioned deep learning framework to predict biomedical signals across cardiac-cycle time points, but the data are synthetic CFD rather than small repeated-measures biomedical cohorts or omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Advances and Challenges in Remote Sensing Burned Area Mapping: From Observation and Algorithms to Validation, Transferability, and Applications",
+            "link": "https://doi.org/10.20944/preprints202610.0793.v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "The review discusses validation design, transferability, and misleading random pixel or patch splits, but it is remote sensing rather than biomedical longitudinal modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comparative Evaluation of Machine Learning and Deep Learning Models for Cardiovascular Disease Prediction Using the UCI Heart Disease Dataset",
+            "link": "https://doi.org/10.1109/DISCOVER70666.2026.11766422",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares classical ML and deep learning on a small clinical tabular dataset with leakage-aware preprocessing and baseline models, but it is static rather than longitudinal.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "GPBench: A benchmark framework for genomic prediction",
+            "link": "https://doi.org/10.64898/2026.10.31.762999",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It provides a standardized benchmark of many genomic prediction models across species, but it is not focused on longitudinal biomedical time series or circadian omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Performance Evaluation of Logistic Regression, Random Forest, and SVM Models in Heart Disease Prediction",
+            "link": "https://doi.org/10.15157/jtse.2026.4.1.522-537",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional classifiers and common metrics on a static heart disease dataset, offering only generic baseline context for biomedical tabular ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Predictive Modeling for Healthcare: Leveraging Categorical and Binary Data for Enhanced Accuracy",
+            "link": "https://doi.org/10.21203/rs.3.rs-5529811/v1",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It broadly compares ensemble methods for categorical and binary healthcare prediction, but the abstract is generic and gives little usable evaluation detail for small longitudinal cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Deep learning-based genetic disease prediction with Monte Carlo (MC) dropout uncertainty estimation: a comparative study with classical machine learning baselines",
+            "link": "https://doi.org/10.3389/fgene.2026.1969295",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks deep learning against classical baselines on a moderate-sized biomedical tabular dataset and reports uncertainty, calibration, MCC, and selective prediction analyses.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Kolmogorov-Arnold Networks vs. Multi-Layer Perceptrons: A Rigorous Statistical Benchmark on Clinical Tabular Data",
+            "link": "https://www.semanticscholar.org/paper/207201dc8ed486bbef8016833211b3d125251251",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It rigorously benchmarks neural architectures and a Random Forest baseline across clinical tabular datasets using nested optimization, AUPRC, calibration, and imbalance-aware evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Enhanced Diabetes Prediction",
+            "link": "https://doi.org/10.65542/djei.v2i4.99",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It evaluates a tabular neural retrieval model on the small Pima diabetes dataset with MCC and AUC, but the task is static and the class-aware preprocessing is of limited transferability.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Alzheimer's Disease Risk Prediction Using Machine Learning Model",
+            "link": "https://doi.org/10.1109/BMEiCON70815.2026.11773032",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares standard supervised models on a static clinical Alzheimer's dataset with several metrics, but it offers little beyond generic tabular biomedical baseline context.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comparison of Internal Validation Strategies for Estimating Machine Learning Model Performance in One-Year Mortality Prediction in Hepatocellular Carcinoma",
+            "link": "https://doi.org/10.3390/jcm15207899",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly compares train-test splitting with nested cross-validation in a small clinical dataset using fold-specific preprocessing, tuning, calibration, uncertainty, and partition-variability analyses.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "An AutoML-based stacked ensemble framework for early prediction of maternal health risks",
+            "link": "https://doi.org/10.1038/s41598-026-73295-z",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It applies AutoML and stacked ensembles to a small static clinical risk dataset, but the abstract does not emphasize robust validation beyond a holdout test set.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Predicting Disease Susceptibility with Machine Learning in Genomics",
+            "link": "https://www.semanticscholar.org/paper/76eef958a8a217c8353f13389e9d3551beaa9c6c",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It is a broad review of ML for genomic disease risk prediction and multi-omics integration, but it lacks a specific longitudinal, circadian, or validation method focus.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Feature Selection and Model Optimization for Accurate Classification of Complex Data",
+            "link": "https://doi.org/10.71317/jgst.2.10.2026.866",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It describes generic feature selection and hyperparameter optimization for unspecified complex data, without biomedical longitudinal data or a concrete evaluation lesson for the project.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "GeneICL: A Tabular Foundation Model for Bulk Transcriptomics",
+            "link": "https://doi.org/10.48550/arXiv.2610.08694",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks a transcriptomics-aware tabular foundation model against tuned baselines on many clinical outcome tasks, relevant to high-dimensional biomedical prediction but not to time-series foundation modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Reproducible and Unified Benchmark of Deep Learning Feature Selection Across Simulations and Multi-Omics datasets",
+            "link": "https://doi.org/10.21203/rs.3.rs-8390237/v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It provides a reproducible benchmark of deep learning feature selection methods against classical approaches on high-dimensional multi-omics datasets, useful background for small omics prediction workflows.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Feature selection and ensemble learning for medical data classification",
+            "link": "https://www.semanticscholar.org/paper/2a933885f33ad15749d497e85ae25b49cce4567b",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "From the title alone it appears to concern feature selection and ensemble baselines for medical classification, but no abstract is available and there is no evident longitudinal component.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Genetic Perturbation Prediction Models Fail Out-of-Distribution: A Rigorous Benchmark and Systematic Evaluation",
+            "link": "https://doi.org/10.64898/2026.10.16.759604",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It shows that random splits overestimate generalization in transcriptomic perturbation prediction and proposes stratified out-of-distribution evaluation, directly relevant to validation design in high-dimensional biomedical ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Feature Selection for Machine Learning and Deep Learning-Based Heart Disease Prediction: A Systematic Review of Predictive Performance and Evaluation Practices",
+            "link": "https://doi.org/10.14569/ijacsa.2026.0171050",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This review gives concrete guidance on leakage-safe feature selection, fold-safe RFE, external validation, calibration, and clinically aligned evaluation practices for biomedical ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "What Survival Benchmarks Don't Tell You: Impact of Model Selection and Dataset Regimes",
+            "link": "https://www.semanticscholar.org/paper/32d97bc0ce2a753388edba9f4b1f1db74cfc38ad",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks classical, tree-based, and deep survival models across many datasets and shows how metric choice, calibration, censoring, sample size, and dimensionality affect conclusions.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Development of an explainable machine learning framework for early diabetes detection, multiclass classification, and risk stratification across age groups",
+            "link": "https://doi.org/10.3389/fdgth.2026.1952669",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares supervised models with SHAP interpretation on a very small static diabetes dataset, but the evaluation is routine and not focused on leakage, repeated measures, or time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Quantifying Methodological Inflation in Clinical Machine Learning: A Cross-Modality Audit of Subject-Level Leakage and Nested Feature Selection for Parkinson's Disease",
+            "link": "https://www.semanticscholar.org/paper/1cf15a6330e77f7051f01c653c90e216f14ab8d8",
+            "relevance_score": 9,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly quantifies performance inflation from subject-level leakage and non-nested feature selection across clinical voice, telemonitoring, and blood-transcriptomic datasets.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Artificial intelligence in gene expression changes prediction: preliminaries, reviews, open issues and applications",
+            "link": "https://doi.org/10.1007/s13721-026-00901-5",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "The title suggests a broad review of AI for gene-expression change prediction, but without an abstract there is no clear evidence of longitudinal validation, circadian omics, or directly usable methods.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Enhancing Diabetes Diagnosis through the Investigation of Cost-Sensitive Learning with Ensemble Techniques",
+            "link": "https://www.semanticscholar.org/paper/185f0158752ce983f1f6194ab9c4b13c5260e455",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional cost-sensitive and ensemble classifiers for imbalanced medical tabular diabetes prediction, which is background for class imbalance and baseline evaluation but not longitudinal or omics-specific.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "AI-Based Genetic Disease Prediction Using Machine Learning",
+            "link": "https://doi.org/10.64388/ire1725237",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It proposes a biomedical variant-prioritisation ML pipeline that explicitly addresses gene-aware or variant-aware splitting, imbalance within folds, calibration and independent validation to reduce leakage.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Meta-feature based algorithm selection on healthcare data classification",
+            "link": "https://doi.org/10.11591/ijai.v15.i6.pp5418-5434",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks algorithm selection for healthcare tabular classification using nested cross-validation and leave-one-dataset-out testing, useful for baseline selection but not repeated-measures time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Effects of latent feature construction and fusion strategies in deep multi-omics classification",
+            "link": "https://doi.org/10.1371/journal.pone.0362839",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares deep multi-omics fusion strategies with attention to imbalance and stability, offering background for high-dimensional biomedical ML but not time-resolved metabolomics or validation in repeated measures.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Machine Learning with Applications",
+            "link": "https://www.semanticscholar.org/paper/a86451cadb1ac868b3785ed03dc063b5e151607b",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "No abstract or specific biomedical, temporal, omics, validation or circadian content is provided, so relevance cannot be established.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The Impact of Feature Selection on Machine Learning Model Performance",
+            "link": "https://doi.org/10.38035/gcir.v1i2.882",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It evaluates feature selection on a biomedical benchmark while fitting scaling and selection only inside training folds to reduce leakage, which is relevant evaluation practice though on a single static dataset.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Beyond Binary Classification: Multiclass Machine Learning for Diabetes and Prediabetes Risk Prediction Using NHANES",
+            "link": "https://www.semanticscholar.org/paper/c99e4087ac001daea4202b4187bca78a4e2ed1d3",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional and transformer-based models with leakage-aware label feature exclusion for static NHANES diabetes risk classification, but lacks longitudinal or omics data.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Small data machine learning: the trilemma of low-sample tabular regimes",
+            "link": "https://www.semanticscholar.org/paper/1992ea3aa17a32d427930213c9868b91001067c3",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It directly studies small-sample tabular ML, cross-validation optimism, tuning costs, label noise, conformal intervals and simple baselines such as logistic regression, all highly relevant to small biomedical cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Machine Learning Approach for Cardiovascular Disease Risk Stratification Using Ensemble Classifiers and Dimensionality Reduction",
+            "link": "https://doi.org/10.3390/life16101724",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It emphasises external validation, deterministic-label caveats and limited power in a small external cohort, making it useful for validation thinking despite being static CVD risk prediction.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comparison of Backward Elimination Features on Diabetes Disease Classification Accuracy using K-Nearest Neighbor and Random Forest Algorithms",
+            "link": "https://doi.org/10.23917/khif.v11i2.10429",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It uses standard tabular classifiers, feature selection, SMOTE and cross-validation for diabetes classification, but provides only generic static-dataset background.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "An Ensemble Machine Learning Framework for Robust Stroke Risk Prediction with Clinical Insights and Statistical Validation",
+            "link": "https://doi.org/10.67440/ahj.vi.2854",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It benchmarks ensemble models for an imbalanced clinical tabular stroke dataset with confidence intervals and SHAP, but is not longitudinal, small-cohort, or omics-focused.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Ensemble Feature selection with Adaptive Weighted voting for Robust Breast Cancer Diagnosis",
+            "link": "https://doi.org/10.56979/1201/2026/1530",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It focuses on leakage-aware feature selection within training data, balanced accuracy and feature stability across repeated cross-validation, relevant to high-dimensional small biomedical ML evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "ML4Beats: A Hypertuning-Based Approach Towards Enhancement in Accuracy of Heart Disease Prediction Using Machine Learning",
+            "link": "https://www.semanticscholar.org/paper/a28d99c783d23a093bb20e3974d373d7246a790d",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares tuned conventional classifiers for static heart disease prediction, offering generic baseline and hyperparameter-tuning background but no longitudinal biomedical time-series content.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "H-HQNN: Hybrid quantum-classical neural network with feature selection by heuristics to predict heart failure",
+            "link": "https://doi.org/10.1371/journal.pone.0360391",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It reports a small static heart-failure tabular classification study with SMOTE, heuristic feature selection and baselines, but lacks external validation and relevance to repeated-measures time series.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Synthetic Data Generation and AI Model Performance: The Moderating Role of Data Quality",
+            "link": "https://www.semanticscholar.org/paper/077dd6d3cf8e96e627562f580032a7b87484aa69",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It studies how synthetic-data quantity and quality affect model performance on an independent real-world test set, which is tangentially useful for augmentation decisions but not biomedical longitudinal modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Participant-Level Validation Reveals Optimistic Performance in Repeated-Measure NIPT Modeling: A Reproducibility Study",
+            "link": "https://doi.org/10.21203/rs.3.rs-10475847/v1",
+            "relevance_score": 10,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly quantifies record-level versus participant-grouped validation optimism in repeated-measure biomedical modelling and recommends participant-level validation to avoid identity leakage.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "An Intelligent Framework for Cross-Dataset Generalization and Explainable Multi-Disease Prediction Using Heterogeneous Healthcare Data",
+            "link": "https://doi.org/10.54392/irjmt2669",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It evaluates cross-cycle temporal generalisation, calibration drift and external performance gaps in healthcare prediction, relevant to robust evaluation under distribution shift though not repeated-measures omics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Prediction of Breast Cancer Diseases From Genes Using Pso and Cso Tuned Long Short-term Memory",
+            "link": "https://doi.org/10.21203/rs.3.rs-4180071/v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": true,
+            "reason": "It applies tuned LSTM models to gene-based breast cancer prediction framed as time-series forecasting, but the abstract does not establish genuine longitudinal data or rigorous evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "HybGANN: A Hybrid GAN-GA-ANN Framework for Predicting Diabetes from Imbalanced Medical Data",
+            "link": "https://doi.org/10.21203/rs.3.rs-7300855/v1",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It addresses imbalanced tabular diabetes prediction using CTGAN augmentation, ANN optimisation and PR-AUC reporting, but remains generic static clinical ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A DATA-DRIVEN PARADIGM FOR FORECASTING TYPE 2 DIABETES RISK THROUGH THE INTEGRATION OF MACHINE LEARNING TECHNIQUES AND CLINICAL DATA WITHIN A UNIFIED WEB-BASED PLATFORM",
+            "link": "https://doi.org/10.69980/h8nc7k69",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It benchmarks conventional and neural tabular classifiers with PCA and LASSO for diabetes risk prediction, but does not address longitudinal validation, omics, or small repeated-measures cohorts.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Feature-weighted calibrated tabular explainable AI for heart disease prediction",
+            "link": "https://doi.org/10.1007/s44163-026-02360-3",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It emphasises calibration, PR-AUC, bootstrap confidence intervals, interpretability and small-sample tabular heart-disease prediction, useful as background for robust small-data evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "INCONVENIENT: A Benchmark to Assess LLM Generalization Capabilities from Convenience Samples",
+            "link": "https://doi.org/10.48550/arXiv.2610.21038",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a benchmark for evaluating LLM generalisation capabilities, which is a hard exclusion regardless of its discussion of sampling bias.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Hybrid Machine Learning and Deep Learning Model for Precise Cardiovascular Disease Prediction",
+            "link": "https://doi.org/10.20944/preprints202411.0724.v1",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It ensembles CNN, LSTM, KNN and XGBoost models for static cardiovascular disease prediction, but does not provide a real temporal benchmark or longitudinal validation design.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "An Extensive Analysis of Machine Learning Techniques for Predicting the Onset of Lung Cancer",
+            "link": "https://www.semanticscholar.org/paper/4b680979d4e045606c08dceea9032d583063a3c2",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It is a broad review or comparison of standard classifiers and metrics for static lung cancer prediction, with only a weak link to baseline model evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Time-Frequency Dual-Branch Learning for Robust Gas Biomarker Classification towards Non-invasive Disease Detection",
+            "link": "https://doi.org/10.1109/SMC63593.2026.11788456",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It develops a ConvNet time-frequency model for biomedical gas-sensor time-series biomarker classification and benchmarks it against conventional classifiers, though it is not metabolomics or circadian.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comparative Performance of Random Forest and Multilayer Perceptron Models for Diabetes Classification using the Pima Indian Diabetes Dataset",
+            "link": "https://doi.org/10.33003/fjs-2026-1020-6088",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares a random forest with an MLP on a small tabular biomedical dataset using cross-validation and standard metrics, but it is static diabetes classification rather than longitudinal or repeated-measures modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Integrating Machine Learning and Large Language Models for Advanced Heart Disease Diagnosis",
+            "link": "https://doi.org/10.1007/s42979-026-05456-w",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and only a title indicating generic ML/LLM heart disease diagnosis, it provides no clear method or data relevant to rhythms, metabolomics processing, mood-disorder biology, or longitudinal biomedical time-series evaluation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Efficient Diabetes Prediction Using Random Forests and Minimal Health Indicators on the BRFSS Dataset",
+            "link": "https://doi.org/10.5281/zenodo.16234621",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It uses a conventional random forest baseline and feature reduction for static tabular diabetes prediction, which is only weakly relevant as background on simple biomedical classifiers.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Toward reliable false discovery rate control in classification problems under distribution shift",
+            "link": "https://doi.org/10.1371/journal.pone.0343253",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It proposes model-agnostic p-value and FDR calibration for classifiers under distribution shift, useful background for reliable biomedical ML evaluation but not specific to longitudinal cohorts or metabolomics.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Leakage\u2010Aware Comparative Evaluation of Machine Learning Models for Voice\u2010Based Parkinson's Disease Screening, With External Validation on an Independent Cohort",
+            "link": "https://doi.org/10.1002/eng2.71113",
+            "relevance_score": 9,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly addresses record-wise leakage in a small repeated-measures biomedical dataset using grouped nested cross-validation, participant-level aggregation, and external validation.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "False Discovery Rate Control via Prediction-Based, Model-Agnostic Data Splitting: An Application to Gut Microbiome Data in Liver Function",
+            "link": "https://www.semanticscholar.org/paper/2da29efd45914493403181814617f851cc362dc5",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It develops a model-agnostic data-splitting method for FDR-controlled feature selection in high-dimensional microbiome prediction, relevant to reliable inference in high-dimensional biomedical ML.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Using Set Learning to Improve Set-Valued Classifiers on Long-tailed Data",
+            "link": "https://doi.org/10.48550/arXiv.2610.27443",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It studies uncertainty-aware set-valued classification and macro-average performance on imbalanced long-tailed data, but appears to be a general ML paper rather than biomedical or longitudinal.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Comparative Evaluation of Machine Learning Models for Brain Stroke Risk Prediction Using Feature Selection",
+            "link": "https://doi.org/10.1109/BMEiCON70815.2026.11773033",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares standard classifiers and feature-selection methods for static stroke risk prediction, giving only weak background relevance to baseline biomedical tabular modelling.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "A Hybrid Machine Learning Framework for Diabetes Prediction with Enhanced False Negative Reduction and Clinical Reliability",
+            "link": "https://doi.org/10.53365/nrfhh.4444",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It discusses calibration, threshold tuning, false-negative reduction and multiple tabular classifiers for diabetes prediction, but lacks longitudinal structure or subject-level validation issues.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Multi-environment evaluation and decision-level analysis of clinical prediction models under dataset shift",
+            "link": "https://doi.org/10.3389/fdgth.2026.1874296",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It evaluates clinical prediction models across MIMIC and eICU under dataset shift with attention to calibration, thresholds and source-to-target generalisation, relevant to robust validation practice.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Optimizing Diabetes Prediction: LDA Pre-processing & ANN Classification in Healthcare`",
+            "link": "https://www.semanticscholar.org/paper/ecdba22804cd8ad54ec165c29dc7db03dd8a1c8a",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It is a static diabetes classification study using LDA preprocessing and an ANN, with only a passing connection to tabular biomedical ML baselines.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Data Science Insights",
+            "link": "https://www.semanticscholar.org/paper/e39d18ead01b2227e31ef7cb4dbbef0c5d267ebe",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title is too generic and no abstract is provided, so there is no evidence of relevance to any of the specified arcs.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Machine Learning-Based Prediction And Long-Term Validation Of Colorectal Carcinoma Risk: A Generalizability Study Across Demographically Diverse Populations",
+            "link": "https://doi.org/10.1922/comdem.v3i6s.19026",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It emphasises multi-cohort, demographic and year-wise validation of clinical ML models, which is useful background for generalisability but still concerns static cancer risk prediction.",
+            "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "Machine Learning Challenges and Issues in Medical Data Mining: An Experimental Study Using Breast Cancer Data",
+            "link": "https://doi.org/10.36948/ijfmr.2026.v08i05.89100",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "It discusses leakage prevention, external validation, subgroup analysis and monitoring in medical ML, but the experiment is a standard static breast-cancer tabular classification task.",
+            "date_fetched": "2026-12-07 22:32:10"
         }
     ]
 }
