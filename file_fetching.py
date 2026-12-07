@@ -138,7 +138,9 @@ if os.environ.get("S2_API_KEY"):
 # ---------------------------------------------------------------------------
 
 def normalise(title):
-    return " ".join(title.lower().split())
+    # Lower case, letters and digits only, so the same paper from two sources
+    # ("A title." vs "A title") counts once.
+    return re.sub(r"[^a-z0-9]+", "", (title or "").lower())
 
 
 def clean_text(text):

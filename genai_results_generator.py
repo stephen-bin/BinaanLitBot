@@ -163,7 +163,9 @@ def clean_paper(paper):
 
 
 def normalise(title):
-    return " ".join((title or "").lower().split())
+    # Lower case, letters and digits only, so the same paper from two sources
+    # ("A title." vs "A title") counts once.
+    return re.sub(r"[^a-z0-9]+", "", (title or "").lower())
 
 
 def block_title(block):

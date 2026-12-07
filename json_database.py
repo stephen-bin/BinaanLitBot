@@ -1,3 +1,4 @@
+import re
 import json
 import os
 
@@ -13,8 +14,9 @@ def load_json(path):
 
 
 def normalise(title):
-    # Same rule as file_fetching.py, so "A  Title" and "a title" count as one paper.
-    return " ".join((title or "").lower().split())
+    # Lower case, letters and digits only, so the same paper from two sources
+    # ("A title." vs "A title") counts once.
+    return re.sub(r"[^a-z0-9]+", "", (title or "").lower())
 
 
 todays_json = load_json(TODAYS_PAPERS)

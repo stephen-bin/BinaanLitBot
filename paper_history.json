@@ -611,26 +611,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Tangeretin ameliorates delirium-like cognitive impairment via modulation of intestinal BMAL1",
-            "link": "https://doi.org/10.1007/s00210-026-06113-y",
-            "relevance_score": 2,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "The study links intestinal BMAL1 to delirium-like behavior and uses LC-MS/MS quantification, but it is not mood-disorder biology, omics rhythm detection, or metabolomics processing.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Microglial lipid droplet and mitochondrial crosstalk after spinal cord injury with proposed links to ferroptosis and STING signaling",
-            "link": "https://doi.org/10.1016/j.neuroscience.2026.11.055",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This narrative review is mainly about lipid handling after spinal cord injury and only briefly mentions circadian regulation, with no relevant rhythm-omics, psychiatric, LC-MS, or ML method content.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Immunometabolic reprogramming links circadian cytokine signaling to flare-resolution-remission transitions in rheumatoid arthritis",
             "link": "https://doi.org/10.1016/j.cytogfr.2026.101545",
             "relevance_score": 2,
@@ -688,26 +668,6 @@
             "theme": "",
             "filtered": false,
             "reason": "This review integrates circadian regulation, exercise timing, and metabolomic signals in metabolic liver disease, but it is background rather than a rhythm-detection method or psychiatric metabolomics study.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Diet-microbiota Interactions in Rheumatoid Arthritis: Mechanisms and Therapeutic Implications",
-            "link": "https://doi.org/10.1007/s13668-026-00822-9",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "The review focuses on diet, microbiota, and rheumatoid arthritis and only briefly mentions microbial circadian rhythms, with no usable relevance to the specified omics, mood, LC-MS, or ML arcs.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Rethinking Covariate Adjustment in Psychiatric Biomarker Research",
-            "link": "https://doi.org/10.1001/jamapsychiatry.2026.3932",
-            "relevance_score": 8,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "It directly examines technical, demographic, behavioral, and temporal covariate effects on psychiatric blood biomarkers including metabolomics and proteomics across bipolar disorder, depression, and schizophrenia.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -1501,16 +1461,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "CircaVal: a gene-centric multi-omics platform for exploring circadian regulatory features.",
-            "link": "https://doi.org/10.1093/nar/gkag1090",
-            "relevance_score": 8,
-            "matched_arc": "Arc 1",
-            "theme": "",
-            "filtered": false,
-            "reason": "This is a circadian multi-omics resource that standardizes rhythm-detection outputs across datasets and introduces an integrated rhythmicity score, making it relevant to omics rhythm prioritisation though it is gene-centric rather than metabolomics-specific.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "SIGAP: SHAP-Interpreted Gradient-boosting for Anticipating Precipitation",
             "link": "https://doi.org/10.1109/ICITISEE73069.2026.11804215",
             "relevance_score": 0,
@@ -1638,36 +1588,6 @@
             "theme": "",
             "filtered": true,
             "reason": "This cardiovascular circadian review discusses clock-regulated AMI mechanisms and chronotherapy, but it is outside mood disorders, omics rhythm analysis, LC-MS processing, and longitudinal ML validation.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "PlasmoRhythm: A comprehensive database for malaria-associated rhythmic transcripts, proteins, and metabolites",
-            "link": "https://doi.org/10.1093/bioinformatics/btag846",
-            "relevance_score": 6,
-            "matched_arc": "Arc 1",
-            "theme": "",
-            "filtered": false,
-            "reason": "This database harmonizes rhythmic transcriptomic, proteomic and metabolomic datasets using JTK_CYCLE, ARSER, Lomb-Scargle and meta2d, but its malaria host-vector-parasite focus is removed from human metabolomics.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Liraglutide Realigns Corneal Circadian Output Programs and Ameliorates Ocular Surface Abnormalities Under High-Fat-Diet-Induced Metabolic Stress",
-            "link": "https://doi.org/10.1167/iovs.67.13.44",
-            "relevance_score": 7,
-            "matched_arc": "Arc 1",
-            "theme": "",
-            "filtered": false,
-            "reason": "This mammalian 24 h RNA-seq study uses rhythmicity, differential-rhythmicity, phase-set and network analyses, which are relevant rhythm-analysis approaches although applied to transcriptomics rather than metabolomics.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Comparison of Infradian and Circadian Rhythms in Laboratory Rodents",
-            "link": "https://doi.org/10.1002/jez.70148",
-            "relevance_score": 3,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "It uses Lomb-Scargle spectral analysis to compare circadian and infradian locomotor rhythms in rodents, but it is behavioural rather than omics or biomedical ML work.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -2341,56 +2261,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "OCT and Cognitive Impairment in Bipolar Disorder: From Promising Association to Validated Biomarker",
-            "link": "https://doi.org/10.1016/j.sjpmh.2026.09.002",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "From the title alone this appears to concern optical coherence tomography and cognition in bipolar disorder, with no evident circadian, molecular, metabolomic or longitudinal ML component.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "The Proteolytic Gate: proBDNF-p75NTR Signalling as a State-Dependent Switch in Depression",
-            "link": "https://doi.org/10.1111/ejn.70769",
-            "relevance_score": 5,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "This review synthesises molecular neurotrophin signalling and immune-related mechanisms in depression, useful as biological background but not circadian or metabolomics-focused.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "The Nationwide SoPsy-Depression Cohort: Study Rationale, Design, and Baseline Patient Characteristics",
-            "link": "https://doi.org/10.1111/jsr.70533",
-            "relevance_score": 6,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "The cohort is designed to harmonise sleep, circadian, actigraphy, polysomnography and biological circadian marker data in depressive disorders including bipolar depression, but it is not an omics rhythm method paper.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study",
-            "link": "https://doi.org/10.1038/s41380-026-03960-2",
-            "relevance_score": 6,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "The study measures in vivo glucose and lactate metabolism longitudinally in MDD using MRS, relevant to metabolic psychiatry but not LC-MS metabolomics or daily rhythms.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Subcallosal cingulate functional connectivity associated with remission following electroconvulsive therapy: a pilot study in treatment-resistant depression",
-            "link": "https://doi.org/10.1016/j.brs.2026.103275",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This is an fMRI connectivity biomarker study of ECT response in depression and does not address circadian biology, molecular metabolism, omics processing or time-series ML evaluation.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Schizophrenia Methylation Score and Long-Term Negative Symptoms",
             "link": "https://doi.org/10.1001/jamanetworkopen.2026.46782",
             "relevance_score": 5,
@@ -2398,26 +2268,6 @@
             "theme": "",
             "filtered": false,
             "reason": "An epigenetic methylation score predicts long-term negative symptoms in psychosis including schizophrenia and bipolar disorder, giving severe-mental-illness molecular biomarker context but no rhythm or metabolomics analysis.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Major depressive disorder and atherosclerosis: Identification of hub gene biomarkers connecting circadian rhythm disruption",
-            "link": "https://doi.org/10.1080/07420528.2026.2770779",
-            "relevance_score": 6,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "The paper identifies circadian-rhythm-related hub genes shared by MDD and atherosclerosis using transcriptomic feature selection, but the results are exploratory and not time-series rhythm detection.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Neuroimmune-metabolic-oxidative pathways and early-life adversity are associated with neuroticism, brooding, impulsivity and suicidality in first-episode simple dysmood disorder",
-            "link": "https://doi.org/10.1002/gps3.70075",
-            "relevance_score": 5,
-            "matched_arc": "Arc 2",
-            "theme": "",
-            "filtered": false,
-            "reason": "This mood-disorder biomarker study examines immune, lipid and oxidative metabolic pathways with internal validation, but it is cross-sectional and not circadian or LC-MS metabolomics-based.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -2461,16 +2311,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Dentate nucleus deep brain stimulation evokes fronto-central cortical potentials linked to upper limb recovery after stroke",
-            "link": "https://doi.org/10.1016/j.neurot.2026.e01126",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This EEG biomarker study of deep brain stimulation after stroke is outside mood disorders, circadian biology, metabolomics processing and longitudinal time-series ML.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Circadian phenotypes across mental disorders: molecular mechanisms, biological timing, and opportunities for precision psychiatry",
             "link": "https://doi.org/10.1016/j.pnpbp.2026.112027",
             "relevance_score": 7,
@@ -2498,16 +2338,6 @@
             "theme": "",
             "filtered": false,
             "reason": "This is a bipolar-versus-MDD biomarker study using plasma inflammatory proteomics and multimodal classification, relevant to molecular psychiatry but not circadian or metabolomics time-series analysis.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Chronotypes in adult patients with bipolar disorder: unraveling the impact of ADHD comorbidity",
-            "link": "https://doi.org/10.1080/13651501.2026.2768536",
-            "relevance_score": 3,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "Although it concerns chronotype in bipolar disorder, it is questionnaire-based without molecular, hormonal, actigraphy or other biological measurements, so it falls outside the defined arcs.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -3061,16 +2891,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Pretreatment Metabolite Score Is Associated With Physical Functioning Decline in Lung Cancer Patients Receiving Chemotherapy",
-            "link": "https://doi.org/10.1096/fj.202603576rr",
-            "relevance_score": 4,
-            "matched_arc": "Arc 4",
-            "theme": "R2",
-            "filtered": true,
-            "reason": "It derives and validates a metabolite-based clinical risk score with conventional modelling and AUC comparison, but lacks repeated-measures predictors or circadian metabolomics.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Metabolomic and transcriptomic characterization of &lt;i&gt;Actinokineospora bangkokensis&lt;/i&gt; 44EHW&lt;sup&gt;T&lt;/sup&gt;: enhancing anti-anthracnose production through &lt;i&gt;N&lt;/i&gt;-acetylglucosamine supplementation",
             "link": "https://doi.org/10.1016/j.crmicr.2026.100681",
             "relevance_score": 1,
@@ -3161,16 +2981,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Serum Extracellular Vesicle Proteomics Reveals Distinct Phenotypic Signatures of Anti-IL-6 and Anti-IL-6R Immunotherapies",
-            "link": "https://doi.org/10.1021/acs.jproteome.6c00288",
-            "relevance_score": 2,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "It uses LC-MS/MS proteomics on paired clinical samples to study immunotherapy effects, but does not address metabolomics processing, rhythm detection, mood disorders, or time-series ML.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Amino Acid-Centered Metabolic Reprogramming during the Developmental Transition of Apostichopus japonicus Longitudinal Muscle",
             "link": "https://doi.org/10.1021/acs.jafc.6c06869",
             "relevance_score": 1,
@@ -3178,16 +2988,6 @@
             "theme": "",
             "filtered": true,
             "reason": "It is a developmental multiomics study in sea cucumber across ages, with no circadian rhythm analysis, human metabolomics processing, or relevant ML validation method.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "MetaboFIMS: An Automated Workflow for Fast and Sensitive Metabolic Screening of Large Patient Cohorts",
-            "link": "https://doi.org/10.1021/acs.analchem.6c03101",
-            "relevance_score": 8,
-            "matched_arc": "Arc 3",
-            "theme": "",
-            "filtered": false,
-            "reason": "It presents an open-source FI-MS untargeted metabolomics processing workflow with mzML processing, isotope clustering, run alignment, formula prediction, annotation, and longitudinal clinical benchmarking.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -3218,16 +3018,6 @@
             "theme": "R2",
             "filtered": true,
             "reason": "It uses LASSO and supervised learning with multi-stage and temporal validation for a biomedical biomarker panel, but it is not longitudinal time-series or metabolomics-focused.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Wearable Electrochemical Microneedle Biosensors for Continuous Metabolic Monitoring in Interstitial Fluid: Challenges in Clinical Translation",
-            "link": "https://doi.org/10.1021/acssensors.6c04267",
-            "relevance_score": 5,
-            "matched_arc": "Arc 4",
-            "theme": "R5",
-            "filtered": false,
-            "reason": "It reviews continuous within-person metabolic monitoring in interstitial fluid, including drift, calibration, time lag, and circadian fluctuations, but is sensor-focused rather than an omics ML or LC-MS analysis method.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -4031,16 +3821,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Chemically guided ROIMCR optimization for reliable LC-HRMS non-target screening of wastewater",
-            "link": "https://doi.org/10.1016/j.aca.2026.346467",
-            "relevance_score": 7,
-            "matched_arc": "Arc 3",
-            "theme": "",
-            "filtered": false,
-            "reason": "The paper presents an LC-HRMS non-target screening workflow with ROI extraction, blank filtering, QC-based filtering, component reliability classification and annotation, which is transferable to untargeted LC-MS feature processing despite being environmental wastewater data.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "Marine polysaccharides as multifunctional biomaterials for cancer therapy and drug delivery",
             "link": "https://doi.org/10.1016/j.carres.2026.110170",
             "relevance_score": 0,
@@ -4791,16 +4571,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
-            "link": "https://doi.org/10.1016/j.cels.2026.101786",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This pathology foundation model links histology images with single-cell transcriptomics, but it is not a longitudinal time-series, circadian, metabolomics-processing, or psychiatric-biology paper.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "A Vaginal Microbiome Pharmacology Foundation Model for Microbiome-Based Drug Development and Reproductive Health Insights",
             "link": "https://doi.org/10.1007/s12195-026-00932-y",
             "relevance_score": 1,
@@ -4818,16 +4588,6 @@
             "theme": "R3",
             "filtered": true,
             "reason": "It models temporal disease-progression patterns for biomedical risk prediction, but the application is Alzheimer's disease and not small repeated-measures metabolomics or circadian data.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "System-Independent Retention Index Prediction via Multimodal Molecular Representation Learning",
-            "link": "https://doi.org/10.1021/acs.analchem.6c05729",
-            "relevance_score": 7,
-            "matched_arc": "Arc 3",
-            "theme": "",
-            "filtered": false,
-            "reason": "This provides a deep-learning retention-index prediction method for improving metabolite annotation in untargeted LC-MS, directly relevant to metabolomics processing though not specific to longitudinal LC-IM-MS.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
@@ -4851,26 +4611,6 @@
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
-            "title": "Pathway-Transformer: Integrating Transcript Variants and Biological Pathways for Cancer Phenotype Prediction",
-            "link": "https://doi.org/10.1093/bioinformatics/btag864",
-            "relevance_score": 2,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This is a static cancer transcriptomics phenotype-prediction model using pathway-informed transformers, with no time-course, circadian, metabolomics-processing, or mood-disorder component.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "OMIGAT: Multi-Feature Enhanced Collaborative Attention and Graph Convolution Model for Cancer Driver Gene Identification",
-            "link": "https://doi.org/10.1007/s12539-026-00887-8",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This multi-omics attention and graph-convolution model predicts cancer driver genes from static omics and networks, which does not address longitudinal time series, circadian rhythms, LC-MS processing, or mood disorders.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
             "title": "DNNGP-Pro: A multi-omics data integration platform for predictive modeling of complex traits and crop hybrid breeding",
             "link": "https://doi.org/10.1016/j.molp.2026.11.006",
             "relevance_score": 1,
@@ -4878,16 +4618,6 @@
             "theme": "",
             "filtered": true,
             "reason": "This crop-breeding multi-omics prediction platform is plant-focused and not about circadian rhythm detection, biomedical longitudinal ML, or LC-MS metabolomics processing.",
-            "date_fetched": "2026-12-07 22:32:10"
-        },
-        {
-            "title": "Multicenter CT-Based Deep Learning for Preoperative Nodal Risk Stratification in Papillary Thyroid Carcinoma",
-            "link": "https://doi.org/10.1177/10507256261502920",
-            "relevance_score": 1,
-            "matched_arc": "None",
-            "theme": "",
-            "filtered": true,
-            "reason": "This is primarily a multicenter CT deep-learning study for thyroid cancer with exploratory multi-omics analysis, not a longitudinal time-series or metabolomics/circadian methods paper.",
             "date_fetched": "2026-12-07 22:32:10"
         },
         {
