@@ -5609,6 +5609,256 @@
             "filtered": true,
             "reason": "It discusses leakage prevention, external validation, subgroup analysis and monitoring in medical ML, but the experiment is a standard static breast-cancer tabular classification task.",
             "date_fetched": "2026-12-07 22:32:10"
+        },
+        {
+            "title": "The relationship between regularity of nighttime rest behavior and depressive symptoms in everyday home-life using smartphone-based sensor data",
+            "link": "https://doi.org/10.1016/j.jad.2026.122761",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It relates depressive symptoms to multi-day nighttime behavioral regularity from smartphone step counts, but lacks molecular, metabolic, hormonal, clock-gene or omics measurements needed for the mood-disorder circadian biology arc.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "EO4PM generalized method to estimate Land Surface Phenology from time-series of satellite optical data",
+            "link": "https://doi.org/10.5194/isprs-archives-l-m-1-2026-171-2026",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an Earth-observation vegetation phenology processing method for satellite time series and has no biomedical, omics, circadian, LC-MS or longitudinal ML evaluation relevance.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "P-630. Performance of a Prototype Automated Sample-to-Analysis Microbial Whole-genome Sequencing Workflow",
+            "link": "https://doi.org/10.1093/ofid/ofag633.250",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper evaluates an automated microbial whole-genome sequencing workflow for pathogen identification and AMR profiling, unrelated to circadian omics, LC-MS metabolomics or longitudinal biomedical time-series ML.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Gut microbiome compositional dynamics in locally advanced rectal cancer patients undergoing Total Neoadjuvant Therapy: a prospective longitudinal study",
+            "link": "https://doi.org/10.3389/fmicb.2026.1970387",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It uses appropriate repeated-measures microbiome analyses in a longitudinal clinical cohort, but it does not address daily rhythms, metabolomics processing, mood disorders or machine-learning validation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Does having daily compassionate goals pay off in organisations? Linking resource-seeking behaviour and next-day life satisfaction",
+            "link": "https://doi.org/10.1108/jmp-12-2025-1242",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses intensive longitudinal modelling, the data are organisational psychology experience-sampling measures with no biomedical, omics, circadian or ML-method relevance.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "When does entrepreneurial identity grow? A conditional, enacted process model",
+            "link": "https://doi.org/10.1108/jrme-02-2026-0053",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study uses weekly within-person mixed-effects models in entrepreneurship research, but the application and methods are not relevant to biomedical rhythms, metabolomics or ML evaluation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "MALDI-TOF MS for Next-Generation Food Adulteration Screening: Combined Novel Matrices, Microfluidics, and Artificial Intelligence for High-Throughput and Precise Detection.",
+            "link": "https://doi.org/10.1021/acs.jafc.6c08837",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review covers MALDI-TOF MS and AI-assisted spectral interpretation for food adulteration, but it is not LC-MS/LC-IM-MS metabolomics processing or time-course biomedical analysis.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Abstract 5341: Aortic Haemodynamics Are Independent Longitudinal Determinants of Biventricular Function in Repaired Tetralogy of Fallot",
+            "link": "https://doi.org/10.1161/circ.154.suppl_1.5341",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It is a biomedical longitudinal mixed-effects analysis, but it focuses on cardiac haemodynamics without circadian biology, omics, LC-MS processing or machine-learning validation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Culture-Independent Bloodstream Infection Screening in Febrile Pediatric Patients Using Machine Learning-Assisted Au\u2013ZnO Nanorod SERS",
+            "link": "https://doi.org/10.2147/IJN.S647492",
+            "relevance_score": 9,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This small biomedical spectral-ML study directly demonstrates leakage risk by comparing inflated spectrum-level cross-validation with leave-one-patient-out validation, which is highly relevant to repeated-measures cohort evaluation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "A Fine-Grained Data Reconstruction Framework for Sparsely Sampled Industrial Time-Series",
+            "link": "https://doi.org/10.1109/TAI.2026.3717545",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The work proposes reconstruction of sparse industrial sensor time series, but it is non-biomedical and does not provide the validation, baseline, temporal deep-learning or foundation-model focus of BioTimeLab.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Abstract 936: From Redundant Metrics to New Insight: A Cross-Case Analysis of WSS-Derived Hemodynamic Features in the Internal Carotid Artery",
+            "link": "https://doi.org/10.1161/svi270000_936",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It extracts temporal and frequency-domain haemodynamic features from CFD simulations for vascular risk modelling, but lacks biomedical time-series ML evaluation or omics/rhythm relevance.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "GMUPC: a new package for global-minimum search of large uranyl peroxide clusters with machine learning potentials and DFT calculations",
+            "link": "https://doi.org/10.1007/s00894-026-07000-2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title, this is a computational chemistry package for uranyl peroxide clusters using ML potentials and DFT, unrelated to biomedical metabolomics, rhythms or time-series ML.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Deep Time-Series Models for Physiological Signal Interpretation and Predictive Health Analytics",
+            "link": "https://doi.org/10.36227/techrxiv.176422539.91812423/v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This review summarizes CNN, RNN, LSTM, GRU and Transformer models for physiological time-series interpretation, offering useful background but not a focused benchmark or small-cohort validation study.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "On Data Scaling in Tabular ML: More Data, Better Generalization?",
+            "link": "https://doi.org/10.48550/arXiv.2610.26794",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares GBDTs, MLPs and tabular foundation models under distribution shift and different validation choices, giving relevant baseline and evaluation context though on large non-biomedical tabular data.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "SMOTE extensions for abnormal minority instances in imbalanced time series classification",
+            "link": "https://doi.org/10.1007/s10791-026-10520-3",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It proposes SMOTE variants for imbalanced time-series classification with train-only augmentation and Bayesian BiLSTM uncertainty, useful as general background but not biomedical or subject-level.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "A Deep Ensemble Learning Model for Prediction of Attrition \u2013 Effect of Unbalanced Dataset",
+            "link": "https://doi.org/10.1007/978-3-032-19318-6_4",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It examines oversampling and deep ensemble models for imbalanced classification, but appears to be a generic attrition task with limited relevance to biomedical longitudinal evaluation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Systematic benchmarking of oversampling, undersampling, and hybrid sampling techniques using SMOTE-CCU+ with statistical validation and ablation analysis",
+            "link": "https://doi.org/10.1038/s41598-026-72493-z",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks resampling strategies with classifiers, MCC, ablation and statistical validation for imbalanced educational data, providing general imbalanced-learning evaluation background outside biomedicine.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Performance Overfitting Trade-Offs: Analysis of Under-Sampling Techniques for Imbalanced Classification",
+            "link": "https://doi.org/10.1109/ACCESS.2026.3742170",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It systematically compares under-sampling methods using F-measure, G-mean and overfitting gaps across imbalanced benchmark datasets, useful as general evaluation background but not biomedical or longitudinal.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Improving Imbalanced Data Classification Using Deep Learning",
+            "link": "https://doi.org/10.22399/ijcesen.3367",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares traditional models with an ensemble neural network using class weights and F1/AUC-PR objectives for fraud detection, offering only generic imbalanced-classification background.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Systematic Hyperparameter Optimization of Machine Learning Classifiers for Imbalanced Classification: An Empirical Study With Grid Search Cross-Validation",
+            "link": "https://doi.org/10.1109/ACCESS.2026.3741402",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It evaluates grid-search cross-validation and hyperparameter sensitivity for logistic regression, trees, random forests and XGBoost on imbalanced datasets, relevant to baseline tuning though outside biomedicine.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Statistical, Machine Learning and Deep Learning Methods for Missing Covariates: An Empirical Evaluation with Applications to Alzheimer's Disease Research",
+            "link": "https://www.semanticscholar.org/paper/471f00f8f0d108ee3f2ab78445d9567511d65a42",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It empirically compares statistical, ML and deep-learning approaches for missing covariates in biomedical data, useful for small biomedical ML workflows but not specific to longitudinal time series or metabolomics.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "A Novel Hybrid SMOTE-based Deep Extreme Learning Machine for Imbalanced Learning",
+            "link": "https://doi.org/10.2139/ssrn.7369518",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It combines SMOTE variants with a deep extreme learning machine for imbalanced binary classification, but provides only generic background and no biomedical longitudinal evaluation.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "A Comparative Evaluation of Hybrid Resampling Techniques for Class Imbalance",
+            "link": "https://doi.org/10.1109/ICECA70594.2026.11790111",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares hybrid resampling methods for imbalanced heart-disease classification using a common random forest and standard metrics, giving relevant but fairly generic baseline guidance.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Big Models, Small Gains: Frozen Forecasters as Classifiers on MONSTER",
+            "link": "https://www.semanticscholar.org/paper/571d4fb3d5a9fc5e04f7a198c53927dab7b7e78f",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It benchmarks Chronos-Bolt and other frozen forecasting foundation models for time-series classification under scarce labels against strong baselines and random-weight controls, directly informing BioTimeLab evaluation practice.",
+            "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "An oversampling algorithm to balance high-dimensional and noisy data",
+            "link": "https://doi.org/10.1007/s00500-026-11474-w",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It proposes and statistically evaluates a clustering-based oversampling method for noisy high-dimensional imbalanced datasets, which is potentially useful background for omics-like data but not biomedical or longitudinal.",
+            "date_fetched": "2026-12-07 23:14:50"
         }
     ]
 }
