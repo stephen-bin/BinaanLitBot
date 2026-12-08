@@ -5859,6 +5859,146 @@
             "filtered": false,
             "reason": "It proposes and statistically evaluates a clustering-based oversampling method for noisy high-dimensional imbalanced datasets, which is potentially useful background for omics-like data but not biomedical or longitudinal.",
             "date_fetched": "2026-12-07 23:14:50"
+        },
+        {
+            "title": "Temporal Transcriptomic and Structural Profiling of the Mouse Retina Across the Light-Dark Cycle.",
+            "link": "https://doi.org/10.1096/fj.202603600RR",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates a mammalian light-dark-cycle transcriptomic time course, useful as circadian omics background, but the lack of abstract and non-metabolomics retinal focus limit direct usability.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
+            "link": "https://arxiv.org/abs/2612.10634v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly addresses leakage-aware evaluation for repeated biomedical recordings using subject-wise cross-validation, non-overlapping candidates, and bootstrap intervals, making it highly relevant to BioTimeLab validation practice.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Covariate-informed multiple testing via the conditional local false discovery rate with applications to microbiome data",
+            "link": "https://arxiv.org/abs/2612.10252v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it is a high-dimensional omics multiple-testing method with microbiome and metabolite covariates, it does not address rhythms, longitudinal metabolomics processing, mood disorders, or time-series ML evaluation.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "EPOC: Exact Parallel Online Clustering",
+            "link": "https://arxiv.org/abs/2612.09859v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a generic online clustering acceleration paper without biomedical, longitudinal, metabolomics, circadian, or evaluation content relevant to the specified arcs.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
+            "link": "https://arxiv.org/abs/2612.09842v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The patient-wise partitioning to avoid slice-level leakage is relevant to grouped biomedical validation, but the main contribution is static MRI segmentation rather than longitudinal time-series modelling.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Domain-Knowledge-Guided Hybrid Framework for Children's Gait Visual Analysis",
+            "link": "https://arxiv.org/abs/2612.09489v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It discusses small-sample clinical machine learning with domain-informed features, temporal smoothing, hybrid baselines, and validation concerns, but the gait keypoint task is far from metabolomics or circadian biomedical time series.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Foundation Model Challenge for Ultrasound Image Analysis",
+            "link": "https://arxiv.org/abs/2612.08724v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This benchmark concerns ultrasound image foundation models and private imaging subtasks, with little connection to longitudinal biomedical time series, metabolomics, circadian analysis, or mood disorders.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Interpretable Candidate Ranking for Label-Efficient Carotid Ultrasound Annotation Assistance",
+            "link": "https://arxiv.org/abs/2612.08596v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "The paper is modestly relevant for its group-disjoint cross-validation and comparison of random-forest candidate ranking with U-Net under low labels, but it is an imaging annotation task rather than longitudinal biomedical time-series modelling.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Third-order dc conductivity in the velocity-gauge Keldysh formalism: field-induced distribution corrections and multiband geometric cancellations",
+            "link": "https://arxiv.org/abs/2612.08493v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This condensed-matter physics theory paper has no relevant biomedical, metabolomics, circadian, mood-disorder, or time-series ML content.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Mastering Pressure Pain Threshold Measurements: A Longitudinal Reproducibility Study to Evaluate How Assessor and Participant Experience Reduces Measurement Error.",
+            "link": "https://doi.org/10.1002/ejp.70468",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests longitudinal measurement reproducibility, but it concerns pressure pain thresholds rather than omics, circadian biology, mood disorders, LC-MS processing, or machine learning validation.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management: A Scientific Statement From the American Heart Association.",
+            "link": "https://doi.org/10.1161/CIR.0000000000001487",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a clinical imaging and management statement for myocardial inflammation with no connection to circadian omics, metabolomics processing, mood disorders, or longitudinal time-series ML.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Advances in Use of Capillary Electrophoretic Methods in Analytical Comparability Studies of Biosimilars.",
+            "link": "https://doi.org/10.1002/elps.70201",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It is an analytical chemistry review for biosimilar comparability using capillary electrophoresis, not LC-MS metabolomics processing, annotation, or time-course omics.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Noninvasive Detection of Trisomy 21 (Down Syndrome) in Maternal Blood Using Imaging Flow Cytometry.",
+            "link": "https://doi.org/10.1002/cyto.a.70086",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This diagnostic imaging flow-cytometry paper is unrelated to circadian rhythms, metabolomics, mood disorders, LC-MS workflows, or longitudinal biomedical time-series ML.",
+            "date_fetched": "2026-12-08 14:03:06"
+        },
+        {
+            "title": "Generation and behavioral characterization of growth hormone receptor knockout rats with a miniature phenotype.",
+            "link": "https://doi.org/10.1538/expanim.26-0105",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although the rat model has metabolic and lipid phenotyping, it does not study circadian rhythms, mood disorder biology, metabolomics time courses, LC-MS processing, or relevant ML methods.",
+            "date_fetched": "2026-12-08 14:03:06"
         }
     ]
 }
