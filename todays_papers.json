@@ -269,6 +269,246 @@
             "filtered": false,
             "reason": "The toolbox uses cross-validation for high-dimensional biomedical connectome prediction and biomarker evaluation, which is relevant background for validation practice but not longitudinal or time-series focused.",
             "date_fetched": "2026-12-09 15:53:39"
+        },
+        {
+            "title": "Mistimed feeding reprograms the circadian organization of hepatic lipid metabolism",
+            "link": "https://doi.org/10.1152/ajpendo.90107.2026",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "Mouse time-resolved transcriptomics and quantitative lipidomics are used to study circadian hepatic lipid rhythms under feeding-time misalignment, but the non-human focus limits direct applicability.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Chronic Stress, Obesity, and Cardiometabolic Risk: Current Evidence and Emerging Insights",
+            "link": "https://doi.org/10.1055/a-2999-3436",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad narrative review of stress, obesity and cardiometabolic risk with only passing mention of circadian misalignment and no omics, mood-disorder biology, LC-MS processing or longitudinal ML method.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Metabolite profiling reveals potential biomarkers for distinguishing between MDD and BD in depressive states",
+            "link": "https://doi.org/10.1038/s41598-026-83275-y",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "Untargeted LC-MS/MS serum metabolomics is used to identify and validate candidate biomarkers distinguishing bipolar disorder from major depressive disorder during depressive episodes.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Non-coding RNAs at the neuroimmune interface of depression: a critical narrative review of cellular states and translational challenges",
+            "link": "https://doi.org/10.3389/fimmu.2026.1993966",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The review covers molecular ncRNA mechanisms and biomarkers in depression, but it is not circadian, metabolic, metabolomic or method-focused.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Gangguan Bipolar: Tinjauan Literatur Mengenai Gejala, Faktor Risiko, dan Penanganannya",
+            "link": "https://doi.org/10.62379/jipk.v3i3.2739",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad clinical narrative review of bipolar symptoms, risk factors and management with only a general mention of circadian rhythm disturbance and no molecular or omics data.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Plasma proteomic profiling reveals neurodegenerative signatures in hospitalized patients with major depressive disorder",
+            "link": "https://doi.org/10.1177/13872877261511301",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This study reports plasma proteomic signatures in major depressive disorder, providing molecular biomarker background but not circadian or metabolomic evidence.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Exploring the Mitochondrial Transcriptome: A Comparative Analysis of Blood Gene Signatures in Bipolar Disorder and Schizophrenia",
+            "link": "https://doi.org/10.1111/bdi.70228",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The paper analyses blood mitochondrial gene expression in bipolar disorder and schizophrenia and links altered genes to metabolic pathways, making it relevant molecular background for severe mental illness biology.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Orexin antagonism to target mechanisms of suicide risk in Veterans with major depressive disorder: study protocol for a proof-of-concept clinical trial conducted at the James J Peters VA Medical Center",
+            "link": "https://doi.org/10.1136/bmjopen-2026-121632",
+            "relevance_score": 3,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "The trial targets the orexin sleep-wake system in major depressive disorder, but it is a protocol without molecular rhythm measurements or omics data.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Adiponectin mimetics in major depressive disorder: A translational review of central target engagement and patient stratification",
+            "link": "https://doi.org/10.1016/j.yfrne.2026.101311",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This translational review concerns metabolic and inflammatory stratification in major depressive disorder, but it lacks circadian, longitudinal omics or LC-MS methodology.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Plasma metabolic signatures associated with cognitive impairment and two-year cognitive change in schizophrenia",
+            "link": "https://doi.org/10.1007/s00406-026-02425-5",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "From the title, this appears to study plasma metabolic signatures in schizophrenia with longitudinal cognitive change, but the missing abstract requires a conservative score.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+            "link": "https://www.semanticscholar.org/paper/abd4c18760ac4854bf9cc58b87aba293269bc3f3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This paper is about autoregressive video generation, which is a hard exclusion.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Longitudinal plasma glycoprofiling reveals N-glycosylation of complement component 3 linked to islet autoimmunity in at-risk children",
+            "link": "https://doi.org/10.3389/fimmu.2026.1987506",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses longitudinal plasma LC-MS glycoprofiling and mixed models, the focus is type 1 diabetes autoimmunity rather than rhythm analysis, metabolomics processing or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "FA-DETR: A Structure-Prior and Feature-Alignment-Enhanced Real-Time Detection Transformer for Small-Object Detection in UAV Imagery",
+            "link": "https://doi.org/10.3390/electronics15235725",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an object-detection method for UAV imagery and has no relevance to biomedical longitudinal time series, omics or circadian analysis.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "LC-MS/MS quantification of trimethylamine N-oxide in plasma and volumetric absorptive microsamples: analytical validation and feasibility in pediatric kidney transplant recipients",
+            "link": "https://doi.org/10.1016/j.cca.2026.122894",
+            "relevance_score": 4,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper validates a targeted LC-MS/MS assay and microsampling approach with matrix effects, stability and longitudinal feasibility considerations, but it is not untargeted metabolomics processing.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Steroid Hormone profiles,Amino Acid Metabolism and AKT1 signaling in children with Developmental Dyslexia",
+            "link": "https://doi.org/10.1016/j.envpol.2026.129669",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This LC-MS/MS endocrine and metabolomic study concerns developmental dyslexia, not severe mental illness, circadian biology, LC-MS processing or longitudinal ML.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Perfluoroalkyl substances in breast Milk of Taiwanese mothers: Postpartum trends and determinants of variation",
+            "link": "https://doi.org/10.1016/j.etap.2026.105216",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study measures PFAS by LC-MS/MS and examines postpartum trends, but it is environmental exposure biomonitoring with no relevant omics, rhythm or ML method.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "What remains after the encounter? Making psychiatric nursing knowledge visible and transmissible",
+            "link": "https://doi.org/10.1108/mhsi-10-2026-0411",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This qualitative psychiatric nursing paper has no relevant molecular, circadian, metabolomics, LC-MS processing or machine-learning content.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Damage\u2013compensation imbalance: a testable two-axis integrative framework for aging",
+            "link": "https://doi.org/10.1007/s10522-026-10545-7",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and only a general aging-framework title, there is no clear connection to the defined arcs.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "MAST: A QGIS plugin for pixel-wise spatiotemporal trend analysis of raster time series using the Mann-Kendall test and Sen\u2019s slope estimator",
+            "link": "https://doi.org/10.1007/s12145-026-02350-0",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a geospatial raster time-series trend-analysis plugin, not a biomedical longitudinal ML or omics rhythm method.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Mechanistic PK/PD modeling of in vivo dose\u2013exposure\u2013response and antiviral persistence in HBV siRNA therapy",
+            "link": "https://doi.org/10.1007/s10928-026-10082-3",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper models longitudinal antiviral biomarker trajectories with mechanistic PK/PD methods, but it is not circadian, metabolomic, LC-MS-processing or machine-learning validation work.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Oil Price Volatility and SME Survival in Nigeria\u2019s Non-Oil Manufacturing Sector: A Threshold Regression Analysis",
+            "link": "https://doi.org/10.46654/kbjpaa21",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an energy/finance-related econometric forecasting and survival-analysis application, which is a hard exclusion unless it is a general time-series benchmark.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "PANCREATIC BETA CELL REPLACEMENT USING HUMAN PLURIPOTENT STEM CELLS: MOLECULAR FOUNDATIONS AND CRITICAL EVALUATION OF CLINICAL EVIDENCE IN TYPE 1 DIABETES",
+            "link": "https://doi.org/10.30574/gscarr.2026.29.3.0365",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review of stem-cell-derived beta-cell replacement in type 1 diabetes has no relevant circadian, metabolomics, LC-MS processing or longitudinal ML content.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "Genome-Coordinate Pretraining Captures Sample-Conditioned Variation Across Pan-Cancer Multi-Omics",
+            "link": "https://doi.org/10.3390/biology15232272",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses Transformer pretraining for multi-omics representation learning, it is not focused on longitudinal biomedical time series, circadian phase prediction or metabolomics evaluation.",
+            "date_fetched": "2026-12-10 01:17:40"
+        },
+        {
+            "title": "H2O: A Foundation Model Bridging Histopathology to Spatial Multi-Omics Profiling",
+            "link": "https://doi.org/10.64898/2026.04.21.717342",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a computer-vision foundation model for inferring spatial omics from histopathology images, with no longitudinal time-series, circadian or metabolomics-processing relevance.",
+            "date_fetched": "2026-12-10 01:17:40"
         }
     ]
 }
