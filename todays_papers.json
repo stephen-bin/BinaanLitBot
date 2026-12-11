@@ -379,6 +379,116 @@
             "filtered": true,
             "reason": "From the title alone this appears to be a generic static clinical classification study, with no evidence of longitudinal time-series validation, metabolomics, or circadian modelling.",
             "date_fetched": "2026-12-10 17:41:07"
+        },
+        {
+            "title": "ChinaTidalVSC: a 10 m wall-to-wall dataset of vegetation structural complexity in China's tidal wetlands derived from LiDAR-based relative entropy and AlphaEarth Foundation data",
+            "link": "https://doi.org/10.5194/essd-18-9407-2026",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a remote-sensing wetland mapping dataset using LiDAR, AlphaEarth embeddings and an MLP, with no biomedical longitudinal time-series, omics, circadian or LC-MS processing relevance.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Coordinated Changes in Microbial Functional Potential and Flavor Metabolism During Long-Term Storage of Medium\u2013High-Temperature Daqu",
+            "link": "https://doi.org/10.3390/foods15244424",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses LC-MS and time-series clustering of metabolites across storage months, it concerns microbial food fermentation rather than circadian rhythms, biomedical metabolomics processing, or transferable evaluation methods.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Time-dependent matrikine release from decellularized lung extracellular matrix hydrogels modulates alveolar epithelial cell response.",
+            "link": "https://doi.org/10.1177/22808000261485152",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a biomaterials/proteomics study of protein-fragment release kinetics from lung hydrogels, not metabolomics processing, circadian analysis, mood disorder biology, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+            "link": "https://arxiv.org/abs/2612.16195v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It proposes a continuous-time neural framework for learning non-Markovian dynamical timing laws and validates on bacterial longitudinal measurements, making it relevant background for temporal modelling but not specific to biomedical repeated-measures evaluation or omics.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "$P$-wave isobars in the infinite-volume unitary approach and their analytic continuation",
+            "link": "https://arxiv.org/abs/2612.15954v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a theoretical particle-physics paper on three-body amplitudes and has no connection to circadian biology, metabolomics, LC-MS processing, or biomedical time-series ML.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "The Tail Wags the Graviton: Breakup, Exchange, and Einstein Amplitudes in Matrix Theory",
+            "link": "https://arxiv.org/abs/2612.15944v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a theoretical physics paper on Matrix theory and graviton scattering, unrelated to the PhD or BioTimeLab topics.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Does embedding impact classification performance ? A small sample perspective",
+            "link": "https://doi.org/10.64898/2026.11.24.768658",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares deep and shallow neural networks with dimensionality-reduction embeddings against an XGBoost baseline on a small high-dimensional microbiome classification dataset, useful for small-sample tabular bio-ML despite lacking longitudinal subject-level validation.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "High-performance deep learning for metastatic breast cancer classification using a minimal feature representation",
+            "link": "https://doi.org/10.1007/s44163-026-02442-2",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It develops a pruned feedforward neural network for static clinical breast-cancer classification with reduced tabular features, but it lacks longitudinal time-series data, repeated-measures validation, or strong relevance to omics rhythms.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Model Selection for Deep Learning with Gradient Norms: An Empirical Study",
+            "link": "https://doi.org/10.21203/rs.3.rs-2408527/v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a general deep-learning model-selection study using gradient norms, with no specific focus on biomedical longitudinal data, leakage-aware validation, small repeated-measures cohorts, or time-series architectures.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Regularized ensemble polygenic risk prediction with GWAS summary statistics",
+            "link": "https://doi.org/10.1038/s41588-026-02844-z",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It presents an ensemble method for polygenic risk scores from GWAS summary statistics, which is biomedical prediction but not longitudinal time-series ML, circadian mood-disorder biology, or metabolomics processing.",
+            "date_fetched": "2026-12-11 04:05:09"
+        },
+        {
+            "title": "Building from the ground up: augmentation strategies to improve protein language model performance on protein sets",
+            "link": "https://doi.org/10.64898/2026.10.20.760553",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper studies augmentation for protein language models on limited biological datasets and reports MCC, but it is not about time-series foundation models, longitudinal validation, circadian modelling, or metabolomics.",
+            "date_fetched": "2026-12-11 04:05:09"
         }
     ]
 }
