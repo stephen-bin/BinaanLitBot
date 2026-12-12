@@ -359,6 +359,166 @@
             "filtered": true,
             "reason": "This review concerns nanocluster synthesis and sensing platforms, not circadian or metabolomics time series, LC-MS processing, mood-disorder biology, or relevant ML validation.",
             "date_fetched": "2026-12-11 18:59:17"
+        },
+        {
+            "title": "Bisphenols and obesity: organ-specific mechanisms linking endocrine disruption to metabolic dysfunction",
+            "link": "https://doi.org/10.3389/fendo.2026.2044664",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad review of endocrine disruptors and obesity with only a passing mention of circadian regulators and no omics rhythm, mood-disorder, LC-MS processing, or longitudinal ML method.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Metabolic resilience in pregnancy with thyroid or glucose dysregulation: A systematic review and meta-analysis of protective phenotypes",
+            "link": "https://doi.org/10.4103/trp.trp_71_26",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it mentions circadian regulation, multi-omics biomarkers, and AI in pregnancy, it is a broad resilience review without usable circadian omics, metabolomics processing, severe mental illness, or time-series ML content.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Guilingji ameliorates diarrhea in aged rats by regulating the circadian rhythmicity of &lt;i&gt;Veillonella&lt;/i&gt; and bile acids with modulation of the FXR/NF-\u03baB signaling pathway",
+            "link": "https://doi.org/10.3389/fphar.2026.1988266",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "The study applies multi-omics rhythmicity analysis to gut microbiota and bile-acid metabolites in aged rats, which is relevant to omics rhythm detection but is animal, gut-focused, and not LC-MS human metabolomics in mood disorders.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Sleep as Obligate Phenotypic Switching: An Ultimate Explanation for Temporal Niche Partitioning",
+            "link": "https://doi.org/10.32942/x2gx1n",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an evolutionary theory of sleep and biological rhythms, with no computational rhythm analysis, omics data, mood-disorder biology, metabolomics processing, or biomedical time-series ML.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Tipping point aotearoa: biological rhythms of recovery in mood disorders",
+            "link": "https://doi.org/10.1186/s12888-026-08967-1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This mood-disorder protocol uses actigraphy-derived 24-hour rest-activity rhythms and clinical ratings to predict recovery, but lacks molecular, metabolic, hormonal, or omics measurements.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Exploring Psychological Stress on Organ Health with a Focus on Internal Medicine and Psychiatry: A Scoping Review",
+            "link": "https://doi.org/10.14738/bjhr.1306.12834",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review discusses stress, HPA-axis cortisol, and psychiatric comorbidity including bipolar disorder, but it is not specifically circadian, molecularly rhythmic, metabolomic, or methodologically useful for the project.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Neuroimmune\u2013Glymphatic\u2013Circadian Axis in Neuropsychiatric Disorders: A Transdiagnostic Framework Linking Sleep, Brain Clearance, and Inflammation",
+            "link": "https://doi.org/10.14738/bjhr.1306.12762",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This narrative review links CLOCK\u2013BMAL1/PER\u2013CRY pathways, inflammation, sleep, and neuropsychiatric disorders including depression and bipolar disorder, but it is hypothesis-generating and not metabolomics-focused.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Systems analysis of viral respiratory infections identifies distinct host-microbe-metabolite states in nasal mucosa",
+            "link": "https://doi.org/10.1016/j.isci.2026.118425",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study includes untargeted metabolomics and some repeated-sampling-aware analyses, but it is about respiratory infection states rather than circadian rhythms, mood disorders, LC-MS processing, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Effect of the 75-g Oral Glucose Tolerance Test on Fetal Cardiac Function in Healthy Pregnancies: Prospective Observational Study Using the Modified Myocardial Performance Index",
+            "link": "https://doi.org/10.1007/s44411-026-00991-7",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title, this appears to be an obstetric cardiac-function study with no circadian, omics, metabolomics-processing, mood-disorder, or time-series ML relevance.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Association of Noninvasive Systolic Blood Pressure Trajectories With Major Adverse Cardiovascular and Cerebrovascular Events in Patients With Acute Myocardial ischemic Syndromes: A Retrospective Study Using the MIMIC-IV Database",
+            "link": "https://doi.org/10.1093/ehjopen/oeag231",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It models longitudinal ICU blood-pressure trajectories with group-based trajectory modeling and outcome regression, but lacks circadian or omics content and does not address the Arc 4 validation or temporal deep-learning themes directly.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Vowel Acoustic Differences Between Cognitively Unimpaired APOE-\u00ce\u00b54 Carriers and Noncarriers",
+            "link": "https://doi.org/10.64898/2026.12.09.26370088",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title alone, this speech-acoustics/APOE study has no clear link to circadian omics, mood-disorder biology, LC-MS processing, or longitudinal biomedical time-series ML.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Opening the incubation black box: a microfoundational framework of cognitive-behavioral transformation and mechanism-specific institutional contingency",
+            "link": "https://doi.org/10.1108/jepp-08-2026-0195",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an entrepreneurship and business-incubation theory paper, so it is unrelated to biomedical rhythms, metabolomics, mood disorders, or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Why some emergency maneuvers succeed: Interpretable behavior graphs from expert drivers to automated control",
+            "link": "https://doi.org/10.1016/j.aap.2026.108798",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This automated-driving study uses behavior graphs and control trajectories for emergency maneuvers, which is outside the biomedical and omics scope of the screening task.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Non-Intrusive Behavioral Health Monitoring Framework Using Residential Smart Meter Data and Spatiotemporal Deep Learning",
+            "link": "https://doi.org/10.69888/ftshsl.2026.000857",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It uses a GNN plus Transformer autoencoder over 24-hour smart-meter behavioural sequences to detect health-related anomalies against a circadian baseline, making it useful background for temporal deep learning but not close to omics or small repeated-measures cohorts.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Transferability-Aware Cross-cohort Transfer Learning for Multi-omics Breast Cancer Subtype Classification",
+            "link": "https://doi.org/10.21203/rs.3.rs-11282269/v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The paper evaluates cross-cohort transfer learning for multi-omics biomedical classification using TCGA and METABRIC, which is relevant as background on external validation and cohort shift but is not longitudinal or time-resolved metabolomics.",
+            "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Braided vs Laser-Cut Stents in Venous Sinus Stenting for Pulsatile Tinnitus: A Systematic Review and Meta-Analysis",
+            "link": "https://doi.org/10.3174/ajnr.a9451",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This meta-analysis of venous sinus stenting for pulsatile tinnitus is clinically unrelated to circadian rhythms, metabolomics, mood disorders, LC-MS processing, or biomedical time-series ML.",
+            "date_fetched": "2026-12-12 04:02:30"
         }
     ]
 }
