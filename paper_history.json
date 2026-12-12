@@ -7709,6 +7709,156 @@
             "filtered": true,
             "reason": "This meta-analysis of venous sinus stenting for pulsatile tinnitus is clinically unrelated to circadian rhythms, metabolomics, mood disorders, LC-MS processing, or biomedical time-series ML.",
             "date_fetched": "2026-12-12 04:02:30"
+        },
+        {
+            "title": "Effects of heated yoga on salivary cortisol in adults with major depressive disorder: A secondary analysis of a randomized controlled trial",
+            "link": "https://doi.org/10.1016/j.cpnec.2026.100400",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates hormonal cortisol measurement in major depressive disorder, relevant to mood-disorder psychoneuroendocrinology but with no clear circadian, bipolar or metabolomics component from the available information.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Clinical state, kynurenine pathway metabolism, and cognitive function in schizophrenia: Comparison with euthymic bipolar disorder and healthy controls",
+            "link": "https://doi.org/10.1016/j.jpsychires.2026.12.019",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This measures serum kynurenine-pathway metabolites and inflammatory markers in schizophrenia, euthymic bipolar disorder and controls, making it relevant to metabolic biomarkers in severe mental illness though not to time-resolved metabolomics.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Are the parts more than the sum? - Comparing domain-specific and aggregate depression measures in their associations with diurnal cortisol",
+            "link": "https://doi.org/10.1016/j.psyneuen.2026.108125",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The study models associations between depression-related symptom domains and diurnal salivary cortisol parameters using mixed models, relevant as mood-disorder hormonal rhythm background but not omics or bipolar-specific.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Enhancing Postdischarge Depression Surveillance With a Digital Biomarker: Protocol for a Mixed Methods Study and Randomized Controlled Trial",
+            "link": "https://doi.org/10.2196/101907",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This is a protocol for longitudinal smartphone passive-sensing prediction of depression recurrence using ConvLSTM models, relevant to biomedical temporal deep learning but with no results yet and no omics data.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Efficient Low-Cost Stable Isotope/Chemical Derivatization-Based Quantification of Desmosines Using MALDI Digital Ion Trap Mass Spectrometry.",
+            "link": "https://doi.org/10.1002/rcm.70222",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a targeted MALDI mass-spectrometry quantification method for desmosines rather than LC-MS metabolomics processing, longitudinal QC or rhythm analysis.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Type 1 diabetes and the gut microbiome: the gap between mechanism and reproducible causality.",
+            "link": "https://doi.org/10.1042/BCJ20250134",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests a review or perspective on type 1 diabetes and gut microbiome causality, with no clear link to circadian omics, mood disorders, LC-MS processing or longitudinal time-series ML.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "GazeManifold: Learning Canonical Gaze Embeddings for Interpretable and Mapping-Efficient Gaze Estimation",
+            "link": "https://doi.org/10.1109/TPAMI.2026.3738559",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a computer-vision gaze-estimation method and does not address biomedical longitudinal time series, omics, circadian rhythms or mood-disorder biology.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "An effective cancer classification framework with optimization based dual attention transformer using gene expression data",
+            "link": "https://doi.org/10.1007/s00335-026-10300-w",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title indicates static cancer classification from gene-expression data using a transformer, but it is not longitudinal, circadian, mood-disorder-focused or relevant to metabolomics processing.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Comparative analysis of machine learning methods for primary selection of diagnostic miRNAs based on small sample size data",
+            "link": "https://doi.org/10.1007/s12032-026-03611-0",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "The title suggests a comparison of machine-learning methods for diagnostic miRNA selection under small-sample conditions, useful background for small high-dimensional biomedical ML baselines but not longitudinal or circadian.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "A Fast and Scalable Clustering Framework for Atom Probe Tomography via YOLOv11 Segmentation.",
+            "link": "https://doi.org/10.1093/mam/ozag133",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This concerns clustering or segmentation for atom probe tomography materials data and has no usable connection to biomedical time series, metabolomics or circadian analysis.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Validation and PROMIS physical function crosswalk of the HAQ-DI in idiopathic inflammatory myopathies: a study from the MyoCite registry.",
+            "link": "https://doi.org/10.1093/rheumatology/keag693",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a clinical instrument validation and crosswalk study in inflammatory myopathies, without circadian, omics, metabolomics-processing or longitudinal ML relevance.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Association between retinal ischemic perivascular lesions and cardiovascular disease: A systematic review and meta-analysis.",
+            "link": "https://doi.org/10.1111/aos.70285",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This systematic review and meta-analysis on retinal lesions and cardiovascular disease does not fit any of the circadian, metabolomics, mood-disorder biology or BioTimeLab ML arcs.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Right ventricular remodelling phenotypes in hypoplastic left heart syndrome: implications for risk stratification and early intervention.",
+            "link": "https://doi.org/10.1017/S1047951126125232",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper appears focused on cardiac remodelling phenotypes and clinical risk stratification, with no evident rhythm, omics-processing or longitudinal biomedical ML method relevant to the project.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "N70 Suppression with Maintained N20 Detectability During Propofol Anaesthesia in Neurologically Intact Surgical Probands: Implications for SSEP-Based Neuroprognostication.",
+            "link": "https://doi.org/10.1016/j.resuscitation.2026.111428",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This concerns somatosensory evoked potentials during anaesthesia and neuroprognostication, not circadian biology, metabolomics or machine learning for longitudinal biomedical data.",
+            "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Engineering Morphogenesis: A Biophysical Framework for Next-Generation Organ Engineering.",
+            "link": "https://doi.org/10.1002/adhm.72128",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This biophysical organ-engineering framework is unrelated to circadian omics, mood-disorder biology, LC-MS metabolomics workflows or longitudinal time-series ML.",
+            "date_fetched": "2026-12-12 17:41:16"
         }
     ]
 }
