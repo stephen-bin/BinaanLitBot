@@ -7859,6 +7859,86 @@
             "filtered": true,
             "reason": "This biophysical organ-engineering framework is unrelated to circadian omics, mood-disorder biology, LC-MS metabolomics workflows or longitudinal time-series ML.",
             "date_fetched": "2026-12-12 17:41:16"
+        },
+        {
+            "title": "Genome-Wide Transcriptomics Uncovers a Lung-to-Aorta Inflammatory Program Driving Influenza-Induced Atherosclerosis Exacerbation",
+            "link": "https://doi.org/10.64898/2026.10.22.761022",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Mouse bulk RNA-seq of influenza-driven atherosclerosis has no circadian, mood-disorder, LC-MS processing, or longitudinal time-series ML component relevant to the project.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "The Three Clocks of Tobacco Harm: Exposure Misclassification, Molecular Persistence and Disease Risk",
+            "link": "https://doi.org/10.20944/preprints202610.2431.v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it discusses repeated molecular sampling and validation concepts, its 'clocks' are conceptual tobacco-risk timescales rather than circadian biology, omics rhythm analysis, LC-MS processing, or longitudinal time-series ML.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "AMSformer: A Transformer for Multi-channel Temporal Feature Modeling in Physiological Signal Classification",
+            "link": "https://doi.org/10.21203/rs.3.rs-11492766/v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It proposes a Transformer architecture for multi-channel biomedical physiological time-series classification and reports subject-independent evaluation, making it relevant as a temporal deep-learning benchmark though not metabolomics-specific.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "A machine learning framework for evolutionary model classification",
+            "link": "https://doi.org/10.64898/2026.11.20.768158",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper concerns likelihood-free evolutionary model classification from phylogenetic comparative data and lacks biomedical longitudinal time series, omics rhythms, mood disorder biology, or LC-MS processing relevance.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "Estimating Stability of Individual-Specific Predictions from AI-based prediction models using Bootstrap and Cross-validation Resampling",
+            "link": "https://www.semanticscholar.org/paper/8e9c82f7b19d46cc3088144135e489d7c287eb18",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly studies how bootstrap and cross-validation resampling estimate prediction instability in clinical ML models, with practical implications for validation reliability in small biomedical datasets.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "A Methodologically Robust XGBoost Framework for Balanced Chronic Kidney Disease Prediction",
+            "link": "https://doi.org/10.25258/ijddt.16.58s.155",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It uses XGBoost with class-imbalance handling, cross-validation and claimed leakage avoidance for a static CKD prediction task, but lacks longitudinal or repeated-measures structure.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "A Review of Techniques for Regularization",
+            "link": "https://www.semanticscholar.org/paper/f817137b778b4b2596f99873de769cfceb7f7e36",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With only a generic title and no abstract, it can only be treated as broad ML background and not specifically relevant to longitudinal biomedical time-series evaluation or omics methods.",
+            "date_fetched": "2026-12-13 02:38:53"
+        },
+        {
+            "title": "When Are Linear Classifiers Sufficient? A Re-evaluation and Conditional Boundary Exploration Based on OpenML",
+            "link": "https://doi.org/10.54097/xssbv193",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks when simple linear classifiers are competitive across many OpenML datasets, supporting the BioTimeLab emphasis on strong simple baselines, but it is not biomedical or time-series-specific.",
+            "date_fetched": "2026-12-13 02:38:53"
         }
     ]
 }
