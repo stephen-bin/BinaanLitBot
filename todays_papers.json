@@ -119,6 +119,46 @@
             "filtered": false,
             "reason": "This proposes a multivariate time-series classification method with lagged channel graphs and Transformer comparisons under missing-channel conditions, but it is evaluated mainly on industrial and general benchmark datasets.",
             "date_fetched": "2026-12-13 16:58:18"
+        },
+        {
+            "title": "Circadian immune rhythms shape daily oscillations in human biological age",
+            "link": "https://arxiv.org/abs/2612.17687v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "Human serial blood methylation and transcriptomic time-series data are analysed for 24-hour oscillations, highlighting time-of-day and circadian phase effects in omics studies, though it is not metabolomics or mood-disorder focused.",
+            "date_fetched": "2026-12-14 02:22:26"
+        },
+        {
+            "title": "Deep learning of multi-year routine clinical data identifies five lupus disease clusters with distinct clinical, serological, and cellular profiles",
+            "link": "https://doi.org/10.64898/2026.12.09.26370091",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": true,
+            "reason": "From the title it appears to use deep learning on longitudinal routine clinical biomedical data, but without an abstract there is no clear evidence of transferable time-series methodology, validation practice, or relevance to omics.",
+            "date_fetched": "2026-12-14 02:22:26"
+        },
+        {
+            "title": "Serial Amplitude-Integrated Electroencephalography and the Burdjalov Score in Preterm Infants: A Prospective Longitudinal Bedside Study in the Neonatal Care Unit",
+            "link": "https://doi.org/10.1016/j.pediatrneurol.2026.10.009",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a longitudinal neonatal EEG maturation and scoring reproducibility study, but it lacks circadian biology, omics, LC-MS processing, or machine-learning methodology relevant to the project.",
+            "date_fetched": "2026-12-14 02:22:26"
+        },
+        {
+            "title": "Comparative Evaluation of Glucose Dynamics in Patients with Type 1 Diabetes Based on Simulated and Real Data",
+            "link": "https://doi.org/10.3390/diagnostics16233908",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "The paper compares linear regression, LSTM, and XGBoost for biomedical continuous glucose time-series prediction using simulated and real patient data, making it useful background for temporal model benchmarking but outside metabolomics and circadian analysis.",
+            "date_fetched": "2026-12-14 02:22:26"
         }
     ]
 }
