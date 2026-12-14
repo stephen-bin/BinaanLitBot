@@ -1,0 +1,114 @@
+{
+    "papers": [
+        {
+            "title": "Psychological resilience in major depressive disorder: Associations with adverse childhood experiences, ceramide-centered lipid remodeling, microbial translocation, and clinical phenotypes",
+            "link": "https://doi.org/10.64898/2026.12.11.26370215",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates lipid and microbial-translocation biomarkers in major depressive disorder, making it relevant to biological mechanisms in mood disorders but not specifically circadian, bipolar, or time-resolved metabolomics.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Immune-Kynurenine Transcriptional Coupling in Major Depressive Disorder With and Without Generalized Anxiety Disorder: A Whole-Blood Transcriptomic Analysis",
+            "link": "https://doi.org/10.64898/2026.12.11.26369919",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is a whole-blood transcriptomic study of immune-kynurenine biology in major depressive disorder, relevant to molecular mood-disorder biology but not focused on circadian rhythms or metabolomics time courses.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Noise as a Systemic Neurotoxic Stressor: A Three-Stage Cascade from Cochlear Bioenergetics to Circuit Maladaptation.",
+            "link": "https://doi.org/10.1016/j.bbr.2026.116619",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests a neurotoxicity or stressor review about noise exposure and neural circuits, with no clear link to mood-disorder biomarkers, circadian omics, LC-MS processing, or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "plspy: An Open-Source Python Implementation of Partial Least Squares",
+            "link": "https://arxiv.org/abs/2612.18903v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The paper provides a reproducible Python implementation of PLS with split-half resampling and stability assessment for high-dimensional data, which is useful background for validation in small biomedical datasets but is not longitudinal or time-series-specific.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Temporal Dynamics of Topical Relevance",
+            "link": "https://arxiv.org/abs/2612.18447v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an information-retrieval study of temporally changing web relevance judgments and LLM synthetic assessments, with no biomedical time-series, omics, circadian, or metabolomics relevance.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Detecting memorization in jet generative models with neural scaling laws",
+            "link": "https://arxiv.org/abs/2612.17524v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it concerns validation of generative models, the application is high-energy physics jet simulation and does not address biomedical longitudinal data, omics, circadian analysis, or relevant ML evaluation.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Serum protein biomarkers preceding the clinical onset of acute graft-versus-host disease after allogeneic hematopoietic cell transplantation.",
+            "link": "https://doi.org/10.1016/j.jtct.2026.12.015",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests longitudinal serum protein biomarker discovery before graft-versus-host disease, but it lacks any clear connection to circadian analysis, mood disorders, LC-MS metabolomics processing, or time-series ML methods.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Engineering heterogeneous bio-derived membrane hybrids: Design principles, fabrication strategies, and biomedical applications.",
+            "link": "https://doi.org/10.1016/j.biotechadv.2026.109134",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a biomaterials or biotechnology review on membrane hybrids and does not overlap with circadian omics, mood-disorder biology, metabolomics processing, or longitudinal ML.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Residents as Architects of Training: Implementing a Delphi-Informed Resident Education Committee to Drive Curriculum Reform.",
+            "link": "https://doi.org/10.1016/j.jsurg.2026.104261",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a medical education and curriculum reform paper with no relevant method or data for circadian metabolomics, mood-disorder biology, LC-MS processing, or biomedical time-series ML.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Beyond Selection Bias: What Propensity Score Matching Reveals About Extended Curriculum Programmes in South African Higher Education",
+            "link": "https://doi.org/10.36615/skmsym10",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper addresses selection bias using propensity score matching in higher-education longitudinal data, but it is outside biomedical time-series ML and does not cover grouped validation or leakage in repeated-measures biomedical cohorts.",
+            "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
+            "link": "https://arxiv.org/abs/2612.18908v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This proposes a continuous-time Transformer with neural ODE latent dynamics for sparse, irregular ICU clinical time series and benchmarks it for sepsis prediction, making it relevant to temporal deep learning for longitudinal biomedical data.",
+            "date_fetched": "2026-12-14 18:23:39"
+        }
+    ]
+}
