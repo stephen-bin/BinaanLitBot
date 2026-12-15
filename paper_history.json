@@ -8209,6 +8209,166 @@
             "filtered": false,
             "reason": "This proposes a continuous-time Transformer with neural ODE latent dynamics for sparse, irregular ICU clinical time series and benchmarks it for sepsis prediction, making it relevant to temporal deep learning for longitudinal biomedical data.",
             "date_fetched": "2026-12-14 18:23:39"
+        },
+        {
+            "title": "Abstract Supplement: Biomarkers.",
+            "link": "https://doi.org/10.1002/alz71966_001324",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title is too generic and the abstract is missing, with no identifiable method or data relevant to circadian omics, LC-MS processing, mood-disorder biology, or longitudinal ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents",
+            "link": "https://arxiv.org/abs/2612.22303v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an LLM benchmark evaluating mental-state inference and theory-of-mind abilities, which is a hard exclusion despite the mental-health dialogue setting.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "A Stability Theory of Cross-Validation: Bias and Variance in High Dimensions",
+            "link": "https://arxiv.org/abs/2612.22189v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It develops theory for the bias and variance of k-fold cross-validation in high-dimensional prediction, relevant background for choosing and interpreting validation schemes in small high-dimensional biomedical ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Off-shell expansion relations for the nonlinear sigma model",
+            "link": "https://arxiv.org/abs/2612.21994v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper concerns theoretical particle-physics scattering relations and has no biomedical, omics, circadian, LC-MS, or longitudinal ML relevance.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Smooth and Sparse Principal Components for Hybrid Functional and Vector Data",
+            "link": "https://arxiv.org/abs/2612.20306v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it proposes a functional-data PCA method and demonstrates it on yeast cell-cycle gene-expression curves, it is not a daily rhythm method, metabolomics workflow, or supervised longitudinal biomedical time-series evaluation paper.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Linear Stability of Poiseuille-Rayleigh-B\u00e9nard-Marangoni Flow in a Film with a Radiative Free Surface",
+            "link": "https://arxiv.org/abs/2612.20268v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a fluid-mechanics stability analysis of heated thin films and is unrelated to the PhD or BioTimeLab themes.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "How heavy can thermal self-interacting dark matter be?",
+            "link": "https://arxiv.org/abs/2612.19291v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper is about dark-matter particle physics and has no connection to biomedical time series, metabolomics, circadian rhythms, or mood disorders.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "A Magnetotransport Database for Nonmagnetic Materials Based on First-Principles Calculations",
+            "link": "https://arxiv.org/abs/2612.19262v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This materials-science database of magnetotransport calculations is unrelated to omics, LC-MS processing, circadian biology, or biomedical longitudinal ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Quantifying Identity Leakage in Repeated-Measurement Machine Learning",
+            "link": "https://arxiv.org/abs/2612.19212v1",
+            "relevance_score": 10,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly addresses identity leakage from record-wise splits in repeated-measurement datasets and provides an audit for subject re-identification effects, exactly matching the BioTimeLab focus on subject-level validation.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Microphysiological Systems for Preclinical Evaluation of Cell Therapy.",
+            "link": "https://doi.org/10.3343/alm.2026.0474",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review of microphysiological systems for cell-therapy testing only has a passing mention of longitudinal monitoring and lacks relevant omics rhythm analysis, LC-MS processing, mood-disorder biology, or ML validation content.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Cellular nanoparticles: engineering principles and biomedical applications.",
+            "link": "https://doi.org/10.1039/d6cs01339b",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and a title indicating a nanoparticle engineering review, there is no identifiable relevance to circadian metabolomics, LC-MS workflows, mood disorders, or longitudinal ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Performance of the Tono-Vera\u00ae Rebound Tonometer on Healthy Patients.",
+            "link": "https://doi.org/10.1007/s44402-026-00240-y",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study uses repeated measurements and Bland-Altman comparison for an ophthalmic device, but it is not about longitudinal biomedical time-series ML, omics, circadian biology, or LC-MS processing.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Left Atrial Strain by CMR for Short-Term Risk Stratification in Hypertrophic Cardiomyopathy.",
+            "link": "https://doi.org/10.1016/j.jocmr.2026.103722",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static clinical imaging risk-prediction study with internal validation, overlapping only weakly with BioTimeLab evaluation concerns and lacking longitudinal time-series modelling or repeated-measures leakage issues.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "From genetic discovery to precision medicine in metabolic dysfunction-associated steatotic liver disease (MASLD): the emerging role of phenome-wide association studies (PheWAS).",
+            "link": "https://doi.org/10.1007/s12072-026-11180-7",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests a review of genetics and PheWAS in liver disease, with no clear relevance to circadian omics, mood disorders, LC-MS time-course processing, or longitudinal time-series ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Stimuli-responsive peptide-based drug delivery systems: Mechanisms, payloads, and biomedical applications.",
+            "link": "https://doi.org/10.1016/j.biotechadv.2026.109133",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title indicates a drug-delivery review and provides no relevant method or data for circadian metabolomics, LC-MS processing, severe mental illness biology, or longitudinal ML.",
+            "date_fetched": "2026-12-15 08:14:26"
+        },
+        {
+            "title": "Predicting one-year ambulation after incomplete traumatic spinal cord injury: a clinical prediction model.",
+            "link": "https://doi.org/10.1038/s41393-026-01304-z",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It is a biomedical prediction-model study using elastic-net regression, nested cross-validation, calibration assessment, subgroup checks, and temporal validation, useful as evaluation background though not a longitudinal time-series or repeated-measures setting.",
+            "date_fetched": "2026-12-15 08:14:26"
         }
     ]
 }
