@@ -159,6 +159,126 @@
             "filtered": false,
             "reason": "It uses repeated nested cross-validation, held-out testing, simple baselines, and explainability for a small biomedical cohort, making it relevant for validation practice though not for longitudinal metabolomics specifically.",
             "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "From Static Metabolite Signatures to Temporal Metabolic Phenotypes in Obesity, Insulin Resistance, and Type 2 Diabetes: Rhythmicity, Coordination, and Therapeutic Remodeling",
+            "link": "https://doi.org/10.3390/metabo16121004",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review directly discusses human metabolomic rhythmicity, temporal coordination, sampling design, and statistical interpretation of differential rhythmicity, although it is not a new rhythm-detection method or mood-disorder study.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Persistent Insomnia During Benzodiazepine Treatment: A Reassessment-First Framework for Clinicians",
+            "link": "https://doi.org/10.68312/mdx.26.018.fr",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a clinical insomnia and deprescribing framework with only a passing mention of circadian misalignment and mood disorders, lacking molecular, metabolic, longitudinal ML, or LC-MS content.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Synthetic organ digital phantom: a computational framework integrating 3D bioprinting geometry, metabolic flux and engineered cell communication",
+            "link": "https://doi.org/10.1007/s10489-026-07658-4",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title alone it appears to involve computational metabolic-flux modelling, but there is no indication of circadian rhythms, metabolomics time courses, LC-MS processing, mood disorders, or longitudinal biomedical ML evaluation.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Natural Plant-Derived Carbon Dots for Biomedical Applications: Precursor Selection, Synthesis Control, and Structure\u2013Function Relationships",
+            "link": "https://doi.org/10.1007/s12668-026-03041-2",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a nanomaterials review with no relevant rhythm, metabolomics, LC-MS processing, mood-disorder biology, or longitudinal time-series ML component.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Examining (un)sustainable consumption of fast-fashion footwear in emerging markets",
+            "link": "https://doi.org/10.1108/jabs-01-2026-0042",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This qualitative consumer-behaviour study on footwear sustainability is unrelated to biomedical rhythms, metabolomics, LC-MS, mood disorders, or time-series machine learning.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Ethnopharmacological Insights into Medicinal Gold: From Traditional Preparation to Biomedical Gold Nanomaterials and Translational Challenges",
+            "link": "https://doi.org/10.1007/s12668-026-03060-z",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This concerns medicinal gold and biomedical nanomaterials, with no apparent link to circadian biology, metabolomics time series, LC-MS workflows, bipolar disorder biology, or longitudinal ML validation.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Machine Learning Classification of Walking Conditions Using Lower-Limb Joint-Angle Data",
+            "link": "https://doi.org/10.70121/001c.177429",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This small repeated-measures gait time-series classification study uses leave-one-subject-out validation and within-participant label shuffling, making it relevant to participant-level evaluation and leakage control despite being outside metabolomics.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Integrating reaction-diffusion tumor models with longitudinal CA-125 trajectories for earlier pre-diagnostic detection of ovarian cancer",
+            "link": "https://doi.org/10.3389/fonc.2026.1888467",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This presents a temporal deep-learning/Neural-ODE framework for longitudinal biomedical biomarker trajectories with patient-level cross-validation, external transfer, baselines, and uncertainty, though the application is cancer rather than circadian metabolomics.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Simulation-based decomposition of AI savings in solar, battery, thermostat, and device coordination",
+            "link": "https://doi.org/10.20935/acadenergy8713",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an energy-optimization study for household devices and is outside biomedical longitudinal time-series ML or metabolomics, with no transferable general benchmark focus.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Loneliness, Health Outcomes, Healthcare Utilization, Costs, and Interventions: A Narrative Review of International Evidence with Implications for Germany",
+            "link": "https://doi.org/10.3390/healthcare14244370",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it mentions depression as an outcome, this is a public-health narrative review of loneliness without molecular, circadian, metabolomic, or longitudinal ML methods relevant to the project.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "The hydro-climatic cascade: health impacts of alternating drought and flood dynamics on waterborne and vector-borne diseases in arid and semi-arid regions: a structured narrative review",
+            "link": "https://doi.org/10.3389/fclim.2026.1953493",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This climate-health review concerns drought/flood effects on infectious disease risk and surveillance, not circadian or metabolomic time courses, LC-MS processing, mood-disorder biology, or relevant biomedical ML evaluation.",
+            "date_fetched": "2026-12-16 20:11:12"
+        },
+        {
+            "title": "Closed\u2010Loop Experimental Intelligence for Autonomous Optoelectronic Materials Discovery and Optimization",
+            "link": "https://doi.org/10.1002/aenm.71955",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This autonomous closed-loop optimization framework is for optoelectronic materials discovery and does not address biomedical time series, metabolomics, circadian rhythms, LC-MS workflows, or mood disorders.",
+            "date_fetched": "2026-12-16 20:11:12"
         }
     ]
 }
