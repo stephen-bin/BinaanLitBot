@@ -9319,6 +9319,166 @@
             "filtered": true,
             "reason": "This is a review of deep learning for financial trading and forecasting, which is a hard-excluded domain and not a general transferable time-series benchmark.",
             "date_fetched": "2026-12-16 04:58:50"
+        },
+        {
+            "title": "Wearable\u2010derived Sleep as A Digital Biomarker to Distinguish Neurodegenerative Disease Biology via Proteomic Signatures",
+            "link": "https://doi.org/10.1002/alz71966_001324",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It links wearable-derived circadian and sleep features to plasma proteomic signatures, but the disease area is neurodegeneration and it does not analyse omics rhythms, mood disorders, LC-MS processing, or longitudinal validation methods.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Association Between Peripheral Metabolomic Levels and Longitudinal Trajectories in Cognitive Functioning Among Older Adults",
+            "link": "https://doi.org/10.1002/alz71966_003578",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It studies baseline plasma metabolomic modules associated with longitudinal cognitive trajectories, but lacks circadian sampling, mood-disorder biology, LC-MS processing methods, or relevant time-series ML evaluation.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "A Unified Deep Learning Framework for Cross\u2010platform Harmonization of Multi\u2010tracer PET Quantification in Alzheimer's Disease",
+            "link": "https://doi.org/10.1002/alz71966_004559",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The work concerns deep-learning harmonization of PET imaging across platforms in Alzheimer\u2019s disease, with no metabolomics, circadian biology, repeated-measures validation focus, or biomedical time-series method transferable to the PhD.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Introducing Cinnamon-A Clinical Data-Sharing Platform Unifying Anonymization, Data Synthesis, and Risk Assessment: Development, Validation, and Usability Study.",
+            "link": "https://doi.org/10.2196/108737",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It provides a privacy-preserving clinical data-sharing workflow with synthetic data utility checks, but it is not about longitudinal biomedical time-series validation, metabolomics processing, or circadian/mood biology.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Ultrasound-Responsive PFH Droplets: A Practical Microfluidic and Acoustic Protocol for Acoustic Droplet Vaporization.",
+            "link": "https://doi.org/10.1016/j.bpr.2026.100309",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a protocol for microfluidic droplet fabrication and ultrasound vaporization experiments, unrelated to circadian omics, mood disorders, LC-MS metabolomics, or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Quantum Machine Learning for Cancer Research Under Real-World Constraints: Noise, Scale and Validation.",
+            "link": "https://doi.org/10.1109/RBME.2026.3753932",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The review emphasizes biomedical ML validation issues including external validation, reproducibility, uncertainty, baselines, and information leakage, although its quantum-oncology focus is far from longitudinal metabolomics.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing.",
+            "link": "https://doi.org/10.1016/j.compbiomed.2026.112142",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this appears to address explainable computational drug repurposing using knowledge graphs, with no specific connection to circadian omics, metabolomics workflows, mood disorders, or longitudinal time-series ML.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "From prediction to prescribing: When is artificial intelligence ready to change anticancer drug treatment?",
+            "link": "https://doi.org/10.1002/bcp.70978",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract, the title suggests a general discussion of clinical AI for anticancer treatment rather than methods for circadian metabolomics, LC-MS processing, mood-disorder biology, or repeated-measures validation.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "miR-770-3p regulates hepatic PCSK5 in type 2 diabetes-associated steatohepatitis.",
+            "link": "https://doi.org/10.1080/15476286.2026.2773814",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a molecular liver-disease study in diabetes-associated steatohepatitis and does not address circadian rhythms, psychiatric illness, metabolomics time courses, or longitudinal ML.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Routine metabolic-inflammatory indices in diabetes-related cardiopulmonary multimorbidity: mediation and prediction in two cohorts.",
+            "link": "https://doi.org/10.1080/17843286.2026.2777707",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper likely uses routine clinical indices for diabetes-related multimorbidity prediction, but it is not metabolomics, circadian, mood-disorder, LC-MS processing, or longitudinal time-series ML work.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Using Clinical and Cognitive Data from Personal Devices in the Next Generation of AD Prevention Trials",
+            "link": "https://doi.org/10.1002/alz71966_003682",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "It discusses dense within-person smartphone sampling, diurnal cognitive rhythms, sleep-to-next-day associations, and analytic pipeline needs, making it useful background for frequently sampled biomedical time-series analysis despite lacking omics.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Foundation Models for the Prognosis and Diagnosis of Neurocognitive Disorders",
+            "link": "https://doi.org/10.1002/alz71966_010968",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": true,
+            "reason": "It presents a self-supervised multimodal biomedical foundation model with transfer to limited-label cohorts and longitudinal prediction, but it is not a time-series foundation model and is focused on neurocognitive disorders.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Circle of Willis Arterial Variant Modifies Associations of Aortic Stiffness with Cerebrovascular Reactivity Over an 11\u2010year Follow\u2010up",
+            "link": "https://doi.org/10.1002/alz71966_010790",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses longitudinal mixed-effects models, the data are vascular MRI measures in aging and do not involve circadian biology, metabolomics, LC-MS workflows, or relevant ML validation.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Computational Modeling of Ventricular CSF Flow as A Potential Fluid\u2010dynamic Marker in Alzheimer\u2019s Disease",
+            "link": "https://doi.org/10.1002/alz71966_010348",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This proof-of-concept MRI-derived computational fluid dynamics study of CSF flow in Alzheimer\u2019s disease is not relevant to circadian omics, metabolomics processing, mood disorders, or longitudinal biomedical ML evaluation.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Rethinking GA2Ms: performance and out-of-distribution generalisation",
+            "link": "https://www.semanticscholar.org/paper/f2dcb127c9c20403840520cf794283c5eff34615",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks interpretable additive tabular models against strong baselines such as LightGBM and tests out-of-distribution generalisation, providing useful baseline-model context for small biomedical tabular prediction.",
+            "date_fetched": "2026-12-16 13:55:13"
+        },
+        {
+            "title": "Explainable and Data-Efficient Multimodal Glioblastoma Survival Prediction Using MRI and Clinical Data: A Rigorous Internal Validation Framework",
+            "link": "https://doi.org/10.3390/diagnostics16234120",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It uses repeated nested cross-validation, held-out testing, simple baselines, and explainability for a small biomedical cohort, making it relevant for validation practice though not for longitudinal metabolomics specifically.",
+            "date_fetched": "2026-12-16 13:55:13"
         }
     ]
 }
