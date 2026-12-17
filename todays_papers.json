@@ -269,6 +269,146 @@
             "filtered": false,
             "reason": "The paper uses nested cross-validation with imputation, SMOTE and tuning confined to training folds, making it relevant to leakage-aware validation, although the data are cross-sectional questionnaire records rather than longitudinal biomedical time series.",
             "date_fetched": "2026-12-17 09:11:09"
+        },
+        {
+            "title": "When heat meets acidification: growth and molecular responses of Juvenile European sea bass (Dicentrarchus labrax)",
+            "link": "https://doi.org/10.1007/s10695-026-01847-1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract available, the title suggests a fish environmental-stress molecular-response study but provides no circadian, mood-disorder, LC-MS processing, or longitudinal biomedical ML method relevant to the PhD.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Exposome and Cardiovascular Disease: From Environmental Signals to Molecular Signatures",
+            "link": "https://doi.org/10.3390/ijms272411351",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This cardiovascular exposome review mentions circadian disruption and multi-omics signatures, but it lacks rhythm-analysis methods, mood-disorder biology, metabolomics processing workflows, or longitudinal time-series ML.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "A miR-375\u2013Timeless axis links dietary restriction to lifespan and health span enhancement",
+            "link": "https://doi.org/10.64898/2026.12.11.772801",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study links a microRNA to the circadian gene timeless and reports metabolomic analyses, but it is mainly a Drosophila dietary-restriction and ageing paper without daily rhythm detection or human psychiatric metabolomics.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "HPGDB: an integrative functional genomics hub revealing clues for flower color change in Hibiscus",
+            "link": "https://doi.org/10.3389/fpls.2026.1980202",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it includes a diurnal flower-colour case study and plant transcriptomic resources, it is a Hibiscus genomics database paper without transferable circadian omics rhythm methods for human or mammalian data.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Acupuncture and moxibustion for neurodegenerative diseases: symptom management, neuroprotective mechanisms, and research perspectives",
+            "link": "https://doi.org/10.3389/fmed.2026.2057675",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This narrative review only briefly discusses circadian treatment timing in acupuncture for neurodegenerative disease and does not address omics rhythms, mood-disorder molecular biology, LC-MS workflows, or time-series ML.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Divergent retinal dark-adaptation strategies in rodents from contrasting light environments: A comparative transcriptomic and protein-level analysis.",
+            "link": "https://doi.org/10.1016/j.jphotobiol.2026.113626",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper profiles mammalian retinal transcriptomic and protein responses to acute dark exposure, but it is not a circadian or diurnal omics time-course analysis and provides no rhythm-detection method.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Can YOLO See at Night? A Perception-Safety Audit from YOLOv5 to YOLO26",
+            "link": "https://doi.org/10.20944/preprints202612.1580.v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a computer-vision object-detection audit on dashcam images and is unrelated to biomedical longitudinal time series, metabolomics, circadian biology, or LC-MS processing.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Evaluation of a Point-of-Care Instrument for Infliximab and Adalimumab Therapeutic Drug Monitoring in a Pediatric Setting.",
+            "link": "https://doi.org/10.1093/jalm/jfag203",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract available, the title indicates pediatric therapeutic drug monitoring instrumentation and lacks any clear link to circadian omics, severe mental illness, LC-MS metabolomics processing, or longitudinal ML.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Modulation of 11\u03b2-HSD1 by GHD affects tissue glucocorticoid exposure in secondary adrenal insufficiency: a cross-sectional and longitudinal study",
+            "link": "https://doi.org/10.1007/s12020-026-04813-2",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests longitudinal endocrine work on glucocorticoid exposure, but without evidence of circadian hormone modelling, mood-disorder biology, omics metabolomics, or relevant ML evaluation it is only tangential.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Simultaneous quantification of DMSP-related sulfur metabolites reveals hidden metabolic diversity in marine bacteria",
+            "link": "https://doi.org/10.1128/aem.01774-26",
+            "relevance_score": 4,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": true,
+            "reason": "It develops and validates a targeted LC-MS/MS metabolite quantification assay used in bacterial time-course experiments, but it is microbial, targeted, and not focused on untargeted LC-MS/IM-MS processing or QC.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "TopoColor: Topology-Aware Region Correspondence for Line Art Colorization",
+            "link": "https://doi.org/10.1109/tvcg.2026.3725399",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an image colorization method for animation frames, falling under the image/video generation hard exclusion and unrelated to the biomedical time-series or metabolomics remit.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Orthogonal Memory Routing Preserves Long-range Regulatory Signals in DNA Sequence Models",
+            "link": "https://doi.org/10.64898/2026.12.08.772424",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper proposes a genomic long-sequence modelling architecture for regulatory DNA interpretation, but it is not a longitudinal biomedical time-series, circadian, metabolomics, or validation-method paper.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "Lessons in foundation models",
+            "link": "https://doi.org/10.1038/s42256-026-01358-x",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "With no abstract and only a broad foundation-model title, there is no evidence that this concerns time-series foundation models, small biomedical datasets, or metabolomics/circadian applications.",
+            "date_fetched": "2026-12-17 17:02:55"
+        },
+        {
+            "title": "AI and Foundation Models: Integration of Multi-Omics, Molecular Data, and Digital Pathology in Hematologic Malignancies",
+            "link": "https://doi.org/10.1007/s11899-026-00798-x",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a broad review of AI and foundation models for cancer multi-omics and pathology, without a specific focus on longitudinal time-series modelling, circadian phase prediction, or LC-MS metabolomics workflows.",
+            "date_fetched": "2026-12-17 17:02:55"
         }
     ]
 }
