@@ -249,6 +249,136 @@
             "filtered": false,
             "reason": "It compares tabular foundation models, LLM-based predictors and conventional models for psychological outcomes at different sample sizes, informing small-sample predictive modelling but not longitudinal biomedical time series.",
             "date_fetched": "2026-12-18 09:05:05"
+        },
+        {
+            "title": "Decoding the carry-over effects of larval heat stress on adult male accessory gland transcripts and reproductive consequences in Spodoptera litura",
+            "link": "https://doi.org/10.1016/j.cbd.2026.102104",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an insect heat-stress RNA-seq differential expression study with only incidental mention of circadian regulators and no daily rhythm modelling, human/mammalian omics time course, or metabolomics processing method.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Unraveling the multi-system collaborative detoxification mechanism of copper by Weizmannia coagulans XY2: From molecular regulation to in vivo protection in zebrafish",
+            "link": "https://doi.org/10.1016/j.jhazmat.2026.144503",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper concerns bacterial copper detoxification and zebrafish protection, with only incidental host transcriptomic changes in circadian rhythm genes and no transferable rhythm-analysis, metabolomics, mood-disorder, or longitudinal ML method.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Abstract Supplement: Clinical Manifestations",
+            "link": "https://doi.org/10.1002/alz71967_004486",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it studies circadian disruption using UK Biobank accelerometry and links to AD endophenotypes including proteomics, it is not a mood-disorder study and does not analyse omics time-course rhythms or provide methods directly applicable to metabolomics.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Sleep deprivation promotes plasmid conjugation via microbiota-derived skatole",
+            "link": "https://doi.org/10.1016/j.celrep.2026.118451",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This mouse gut microbiome study links sleep deprivation to skatole-mediated antimicrobial resistance transfer, but lacks circadian rhythm detection, mood-disorder biology, LC-MS processing, or relevant longitudinal ML evaluation.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "The rhythmic effect: How metadata on age, sex and time-of-day modulate laboratory medicine measurements",
+            "link": "https://doi.org/10.1016/j.cca.2026.123037",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "It applies fixed-period cosinor modelling to human 24-hour population profiles of laboratory measurands and estimates mesor, amplitude and acrophase stratified by age and sex, making it relevant rhythm-analysis work though not untargeted metabolomics.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Predictive value of EEG/ECG biomarkers for treatment response in depression",
+            "link": "https://doi.org/10.1016/j.clinph.2026.2112444",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a depression treatment-response biomarker study using EEG/ECG decision support, but it has no circadian, metabolic, hormonal, omics, or longitudinal time-series validation focus relevant to the specified arcs.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Prefrontal long-interval intracortical inhibition in patients with major depressive disorder as a potential biomarker for depression severity",
+            "link": "https://doi.org/10.1016/j.jpsychires.2026.12.031",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It studies major depressive disorder with a biological biomarker and FDG-PET glucose metabolism associations, giving mood-disorder metabolic-neurobiological background but no circadian or metabolomics component.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Short-Term Acetamiprid Exposure Increases Whole-Body 8-Hydroxy-2'-deoxyguanosine in Adult Zebrafish (Danio rerio): An LC-MS/MS-Based Assessment of Oxidative DNA Damage",
+            "link": "https://doi.org/10.1002/jat.70547",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper uses targeted LC-MS/MS to quantify a DNA damage marker in zebrafish toxicology, but does not address LC-MS metabolomics processing, time-course omics rhythms, mood disorders, or biomedical time-series ML.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "The biological basis underlying the local brain functional changes of taVNS in treating major depressive disorder: An imaging transcriptomics study",
+            "link": "https://doi.org/10.1016/j.jad.2026.122736",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This MDD study links taVNS-related fMRI changes to Allen Human Brain Atlas gene expression and neurotransmitter maps, making it molecular mood-disorder background but without circadian or metabolomics rhythm relevance.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "An Explainable Artificial Intelligence Framework for Sustainable Financial Risk Management",
+            "link": "https://doi.org/10.28991/esj-2026-010-06-023",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a Bitcoin financial forecasting paper, which is a hard-excluded domain despite its temporal validation and baseline comparisons.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "A Comparative Analysis of Machine Learning and Deep Learning Models for Forecasting Vietnam's Export Coffee Prices",
+            "link": "https://doi.org/10.21203/rs.3.rs-10306092/v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is commodity price forecasting for coffee markets, a hard-excluded finance/retail-type forecasting application rather than a general time-series benchmark or biomedical method paper.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Meta-Adaptive Representation Selection for Self-Supervised Time-Series Forecasting",
+            "link": "https://doi.org/10.5220/0015360300004985",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It proposes and benchmarks a self-supervised representation-selection framework for multivariate time-series forecasting, useful as general temporal ML background but not biomedical, small-cohort, or omics-specific.",
+            "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Optimized Deep Transfer Learning Framework for Accurate Liver Tumor Classification",
+            "link": "https://doi.org/10.52783/cana.v32.6215",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Despite the title, the abstract describes retail media bidding and advertising optimisation, which is unrelated to the PhD arcs and falls outside relevant biomedical time-series, metabolomics, circadian, or mood-disorder work.",
+            "date_fetched": "2026-12-18 16:36:41"
         }
     ]
 }
