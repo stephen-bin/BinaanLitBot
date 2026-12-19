@@ -10389,6 +10389,256 @@
             "filtered": true,
             "reason": "Despite the title, the abstract describes retail media bidding and advertising optimisation, which is unrelated to the PhD arcs and falls outside relevant biomedical time-series, metabolomics, circadian, or mood-disorder work.",
             "date_fetched": "2026-12-18 16:36:41"
+        },
+        {
+            "title": "Integrated Characterization of the Systemic Consequences of Chronic Light-Induced Circadian Disruption in Rats.",
+            "link": "https://doi.org/10.1096/fj.202602431RRR",
+            "relevance_score": 4,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "A mammalian circadian-disruption study with RNA-seq and metabolic phenotyping, but it does not present high-resolution omics rhythm detection or metabolomics time-course methods.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Transcriptomic analysis identifies circadian clock regulation as a novel molecular response to human placental extracts in aged female mice.",
+            "link": "https://doi.org/10.1016/j.biopha.2026.120113",
+            "relevance_score": 4,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "This uses mouse RNA-seq and cellular circadian assays to implicate clock-gene regulation, but it is not a transferable omics rhythm-analysis method and is distant from human metabolomics.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Simplifying Daily Cortisol Cycle Analysis: Validation and Benchmarking of the Cortisol Sine Score in 2 Study Cohorts",
+            "link": "https://doi.org/10.1177/07487304261511226",
+            "relevance_score": 6,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "It proposes and benchmarks a daily-rhythm summary score against cosinor and JTK-style approaches, but the data are cortisol profiles rather than omics or metabolomics time courses.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Detecting Hypomania in Depressive States Using a Novel Gamma-Stimulated Heart Rate Variability Index for Central Autonomic Activity.",
+            "link": "https://doi.org/10.1111/bdi.70242",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "From the title it appears to study a physiological biomarker for hypomania within depressive states, relevant to severe mood disorder biology but not specifically circadian or metabolomic.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Series-wise Cross-validation for Global Time Series Forecasting",
+            "link": "https://www.semanticscholar.org/paper/982dc148df263ac9e3a0027dbc7f2be82455ef94",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It formalizes cross-validation that withholds whole series for global time-series models, directly paralleling participant-level validation questions in repeated-measures biomedical cohorts.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "An Uncertainty-Aware Calibrated Ensemble Framework for Explainable Chronic Disease Prediction Using Machine Learning",
+            "link": "https://doi.org/10.55549/epstem.1575",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It combines leakage-aware preprocessing, calibration, MCC, bootstrap uncertainty and SHAP for tabular chronic-disease prediction, but lacks longitudinal or repeated-measures evaluation.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "A Novel Hybrid Ensemble Architecture for Stroke Risk Prediction Using Healthcare Data",
+            "link": "https://doi.org/10.1007/978-3-032-22911-3_4",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "This is a conventional static healthcare risk-prediction ensemble with feature selection and performance metrics, but it provides little specific guidance for small longitudinal biomedical time series.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Optuna-Optimized Stacking Ensemble for Heart Failure Prediction",
+            "link": "https://doi.org/10.55549/epstem.1577",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks tuned conventional models with calibration, MCC, PR-AUC and bootstrap confidence intervals on a held-out test set, useful as evaluation background but only for static tabular prediction.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Cardiovascular Disease Prediction Using Machine Learning: An XGBoost Approach with Hyperparameter Tuning",
+            "link": "https://www.semanticscholar.org/paper/c17162357c8fddadaee36176151c67f64c1ec324",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "The title indicates generic static cardiovascular risk prediction with XGBoost tuning, with no abstract evidence of longitudinal validation, leakage control or time-series methods.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Random Forest and SVM Comparison for Heart Disease Classification Using CRISP-DM",
+            "link": "https://doi.org/10.58777/ise.v4i2.668",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It explicitly separates cross-validation from held-out testing and uses leakage-free preprocessing with paired significance testing, though only for a static public heart-disease dataset.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Explainable Hybrid CNN SVM Framework for Cardiovascular Disease Risk Prediction Using Clinical Data",
+            "link": "https://doi.org/10.21203/rs.3.rs-9351355/v1",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It applies a hybrid CNN-SVM and compares against tabular baselines for static cardiovascular risk prediction, but does not address small repeated-measures cohorts or temporal validation.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Heart Disease Prediction Using Machine Learning with Recursive Feature Elimination for Optimized Performance",
+            "link": "https://www.semanticscholar.org/paper/9d9fc1a0f0ce66b452bf4344225180de11778519",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares logistic regression, random forest and SVM with recursive feature elimination for static heart-disease prediction, but lacks longitudinal structure or robust validation details.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Machine Learning Techniques Improving the Box\u2013Cox Transformation in Breast Cancer Prediction",
+            "link": "https://doi.org/10.3390/electronics14163173",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It studies transformations and class imbalance for static breast-cancer prediction, offering only generic tabular-ML background rather than longitudinal biomedical time-series methodology.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "ICU Mortality and LOS Prediction Models Using Machine Learning Based on Both Real and Synthetic Data",
+            "link": "https://doi.org/10.21203/rs.3.rs-10182396/v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It examines class imbalance, synthetic data generation and uncertainty intervals for ICU outcome prediction, but the abstract does not show repeated-measures time-series modelling or subject-level validation.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Binary Classification of Galaxies Using Machine Learning and Deep Learning",
+            "link": "https://doi.org/10.1007/978-3-032-19318-6_9",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an astronomy classification paper and has no biomedical, circadian, metabolomics, LC-MS or longitudinal time-series relevance.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Comparative Evaluation of Machine Learning and Deep Learning Models for Blood Glucose Prediction on the OhioT1DM Dataset",
+            "link": "https://doi.org/10.21203/rs.3.rs-7410777/v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It benchmarks tree-boosting models against LSTM and Bi-LSTM for continuous glucose-monitoring time series across a small participant set, relevant to longitudinal biomedical time-series modelling.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Applying K-Nearest Neighbors Algorithm for Wine Prediction and Classification",
+            "link": "https://doi.org/10.33173/jsikti.231",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a generic wine-classification application and lacks any biomedical, circadian, metabolomics or longitudinal time-series component.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "CardioFuse-Net: A Feature-Grouped Attention-Based Convolutional Network for Hypertension Risk Classification Using Anthropometric, Metabolic and Lifestyle Data",
+            "link": "https://doi.org/10.67308/irjist.131",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It contrasts a feature-grouped attention CNN with random forest and other baselines on static tabular hypertension data, useful mainly as background on deep models versus strong conventional baselines.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Deep Learning Applications for Analysis of Unstructured Data",
+            "link": "https://doi.org/10.5772/intechopen.1010729",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It evaluates transformer and LLM prompting configurations for text classification, which is a hard exclusion and unrelated to the PhD topic.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "An Integrated Machine Learning Framework for Accurate, Calibrated, and Explainable Cardiovascular Disease Prediction",
+            "link": "https://www.semanticscholar.org/paper/c33b37399be292b8924ba68f23074a747ad4acaf",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It emphasizes calibration, robustness, SHAP and comparison of conventional classifiers for static cardiovascular risk prediction, but not longitudinal or participant-level evaluation.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Comparison and selection of machine learning algorithms for diabetes prediction: An exploratory quantitative study based on medical data analysis",
+            "link": "https://doi.org/10.56238/sevened2024.007-053",
+            "relevance_score": 2,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "This is a generic static Pima diabetes classifier comparison with PCA and standard algorithms, with minimal relevance to longitudinal biomedical time-series evaluation.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Causal and Explainable Machine Learning Framework for Heart Disease Prediction using XGBoost and SHAP",
+            "link": "https://www.semanticscholar.org/paper/81c4ecf6fce2721ba3df99e4a07f42bc93c0bdbc",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It combines XGBoost, SHAP and causal-graph analysis for static UCI heart-disease prediction, but has no time-series, omics or repeated-measures validation component.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "A Comparative Study of Machine Learning Models for Heart Disease Prediction Using Grid Search and Random Search for Hyperparameter Tuning",
+            "link": "https://www.semanticscholar.org/paper/939976f3663a03d5f0206502050cea0c6714936a",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional classifiers with hyperparameter tuning and metrics including MCC for static heart-disease prediction, but is not specific to small longitudinal biomedical data.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "When Do Models Win? A Learning Curve Benchmark for Molecular Property Prediction in Low-Data Regimes",
+            "link": "https://doi.org/10.26434/chemrxiv.15001253/v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks traditional ML, GNNs and transformer molecular models under low-data regimes with scaffold splits and repeated trials, relevant to model selection under data scarcity but not to longitudinal time series.",
+            "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "Continuous Blood Pressure Prediction: A Time Series Approach for Enhancing Cardiovascular Health Monitoring",
+            "link": "https://www.semanticscholar.org/paper/1c5b1b3dc07cf69844a791caef938652d50a441e",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It uses a CNN-LSTM hybrid for biomedical time-series prediction and compares against standalone CNN and LSTM models, though the validation design and participant-level generalisation are unclear.",
+            "date_fetched": "2026-12-19 08:55:01"
         }
     ]
 }
