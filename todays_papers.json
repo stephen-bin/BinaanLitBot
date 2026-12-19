@@ -249,6 +249,376 @@
             "filtered": false,
             "reason": "It uses a CNN-LSTM hybrid for biomedical time-series prediction and compares against standalone CNN and LSTM models, though the validation design and participant-level generalisation are unclear.",
             "date_fetched": "2026-12-19 08:55:01"
+        },
+        {
+            "title": "The Thermodynamic Penalty of Urban Heat: How Energy Poverty and Climate Physics May Intersect with a Hypothesized Glymphatic Bottleneck in Cognitive Decline",
+            "link": "https://doi.org/10.3390/ijerph23121529",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a conceptual climate, sleep and glymphatic-clearance hypothesis for cognitive decline, with only a passing circadian link and no omics, metabolomics, mood-disorder biology or usable time-series method.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Circadian phase and disease trajectories in longitudinal immune\u2013inflammatory multi-omics biomarkers",
+            "link": "https://doi.org/10.3389/fimmu.2026.2057360",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review gives directly relevant design guidance for phase-aligned longitudinal multi-omics biomarker studies, although it is broader immune-inflammation work rather than metabolomics or bipolar disorder.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Proteomic signatures of shift work associated with increased hypertension risk",
+            "link": "https://doi.org/10.3389/fcvm.2026.2004156",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It links shift work to a cross-sectional plasma proteomic signature and hypertension risk, but it does not analyse rhythmic omics time courses, mood disorders, LC-MS processing or longitudinal time-series evaluation.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Mass-constrained characterization of nitrate-containing particles in eastern China using single-particle aerosol mass spectrometry",
+            "link": "https://doi.org/10.5194/acp-26-17915-2026",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is atmospheric aerosol mass spectrometry with diurnal particle behaviour, not biomedical LC-MS metabolomics, circadian biology or relevant machine learning.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Characterization of Floral Fragrance and Its Temporal Variation in Lilium \u2018Redford\u2019 (OT Hybrid)",
+            "link": "https://doi.org/10.3390/molecules31244634",
+            "relevance_score": 3,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "It measures circadian variation in plant volatile metabolites using GC-MS, but plant fragrance profiling with simple peak-time results transfers only weakly to human circadian metabolomics.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Abstract Supplement: Drug Development",
+            "link": "https://doi.org/10.1002/alz71969_002014",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This Alzheimer's disease drug-development supplement mentions multi-omics and a biological-clock concept but lacks circadian metabolomics, mood-disorder biology or applicable time-series methods.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Statistical Characteristics of Extreme Precipitation Events Over Tropical Oceans and Land Using 10 Years of IMERG V07B Data",
+            "link": "https://doi.org/10.1029/2025jd046216",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a weather and precipitation event-tracking study and is unrelated to biomedical omics, mood disorders or general time-series ML benchmarking.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Immediate Changes in Neural Features in the Ventral Capsule/Ventral Striatum Predict Eventual Response in DBS for Obsessive-Compulsive Disorder",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.168",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "It uses dense within-person neural time series with autoregressive prediction and 24-hour cosinor acrophase to predict DBS response, but the data are intracranial neurophysiology in OCD rather than omics or mood-disorder metabolomics.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Whole-Brain Circadian Rhythmicity Found in Intracranial Human Neural Oscillations",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.157",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "It analyses densely sampled within-person human neural recordings with circadian rhythmicity testing and cosinor phase estimation, but it is not omics, metabolomics or a mood-disorder study.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Could Chronotype Screening Improve Occupational Outcomes for Bipolar Disorder?",
+            "link": "https://doi.org/10.1111/bdi.70226",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title alone this appears to concern chronotype screening in bipolar disorder, but there is no abstract evidence of molecular, hormonal, metabolic or objective circadian measurements.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Continuity and Evolution of Thalamic Neurophysiology Across SEEG and Chronic Centromedian RNS",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.325",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This epilepsy neuromodulation study compares spectral and connectivity features across recording modalities but lacks circadian, metabolomic, mood-disorder or relevant ML-validation content.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Aperiodic Exponents Track Depression Symptom Severity",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.299",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it studies electrophysiological biomarkers of depressive symptoms, it does not address molecular, metabolic, hormonal or circadian biology, nor longitudinal biomedical time-series methods.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Radiant whole-body hyperthermia for depression: a narrative review with a focus on water-filtered infrared A",
+            "link": "https://doi.org/10.3389/fpsyt.2026.1957983",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review concerns a depression intervention with proposed HPA-axis, inflammatory and circadian-entrainment mechanisms, but it is narrative and not metabolomic or directly analytical.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Towards an Objective, Physiologically-Guided Biomarker of Depression Symptom Severity and Therapy Status",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.061",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an intracranial effective-connectivity biomarker study for depression severity and medication status, but it lacks circadian, metabolic, hormonal or omics measurements.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Evoked Resonant Neural Activity for DBS Surgery and Directional Lead Programming",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.309",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This Parkinson's disease DBS programming study is unrelated to circadian omics, mood-disorder molecular biology, metabolomics processing or BioTimeLab evaluation themes.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Stimulation-Evoked Cortical Beta Oscillations Reflect Extra-Subthalamic Activation in Parkinson\u2019s Disease",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.162",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This Parkinson's DBS and magnetoencephalography biomarker paper has no relevant circadian, metabolomic, mood-disorder or longitudinal ML component.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Network-Guided Identification of Hyperplastic Corticolimbic Circuits and Targeted Neuromodulation Strategies to Optimize Surgical and Psychiatric Outcomes in Treatment-Resistant Mood and Anxiety Disorders",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.283",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "It integrates molecular biomarkers with neuroimaging and symptom data in treatment-resistant mood and anxiety disorders, but it is centred on neurosurgical network targeting rather than circadian or metabolic biology.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Intracranial EEG\u2013Derived Network Biomarkers to Guide Neuromodulation for Addiction",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.085",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This single-patient addiction neuromodulation biomarker study uses leave-one-out classification but is not about mood disorders, circadian biology, omics or repeated-measures validation methodology.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Kynurenine pathway metabolites and affective temperament in bipolar disorder and healthy controls: an exploratory study",
+            "link": "https://doi.org/10.3389/fpsyt.2026.2026781",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is directly relevant biological mood-disorder work because it quantifies kynurenine-pathway serum metabolites by LC-MS/MS in bipolar disorder and healthy controls, although it is cross-sectional and not circadian.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Pre-Frontal Network Flexibility Indexes Major Depression Severity",
+            "link": "https://doi.org/10.1159/sfn/aeuag019.103",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It models intracranial neural network flexibility in treatment-resistant depression, but it does not provide molecular, metabolic, circadian or omics time-series methods relevant to the PhD.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Altered plasma short- and medium-chain fatty acid profiles are associated with sustained attention performance in unmedicated major depressive disorder",
+            "link": "https://doi.org/10.1186/s12888-026-08990-2",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This targeted LC-MS/MS metabolite study in unmedicated major depressive disorder is relevant as metabolic biomarker work in mood disorders, though it is cross-sectional and not circadian or bipolar-focused.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Acoustic speech patterns across basic phonation and emotion-context reading tasks in Mandarin-speaking patients with major depressive disorder",
+            "link": "https://doi.org/10.3389/fpsyt.2026.2001554",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It is useful for BioTimeLab evaluation practice because it applies leave-one-subject-out cross-validation in a small repeated-measures depression biomarker study, although the modality is speech rather than omics.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Methylenetetrahydrofolate Reductase C677T Polymorphism in Psychiatric Patients on Mexican Population",
+            "link": "https://doi.org/10.62641/aep.2231",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is molecular genetic work involving psychiatric diagnoses including bipolar disorder and folate metabolism, but it is a broad allele-frequency study with no circadian or metabolomic time-course component.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Editorial: Exploring resilience and adaptive traits in mood disorders",
+            "link": "https://doi.org/10.3389/fpsyt.2026.2072556",
+            "relevance_score": 3,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This editorial discusses mood disorders with some circadian, stress-regulation and biological-resilience framing, but it lacks a specific molecular dataset, metabolomics analysis or usable method.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Reduced serum GLP-1 levels in hospitalized patients with bipolar disorder without metabolic syndrome: a cross-sectional case-control study",
+            "link": "https://doi.org/10.1186/s12888-026-08981-3",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is relevant biological work in bipolar disorder because it measures serum GLP-1 and inflammatory/metabolic markers in patients versus controls, although it is cross-sectional and not metabolomics or rhythm-based.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Instability of eating-sleep timing relationships is associated with sleep characteristics and mood variability in bipolar disorder",
+            "link": "https://doi.org/10.1016/j.psychres.2026.117707",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a behavioural diary/monitoring study of eating, sleep and mood variability in bipolar disorder, but it lacks molecular, metabolic, hormonal or clock-gene measurements required for Arc 2.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Gut microbiota, predicted metabolic pathways, and brain metabolite ratios in adolescents with depression and obsessive-compulsive symptoms",
+            "link": "https://doi.org/10.1016/j.psychres.2026.117689",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This examines microbiome-derived metabolic pathway predictions and MRS metabolite ratios in major depression, making it relevant mood-disorder molecular/metabolic biology, though not circadian or LC-MS metabolomics.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Jingqianshu granules protect amygdala neurons against ferroptosis-like injury through Notoginsenoside Fe-mediated ESR1 signaling in PMDD-like rats",
+            "link": "https://doi.org/10.1016/j.phymed.2026.159048",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper links affective-disorder-like behaviour in rats to glycerophospholipid remodeling and ferroptosis using spatial metabolomics, but PMDD-like animal pharmacology is only indirectly relevant to bipolar or circadian mood-disorder biology.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Neuronal PGM2L1 Modulates Seizure Susceptibility in Temporal Lobe Epilepsy",
+            "link": "https://doi.org/10.1002/cns.71324",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses untargeted metabolomics in epilepsy models, it is not about circadian rhythms, mood disorders, LC-MS processing, or longitudinal biomedical time-series ML.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Longitudinal Macronutrient and Milk Oligosaccharide Remodeling Across Lactation in the Giant Panda (Ailuropoda melanoleuca)",
+            "link": "https://doi.org/10.1111/1749-4877.70259",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a longitudinal untargeted metabolomics study in panda lactation, but it does not address daily rhythms, human or mammalian circadian omics, or metabolomics processing methodology.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "PATH-SYN: pathway-guided multi-omics transformer for drug combination synergy prediction",
+            "link": "https://doi.org/10.3389/fbinf.2026.2031203",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study uses a transformer for multi-omics drug-synergy prediction, but it is not a longitudinal or time-series biomedical ML method and is not related to circadian or metabolomics rhythm analysis.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Deep Survival Analysis: A Review of Methods, Applications, and Open Challenges in Biomedicine",
+            "link": "https://doi.org/10.3390/bioengineering13121575",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This review covers recurrent networks and transformers for longitudinal biomedical histories and discusses validation and calibration, but it is broad survival-analysis background rather than repeated-measures omics or circadian modelling.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.",
+            "link": "https://doi.org/10.2174/0115701638516743261204093721",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this appears to be a broad AI/ML review for network pharmacology and natural-products drug discovery, with no clear link to circadian omics, LC-MS processing, or longitudinal biomedical time-series evaluation.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+            "link": "https://doi.org/10.1002/alz71968_007281",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The abstract uses EMA and multilevel mixed-effects models for short-term mood trajectories after amyloid disclosure, but it lacks omics, circadian biology, or machine-learning evaluation methods.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Comparative analysis of boosting and stacking models for cardiovascular disease prediction: a CatBoost-based prototype with PCA and ensemble learning",
+            "link": "https://doi.org/10.1080/03091902.2026.2768558",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional supervised ML ensembles for biomedical classification, including CatBoost and stacking, but appears to use static cardiovascular features without longitudinal structure, leakage analysis, or small-cohort validation guidance.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Automated QSAR \u2014 how good is it in practice?",
+            "link": "https://doi.org/10.26434/chemrxiv-2026-l1d11",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "The paper discusses automated tabular QSAR modelling and conformal prediction intervals, which is loosely relevant to conventional ML baselines and uncertainty, but it is not biomedical longitudinal time-series work.",
+            "date_fetched": "2026-12-19 15:43:23"
+        },
+        {
+            "title": "Choosing the Right Supervised Machine Learning Algorithm for Specific Applications",
+            "link": "https://doi.org/10.37082/ijirmps.v13.i4.232677",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a generic overview of supervised algorithm selection with no specific focus on biomedical repeated measures, time-series validation, omics, or circadian analysis.",
+            "date_fetched": "2026-12-19 15:43:23"
         }
     ]
 }
