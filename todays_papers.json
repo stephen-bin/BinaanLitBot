@@ -399,6 +399,26 @@
             "filtered": true,
             "reason": "It is a generic introductory chapter on machine-learning algorithms, cross-validation and metrics, with no specific contribution for biomedical longitudinal time series or omics analysis.",
             "date_fetched": "2026-12-20 08:59:04"
+        },
+        {
+            "title": "Benchmarking SVM, Random Forest, and KNN for RNA-Seq Data: Revisiting Classifier Performance and the Impact of Preprocessing and Hyperparameter Tuning",
+            "link": "https://doi.org/10.3390/biomedinformatics6060127",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "Directly relevant to BioTimeLab evaluation practice because it benchmarks conventional classifiers on high-dimensional RNA-seq using leakage-free nested cross-validation and donor-level single-cell partitioning.",
+            "date_fetched": "2026-12-20 15:56:55"
+        },
+        {
+            "title": "Generalizable Heart Disease Prediction Through Cross-Dataset Validation Using Clinical and Risk-Factor Data",
+            "link": "https://doi.org/10.1109/IDICAIHEI70421.2026.11820618",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "It addresses cross-dataset validation for clinical prediction, but uses static cardiovascular risk-factor datasets rather than longitudinal repeated-measures biomedical time series or omics.",
+            "date_fetched": "2026-12-20 15:56:55"
         }
     ]
 }
