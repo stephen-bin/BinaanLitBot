@@ -11739,6 +11739,146 @@
             "filtered": true,
             "reason": "Although it uses autoencoder-derived representations and internal validation for heart-disease prediction, the data are static clinical attributes rather than longitudinal biomedical time series or omics.",
             "date_fetched": "2026-12-21 10:00:40"
+        },
+        {
+            "title": "Assistive Artificial Intelligence Technologies for Safe Mobility of Individuals with Visual Impairments",
+            "link": "https://doi.org/10.57197/jdr-2026-1044",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses a temporal fusion transformer and class-imbalance metrics, the task is assistive navigation from video-derived samples rather than longitudinal biomedical time series, omics, circadian biology, or LC-MS processing.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Motion-Aware Barometric Drift Correction and Height Estimation for Multi-Floor Indoor Localization",
+            "link": "https://doi.org/10.3390/ijgi15120575",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an indoor-localization sensor-fusion and drift-correction study for smartphone barometry and IMU data, with no biomedical, omics, circadian, or relevant validation component.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Exploring the Effects of Different Storage Stages on Related Differential Metabolites of Cordyceps militaris Based on Untargeted Metabolomics",
+            "link": "https://doi.org/10.3390/foods15244587",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It is a time-staged untargeted metabolomics application, but in a fungal food-storage setting and without transferable rhythm analysis, LC-MS processing/QC methods, or human longitudinal modelling.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "A Transwell-Based GC\u2013MS Workflow Integrating H2[18O] Stable-Isotope Tracing and Untargeted Metabolomics for Investigating Intercellular Metabolic Communication",
+            "link": "https://doi.org/10.3390/cancers18244071",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper develops an isotope-tracing GC-MS metabolomics workflow that could be adapted to time-resolved studies, but it is not about LC-MS/IM-MS processing, circadian rhythms, mood disorders, or ML evaluation.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Untargeted metabolomics reveals metabolic alterations induced by blood flow restriction low-intensity resistance training in patients with sarcopenic osteoarthritis: an exploratory study",
+            "link": "https://doi.org/10.3389/fendo.2026.2000813",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a pre-post clinical untargeted metabolomics biomarker study, but it lacks high-frequency time-course analysis, rhythm modelling, LC-MS processing methodology, or mood-disorder biology.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Residual sparse gene-gated MLP with consensus gene selection for lightweight pan-cancer RNA-seq classification",
+            "link": "https://doi.org/10.1016/j.array.2026.101623",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It is relevant for BioTimeLab because it addresses leakage-hardened high-dimensional biomedical omics classification using consensus feature selection, locked test evaluation, and strict nested cross-validation, although it is not longitudinal.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Translation-constrained artificial intelligence for biomedical materials: Bridging inverse design, manufacturing, and clinical translation",
+            "link": "https://doi.org/10.1016/j.mtbio.2026.103937",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review discusses AI trustworthiness and validation for biomedical materials, but it is not focused on longitudinal biomedical time series, omics rhythms, metabolomics processing, or mood-disorder biology.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Machine-learning-based prediction of salivary microbiome signatures for early childhood caries: A case-control 16s rRNA sequencing study",
+            "link": "https://doi.org/10.6026/973206300229289",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The nested cross-validation and external validation of a microbiome random-forest classifier provide useful small-cohort biomedical omics ML evaluation background, but the design is cross-sectional rather than longitudinal.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Protein Purification in Biochemistry: Principles, Advanced Techniques and Emerging Applications",
+            "link": "https://doi.org/10.59646/921",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad protein purification textbook and does not address circadian or metabolomics time series, LC-MS metabolomics processing, mood disorders, or longitudinal ML validation.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "An exploratory OCT-based severity scoring system for type 2 macular telangiectasia.",
+            "link": "https://doi.org/10.1177/11206721261518012",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this appears to be an ophthalmic OCT severity-scoring paper with no link to metabolomics, circadian biology, mood disorders, or longitudinal biomedical time-series ML.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Longitudinal renal stone risk in primary hyperparathyroidism: a population-based recurrent-event cohort study.",
+            "link": "https://doi.org/10.1210/clinem/dgag509",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It uses longitudinal biochemical covariates and recurrent-event modelling in a clinical cohort, but it is not an ML time-series evaluation paper and has no omics, circadian, or LC-MS processing relevance.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Hydrologic Controls on Selenium Transport in a Transboundary Reservoir Affected by Mining",
+            "link": "https://doi.org/10.1021/acsestwater.6c00621",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This environmental hydrology transport-modelling study has only a generic temporal-modelling connection and no biomedical, omics, circadian, metabolomics-processing, or ML-validation relevance.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Microbiome\u2013Drug Interactions: Emerging Role of Gut Microbiota in Drug Absorption, Metabolism and Therapeutic Response",
+            "link": "https://doi.org/10.55041/ijsmt.v2i12.037",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review mentions metabolomics and the need for longitudinal studies, but it is primarily about pharmacomicrobiomics mechanisms rather than time-course metabolomics processing, rhythms, mood disorders, or ML methods.",
+            "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+            "link": "https://doi.org/10.21203/rs.3.rs-9096522/v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "This is directly relevant to BioTimeLab\u2019s foundation-model theme because it introduces a multivariate pretrained time-series forecasting model with zero-shot probabilistic evaluation across scientific benchmarks, though not specifically on small biomedical omics cohorts.",
+            "date_fetched": "2026-12-21 20:02:22"
         }
     ]
 }
