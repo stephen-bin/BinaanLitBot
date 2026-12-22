@@ -359,6 +359,56 @@
             "filtered": false,
             "reason": "It ablates lag, correlation and proxy feature representations for SVR on M4 time-series data, offering useful background on conventional baseline feature engineering but outside biomedicine.",
             "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Phenotypic Differentiation Confers Enhanced Stress Tolerance in Cacopsylla chinensis (Hemiptera: Psyllidae)",
+            "link": "https://doi.org/10.1002/arch.70233",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an insect seasonal polyphenism and transcriptomics study with only a passing mention of circadian clock genes, lacking transferable rhythm-analysis methods or human/mammalian omics relevance.",
+            "date_fetched": "2026-12-22 17:49:51"
+        },
+        {
+            "title": "Structured, but not voluntary, exercise rescues diastolic function and clock gene signature in cardiometabolic HFpEF",
+            "link": "https://doi.org/10.64898/2026.12.18.775111",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it studies cardiac clock-gene signatures and transcriptomics, it is focused on heart failure and exercise rather than omics rhythm detection, metabolomics processing, mood disorders, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-22 17:49:51"
+        },
+        {
+            "title": "Genome-wide DNA methylation signatures associated with lithium response in bipolar disorder: An integrative analysis of peripheral blood and patient-derived neurons",
+            "link": "https://doi.org/10.64898/2026.12.14.773943",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is molecular biomarker work in bipolar disorder and lithium response using methylation and transcriptomic data, but it lacks circadian timing, metabolomics, or rhythm-focused analyses.",
+            "date_fetched": "2026-12-22 17:49:51"
+        },
+        {
+            "title": "Exploratory assessment of postoperative aortic geometry with adverse aortic events following frozen elephant trunk repair",
+            "link": "https://doi.org/10.1016/j.jvscit.2026.102609",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This clinical imaging study uses longitudinal geometric measurements and mixed-effects modelling, but it is unrelated to circadian biology, metabolomics, LC-MS processing, or ML validation for repeated biomedical time series.",
+            "date_fetched": "2026-12-22 17:49:51"
+        },
+        {
+            "title": "Monthly record-level identification of running-related injuries in recreational runners using multimodal features and machine learning: A prospective cohort study",
+            "link": "https://doi.org/10.1016/j.jesf.2026.200560",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The study is relevant to repeated-measures ML validation because it contrasts record-level evaluation with group-disjoint cross-validation and explicitly flags the need for participant-level validation to avoid optimistic assessment.",
+            "date_fetched": "2026-12-22 17:49:51"
         }
     ]
 }
