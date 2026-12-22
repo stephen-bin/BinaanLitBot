@@ -11879,6 +11879,366 @@
             "filtered": false,
             "reason": "This is directly relevant to BioTimeLab\u2019s foundation-model theme because it introduces a multivariate pretrained time-series forecasting model with zero-shot probabilistic evaluation across scientific benchmarks, though not specifically on small biomedical omics cohorts.",
             "date_fetched": "2026-12-21 20:02:22"
+        },
+        {
+            "title": "Editorial: Immunoregulation and therapeutic advances in metabolic diseases",
+            "link": "https://doi.org/10.3389/fimmu.2026.2083525",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This editorial only has a passing mention of circadian timing in immunometabolic disease and provides no rhythm-analysis, metabolomics-processing, bipolar, or longitudinal ML method.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Evaluating Multisystem Subtypes in Bipolar I Disorder: Evidence from Peripheral Biological and Psychological-Cognitive Measures",
+            "link": "https://doi.org/10.64898/2026.12.17.26370805",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "From the title, this appears to study peripheral biological measures in bipolar I disorder, relevant as mood-disorder biomarker background but with no clear circadian or metabolomics component.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Neutrophil/lymphocyte ratio as a peripheral inflammatory biomarker in bipolar depression.",
+            "link": "https://doi.org/10.1192/bjo.2026.12143",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates a peripheral inflammatory biomarker study in bipolar depression, useful background for biological phenotyping but not circadian, metabolic, or LC-MS based.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Effects of systemic inflammation on white matter integrity change across seasons in bipolar depression.",
+            "link": "https://doi.org/10.1080/07420528.2026.2780966",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This links inflammation, seasonal change, and bipolar depression, making it relevant to biological timing in mood disorders although it is imaging-focused rather than circadian omics.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "LC-MS analysis of liver organoid culture media: method selection, matrix effects and quantitative interpretation.",
+            "link": "https://doi.org/10.1039/d6ay01972b",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "This tutorial review gives practical LC-MS guidance on repeated sampling, matrix effects, QC, calibration, normalization, and interpretation of extracellular metabolite data, though in organoid media rather than human LC-IM-MS time courses.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",
+            "link": "https://arxiv.org/abs/2612.35103v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The paper targets cross-subject generalization and robustness for small EEG decoding datasets, which is relevant to subject-level evaluation in biomedical time-series ML but not metabolomics-specific.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Double Blindness and Parsimony in Heterogeneous Molecular Ensembles under Scaffold Shift",
+            "link": "https://arxiv.org/abs/2612.34657v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "Its emphasis on parsimony, uncertainty, scaffold-shift validation, and linear fusion outperforming nonlinear ensemble routers is useful background for cautious modelling in small biomedical datasets, but it is molecular ADMET rather than longitudinal time series.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Physics-informed and safe reinforcement learning for power and energy systems: A critical review",
+            "link": "https://arxiv.org/abs/2612.34338v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a review of reinforcement learning for power and energy systems and is unrelated to biomedical metabolomics, mood disorders, or longitudinal biomedical time-series evaluation.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "A machine learning-based pipeline to decode typical and dyslexic adult readers using fMRI data.",
+            "link": "https://doi.org/10.1016/j.ynirp.2026.100444",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This tutorial explicitly presents a leakage-safe biomedical ML pipeline with rigorous validation, classical-model benchmarking, ROI feature selection, and cautions for small neuroimaging samples.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Improving fidelity and diversity of population synthesis via latent generative flow",
+            "link": "https://doi.org/10.1016/j.trc.2026.106221",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This transportation population-synthesis paper concerns generative modelling for travel survey data and has no usable biomedical time-series, metabolomics, or rhythm component.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Multi-institutional characterization. and consensus recommendations for T1 and T2 mapping methods on the 1.5 T MR-linac from the MR-linac consortium.",
+            "link": "https://doi.org/10.1016/j.phro.2026.101154",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it addresses repeatability and reproducibility of longitudinal quantitative MRI, it is imaging protocol work rather than metabolomics processing, circadian biology, or ML validation.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Epiplexity for shrinkage and variable selection in clinical prediction models: a simulation and empirical study",
+            "link": "https://doi.org/10.64898/2026.12.19.26370946",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "From the title, this appears relevant to shrinkage and variable selection for clinical prediction models, useful for small biomedical modelling baselines though not specifically longitudinal time series.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Effect of implementing an open science checklist during peer review on research reproducibility in biomedical journals: a randomised controlled trial",
+            "link": "https://doi.org/10.64898/2026.12.19.26370974",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This concerns general open-science peer-review practice and does not provide a specific method for rhythm analysis, metabolomics processing, mood-disorder biology, or longitudinal ML.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+            "link": "https://arxiv.org/abs/2612.34691v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: the paper benchmarks autonomous AI agents and language-model reasoning for genetic discovery tasks.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop",
+            "link": "https://arxiv.org/abs/2612.31421v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: the paper evaluates and deploys a specialized language model rather than contributing biomedical time-series or metabolomics methods.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Time Series Forecasting in Data Science: From Classical Models to Deep Learning",
+            "link": "https://doi.org/10.54097/rqwkpp61",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This general review covers ARIMA, RNNs, attention, Transformers, and foundation models for time-series forecasting, useful background but not biomedical or small-cohort specific.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Time Series Forecasting with Recurrent Neural Networks: An In-depth Analysis and Comparative Study",
+            "link": "https://www.semanticscholar.org/paper/e9786054c9ca12db657082765b89183a866a3124",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": true,
+            "reason": "This is a broad comparative study of RNNs for time-series forecasting against traditional methods, with limited direct relevance to biomedical repeated-measures evaluation.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Machine Learning Point Forecasts Methods",
+            "link": "https://doi.org/10.1007/978-3-031-27852-5_10",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: this chapter is focused on machine-learning point forecasting for load or energy-style forecasting rather than a general biomedical time-series benchmark.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Time-Series Forecasting Using Deep Learning and Data Mining Models",
+            "link": "https://doi.org/10.36227/techrxiv.175606742.29084878/v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This broad review compares statistical methods, RNNs, LSTMs, CNNs, Transformers, and hybrid models for time-series forecasting, useful only as general temporal deep-learning background.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Time Series Forecasting Using Deep Learning: A Comparative Study of LSTM, GRU, and Transformer Models",
+            "link": "https://doi.org/10.32996/jcsts.2023.5.1.9",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "The paper compares LSTM, GRU, and Transformer architectures for time-series prediction, which is relevant as general temporal ML background but not biomedical or metabolomics-specific.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Deep Learning with Dual Attention and RevINF for Time Series Prediction",
+            "link": "https://doi.org/10.21203/rs.3.rs-3387718/v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This proposes an LSTM-based dual-attention and non-stationarity-handling method for time-series prediction, relevant methodologically but lacking biomedical data or validation guidance.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Toward Principled Model Selection in Data-Limited Scientific Machine Learning: A Three-Principle Decision Framework with Empirical Case Studies",
+            "link": "https://doi.org/10.21203/rs.3.rs-10272044/v1",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "This directly addresses model selection in data-limited scientific ML, emphasizing simple baselines, locked external validation, estimation stability, and out-of-sample transferability.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Advances in Time Series Forecasting Across Domains",
+            "link": "https://doi.org/10.83860/am.2025.v24.i1.185",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This cross-domain benchmark compares ARIMA, tree models, SVR, LSTM, GRU, and Transformer forecasting methods with transfer analysis, useful as general temporal-model background only.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "EDITORIAL TEAM",
+            "link": "https://www.semanticscholar.org/paper/bb1a603abe261cdfd0385a843eb8d562d87769b6",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be an editorial-team listing rather than a scientific paper with relevant methods or data.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "From ARIMA to Transformers: The Evolution of Time Series Forecasting with Machine Learning",
+            "link": "https://doi.org/10.62345/jads.2025.14.3.18",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: the study is specifically about crude oil price forecasting, an energy or finance forecasting application rather than a general biomedical time-series benchmark.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "A Review of Stock Index Forecasting Methods from ARIMA to Time-Series Foundation Models",
+            "link": "https://www.semanticscholar.org/paper/2d8f76f4c0da3a913f4e04913e6299f618766928",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: this is a stock-index forecasting review focused on financial prediction rather than a general time-series benchmark or biomedical longitudinal modelling.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Load Forecasting Model Training and Selection",
+            "link": "https://doi.org/10.1007/978-3-031-27852-5_8",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: although it discusses benchmarking and cross-validation, it is specifically about energy load forecasting rather than biomedical repeated-measures evaluation.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Parameter-Efficient Temporal Convolutional Networks for Multivariate Time-Series Forecasting",
+            "link": "https://doi.org/10.3390/ai7110481",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It benchmarks a lightweight Temporal Convolutional Network variant against TCN, TSMixer, FITS, Informer, Autoformer and iTransformer on multivariate forecasting datasets, which is useful background for temporal deep learning model comparisons.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "MetaARIMA: Configuration-Level Transfer Learning for ARIMA Models",
+            "link": "https://doi.org/10.1016/j.ijforecast.2026.11.003",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It applies transfer-learning ideas to ARIMA configuration selection and compares with time-series foundation models, giving useful background on foundation-model-style transfer but not biomedical or repeated-measures data.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Decomposing Irregular Time Series into Interpretable Temporal Patterns with Mixture-of-Experts",
+            "link": "https://www.semanticscholar.org/paper/eae94c60e5893651c2040dddf64d3f9ed1e450cc",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Hard exclusion: despite modelling irregular temporal patterns, the application is credit-card transaction prediction and fraud detection rather than a general benchmark or biomedical time-series study.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "An Optimized Ensemble Learning Framework for Parkinson Disease Prediction Using Biomedical Voice Features",
+            "link": "https://doi.org/10.48084/etasr.19474",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static biomedical voice-feature classification study using standard ensemble learners, with no longitudinal time-series modelling, subject-level validation focus, circadian biology or metabolomics processing.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "A unified taxonomy and empirical study of model effectiveness in long-term time series forecasting",
+            "link": "https://doi.org/10.1007/s10489-026-07548-9",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "From the title, it appears to be a general taxonomy and empirical comparison of long-term forecasting models, relevant as background for temporal architecture benchmarking but with no biomedical specificity in the available information.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "One Model for Long-Term Forecast Horizons: A Multi-Horizon Training and Deployment Study of SparseTSF",
+            "link": "https://doi.org/10.1109/ACCESS.2026.3757380",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It studies multi-horizon training for SparseTSF across standard forecasting datasets and compares with attention-based models, providing general temporal forecasting background rather than biomedical repeated-measures methodology.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "MORA: Correcting Time Series Forecasts with Coarse Future Signals",
+            "link": "https://www.semanticscholar.org/paper/081a25be0f33ce518506e0f05300c993c41eb5a9",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It proposes a model-agnostic residual adapter evaluated across many forecasting backbones and benchmarks, useful for general temporal model comparison but not tailored to small biomedical or omics time series.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Timestral",
+            "link": "https://doi.org/10.48550/arXiv.2610.37585",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R4",
+            "filtered": false,
+            "reason": "It introduces open time-series foundation models for probabilistic forecasting with benchmark results and covariate support, directly relevant to BioTimeLab foundation-model awareness though not biomedical-specific.",
+            "date_fetched": "2026-12-22 09:51:35"
+        },
+        {
+            "title": "Feature Augmentation and Model Complexity Trade-Offs in SVM-Based Time Series Forecasting: A Systematic Ablation Study",
+            "link": "https://doi.org/10.1109/IDICAIHEI70421.2026.11820482",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It ablates lag, correlation and proxy feature representations for SVR on M4 time-series data, offering useful background on conventional baseline feature engineering but outside biomedicine.",
+            "date_fetched": "2026-12-22 09:51:35"
         }
     ]
 }
