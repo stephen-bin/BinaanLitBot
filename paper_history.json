@@ -12469,6 +12469,86 @@
             "filtered": true,
             "reason": "It compares standard classifiers and metrics for biomedical tabular prediction, but it uses static UCI breast-cancer data rather than repeated-measures or longitudinal time-series evaluation.",
             "date_fetched": "2026-12-23 09:29:24"
+        },
+        {
+            "title": "Neuroinflammation in major depressive disorder: pathogenesis and mesenchymal stem cell-based therapeutic strategies",
+            "link": "https://doi.org/10.3389/fnagi.2026.2028911",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a review of molecular and immune mechanisms in major depressive disorder with peripheral biomarker discussion, but it lacks circadian, metabolomics, longitudinal sampling or directly usable computational methods.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "GSK3\u03b2 as a biomarker of lithium response in bipolar disorder: a systematic review and meta-analysis of genetic and functional evidence",
+            "link": "https://doi.org/10.1186/s40345-026-00450-w",
+            "relevance_score": 7,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This systematic review is directly relevant to bipolar disorder biology and lithium-linked GSK3\u03b2 signalling, including circadian gene-expression evidence, although it is not metabolomics or time-series focused.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "The Effect of Inulin Supplementation on Management of Depressive Symptoms in Adults: A Systematic Review and Meta-Analysis of Randomized Clinical Trials",
+            "link": "https://doi.org/10.3390/nu18244298",
+            "relevance_score": 3,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper concerns depression and gut-microbiota-brain biology with some biomarker discussion, but the main evidence is symptom-based supplementation trials with no circadian or omics time-course component.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "Mechanisms of Bifidobacterium as an Adjuvant Therapy for Improving Sleep Quality and Neuroendocrine Regulation in Bipolar Disorder: A Narrative Review",
+            "link": "https://doi.org/10.62641/aep.2237",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This narrative review links bipolar disorder to sleep, neuroendocrine regulation, gut-brain mechanisms and possible circadian clock-gene effects, but the evidence is preliminary and not based on metabolomics or rhythm modelling.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "Discordant Serum and Salivary Reelin Patterns in Major Depressive Disorder: Evidence From Transcranial Magnetic Stimulation",
+            "link": "https://doi.org/10.62641/aep.2372",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This primary study measures serum and salivary Reelin as peripheral biomarkers in major depressive disorder before and after TMS, but it has no circadian design, metabolomics or longitudinal rhythm analysis.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "Ecological control of wheat mites through Cnidium monnieri straw returning in the wheat field",
+            "link": "https://doi.org/10.1002/ps.71604",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an agricultural pest-control study using soil LC-MS/MS metabolomics and has no human, biomedical, circadian, longitudinal metabolomics-processing or relevant ML component.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "Oral microbial diversity in schizophrenia: A systematic review and provenance-stratified exploratory meta-analysis",
+            "link": "https://doi.org/10.1016/j.archoralbio.2026.106839",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review addresses a biological microbial signature in schizophrenia, a severe mental illness, but it is not circadian, metabolomic, hormonal or methodologically useful for repeated-measures omics.",
+            "date_fetched": "2026-12-23 17:43:01"
+        },
+        {
+            "title": "CONSTRUCTION AND VALIDATION OF PADDY QUALITY PREDICTION MODEL BASED ON SSA-BP NEURAL NETWORK",
+            "link": "https://doi.org/10.35633/inmateh-80-89",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an agricultural drying-quality prediction model for paddy using an SSA-BP neural network and is unrelated to biomedical longitudinal time series, metabolomics or circadian analysis.",
+            "date_fetched": "2026-12-23 17:43:01"
         }
     ]
 }
