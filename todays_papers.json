@@ -259,6 +259,116 @@
             "filtered": true,
             "reason": "It discusses a leakage-free train/test and cross-validation protocol with threshold calibration for biomedical XGBoost prediction, but uses a large static cardiovascular Kaggle dataset rather than longitudinal or repeated-measures time-series data.",
             "date_fetched": "2026-12-24 09:45:50"
+        },
+        {
+            "title": "Circadian disruption drives metabolic dysfunction-associated steatotic liver disease through a gut microbiota-bile acid-incretin axis",
+            "link": "https://doi.org/10.1016/j.chom.2026.11.015",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is mechanistic circadian-disruption biology in MASLD with mouse and human metabolic signatures, but it lacks mood-disorder focus, omics rhythm detection, LC-MS processing, or longitudinal ML methodology.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Bidirectional crosstalk between the GABAergic system and epigenetic regulation in the pathogenesis and therapeutics of major depressive disorder",
+            "link": "https://doi.org/10.1016/j.neuroscience.2026.12.037",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review covers molecular mechanisms in major depressive disorder through GABAergic and epigenetic regulation, but it has no circadian, metabolomic, hormonal rhythm, or time-series component.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Extensive lipid remodelling in the veins of a wounded plant",
+            "link": "https://doi.org/10.64898/2026.12.17.774777",
+            "relevance_score": 4,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": true,
+            "reason": "It uses UHPLC-HRMS/MS time-course metabolomics with temporal multivariate decomposition, molecular networking, and MS2 annotation, but the plant wound setting is distant from human LC-IM-MS biomedical metabolomics.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Plasma metabolomic signatures associated with longitudinal cognitive decline in deficit schizophrenia",
+            "link": "https://doi.org/10.1016/j.pnpbp.2026.112072",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is directly about severe mental illness metabolomic biomarkers, using untargeted plasma metabolomics and LASSO to relate baseline metabolites to longitudinal cognitive change in schizophrenia, but it is not circadian or densely sampled.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Dual affinity-enrichment proteomics defines a candidate pNP868R-associated proteome during ASFV infection",
+            "link": "https://doi.org/10.1016/j.vetmic.2026.111342",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses LC-MS/MS proteomics and mentions temporal viral protein expression, it is an ASFV host-virus interaction study without relevant rhythm, mood-disorder, metabolomics-processing, or longitudinal ML content.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Deciphering the spatial chemodiversity of Pseudostellaria heterophylla via multi-omics and machine learning for origin traceability and bioactive potential",
+            "link": "https://doi.org/10.1016/j.foodchem.2026.152724",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The useful element is its benchmarking of multiple ML algorithms on metabolomics under nested grouped cross-validation, though the application is plant food-origin traceability rather than biomedical repeated-measures time series.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Artificial Intelligence in Alzheimer\u2019s Disease: Multimodal Learning, Blood-Based Biomarkers, Digital Phenotyping, and Precision Clinical Translation",
+            "link": "https://doi.org/10.3390/biology15242426",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": true,
+            "reason": "This broad review discusses CNN, RNN, LSTM, autoencoder and transformer approaches for Alzheimer\u2019s biomarkers and digital phenotyping, but it is not focused on small-cohort evaluation or metabolomics time-series modelling.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+            "link": "https://www.semanticscholar.org/paper/4763e14a1d466af091d624448468c34d0d78d617",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "It evaluates an LSTM-based ICU time-series model on MIMIC-IV and quantifies seed-to-seed reproducibility of Integrated Gradients explanations after updates, which is relevant to reliable temporal clinical ML but not specific to omics or small repeated-measures cohorts.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "From Vegetation Persistence to GeoAI: Lessons from NASA LCLUC-Supported Research in Southern African Savannas",
+            "link": "https://doi.org/10.3390/rs18244417",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a narrative review of Earth-observation and land-cover time-series analytics, with no biomedical, metabolomics, circadian, mood-disorder, or generally transferable time-series benchmark focus.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Gaia DR3 data, visual binary stars, parallaxes, radial velocities, dark companions",
+            "link": "https://doi.org/10.31725/0367-7966-2026-242-1-10",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This astronomy study of Gaia errors, binary stars, radial velocities and CCD time series is unrelated to biomedical omics, circadian rhythms, mood disorders, LC-MS processing, or ML for biomedical time series.",
+            "date_fetched": "2026-12-24 17:34:08"
+        },
+        {
+            "title": "Modern Analytical Instrumentation in Pharmaceutical Drug Discovery and Development",
+            "link": "https://doi.org/10.52711/0974-4150.2026.00080",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review broadly mentions LC-MS, HRMS, metabolomics, chemometrics and AI in pharmaceutical analysis, but it lacks specific LC-MS metabolomics processing, QC, longitudinal design, or rhythm-analysis guidance.",
+            "date_fetched": "2026-12-24 17:34:08"
         }
     ]
 }
