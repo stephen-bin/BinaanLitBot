@@ -179,6 +179,46 @@
             "filtered": false,
             "reason": "This provides practical multi-omics ML guidance on small samples, sparsity, technical variability, leakage prevention, validation across studies, generalizability and interpretability, all highly relevant to BioTimeLab evaluation practice.",
             "date_fetched": "2026-12-25 09:47:25"
+        },
+        {
+            "title": "Gut Microbiota Remodelling and Healthy Ageing: Mechanistic Evolution from Dysbiosis to Precision Intervention and Synergistic Strategies Combining Chinese and Western Medicine",
+            "link": "https://doi.org/10.1016/j.arr.2026.103493",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Broad healthy-ageing microbiome review with only a passing mention of circadian-microbiota oscillation and metabolome, lacking rhythm-analysis methods, LC-MS metabolomics processing, mood-disorder biology, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-25 17:28:53"
+        },
+        {
+            "title": "The molecular mechanism panorama of intervertebral disc fibrosis: The interactive regulation of inflammation, mitochondrial quality control, circadian rhythm and programmed cell death",
+            "link": "https://doi.org/10.1016/j.prp.2026.156799",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Narrative review of intervertebral disc fibrosis mechanisms that mentions circadian state but is unrelated to mood disorders, metabolomics time courses, LC-MS processing, or biomedical time-series ML.",
+            "date_fetched": "2026-12-25 17:28:53"
+        },
+        {
+            "title": "Affective instability and the pharmacology of neuronal self-regulation in bipolar disorder",
+            "link": "https://doi.org/10.1016/j.pnpbp.2026.112074",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "Bipolar-disorder pharmacology review discussing circadian regulation, lithium and cellular bioenergetics as mechanisms of affective instability, but without primary molecular rhythm or metabolomics data.",
+            "date_fetched": "2026-12-25 17:28:53"
+        },
+        {
+            "title": "Analytical Strategies for Wastewater-Based Surveillance of Nitazene Opioids: Method Performance, Biomarker Gaps, and Early-Warning Applications-A Scoping Review",
+            "link": "https://doi.org/10.1080/10408347.2026.2779340",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Mass-spectrometry scoping review for wastewater opioid surveillance with biomarker and confirmation issues, but not LC-MS metabolomics processing, ion-mobility annotation, circadian data, or repeated-measures biomedical ML.",
+            "date_fetched": "2026-12-25 17:28:53"
         }
     ]
 }
