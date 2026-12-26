@@ -1,0 +1,144 @@
+{
+    "papers": [
+        {
+            "title": "BPA and MEHP response signatures in adolescent major depression and urinary biomarker associations with depressive symptoms at ages 18\u201319",
+            "link": "https://doi.org/10.54762/j.cdpr.026.bamr.q",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is molecular/environmental biomarker work in adolescent major depression using blood expression signatures and urinary exposure biomarkers, but it lacks circadian timing, bipolar disorder, metabolomics, or longitudinal rhythm analysis.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Yoga-based Interventions in Psychiatric Disorders: Neurobiological Mechanisms and Clinical Perspectives \u2013 A Narrative Review",
+            "link": "https://doi.org/10.4103/ijoy.ijoy_121_26",
+            "relevance_score": 3,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review discusses neuroendocrine mechanisms such as cortisol regulation in depression and bipolar disorder, but it is an intervention narrative review without circadian, omics, or metabolomic data.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Therapeutic Drug Monitoring of Digoxin and Lithium: Assay Choice and Interpretation",
+            "link": "https://doi.org/10.70957/1658-9823.1202",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although lithium is relevant to bipolar disorder, the paper is about clinical therapeutic drug monitoring and assay interpretation rather than lithium effects on circadian biology, mood-disorder biomarkers, or metabolomics workflows.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Leveraging Big Data Analytics for Predictive Modeling of Corporate Financial Risk and Performance Indicators",
+            "link": "https://doi.org/10.1002/eng2.71190",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a finance-specific Temporal Fusion Transformer application, which is a hard exclusion unless presented as a general time-series benchmark.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Sex-based lipidomic shifts during ischemia-reperfusion in STEMI",
+            "link": "https://doi.org/10.1186/s12944-026-03153-4",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study uses longitudinal LC-MS lipidomics and mixed-effects trajectory analysis across three acute clinical timepoints, but it is not focused on circadian rhythms, metabolomics processing, or small-cohort ML validation.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "QUEST: a prospective longitudinal multicentre health-related quality of life study in over 500 patients with newly diagnosed sarcoma in the Netherlands and the United Kingdom",
+            "link": "https://doi.org/10.1016/j.eclinm.2026.104424",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a longitudinal questionnaire-based oncology quality-of-life study using mixed-effects models, with no omics, circadian biology, metabolomics processing, or ML evaluation focus.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Seven years of reform in an intermediate physics laboratory: From verification to experimental inference",
+            "link": "https://doi.org/10.1119/5.0329773",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This physics education paper is unrelated to circadian omics, mood-disorder biology, LC-MS metabolomics, or biomedical time-series machine learning.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Ti3C2Tx MXene: Connecting synthesis, surface chemistry, and performance",
+            "link": "https://doi.org/10.1016/j.nxmate.2026.104320",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This materials science review on MXene synthesis and surface chemistry is unrelated to the PhD and BioTimeLab topics.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "In silico prioritization of MYC, KRAS, and PIK3CA as CRISPR-Cas9 candidate targets in cervical cancer: a multi-omics and functional dependency analysis",
+            "link": "https://doi.org/10.3389/fgene.2026.2005070",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static cancer multi-omics and CRISPR dependency prioritization study, with no longitudinal time series, circadian analysis, metabolomics processing, or mood-disorder relevance.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Emerging AI Approaches in Bioinformatics and Computational Biology: Toward Reliable, Reproducible, and Interpretable Molecular Discovery",
+            "link": "https://doi.org/10.3390/cimb0004614626",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The review covers validation, cross-validation, external cohort testing, robustness, class imbalance, batch effects, and reproducibility in molecular AI, but it is broad and not specific to longitudinal repeated-measures biomedical time series.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "How Much Does the Train\u2013Test Split Matter? Stability of Classifier Rankings on Three Small Benchmark Datasets",
+            "link": "https://doi.org/10.21203/rs.3.rs-12086012/v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "The paper directly demonstrates instability of classifier rankings from single train-test splits and supports repeated resampling in small datasets, although it is not about grouped participant-level validation or biomedical longitudinal data.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "A Comparative Evaluation of Hyperparameter Optimization Strategies for Machine Learning Classifiers: Balancing Predictive Performance and Computational Efficiency",
+            "link": "https://doi.org/10.3390/computers15120982",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "This evaluates conventional classifier tuning strategies and computational efficiency across datasets, which is useful ML practice background but not specific to longitudinal biomedical cohorts or leakage-aware validation.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "Rethinking Time Series with Kolmogorov-Arnold Networks: A Systematic Review",
+            "link": "https://doi.org/10.21203/rs.3.rs-10247622/v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R3",
+            "filtered": false,
+            "reason": "This is a general review of a neural architecture for time-series analysis across domains including biomedical signals, but the evidence is broad, preliminary, and not focused on small repeated-measures biomedical datasets.",
+            "date_fetched": "2026-12-26 09:19:33"
+        },
+        {
+            "title": "An estimand framework to guide model and algorithm validation in predictive modelling",
+            "link": "https://doi.org/10.1186/s41512-026-00246-7",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This clinical prediction paper is highly relevant because it formalizes validation estimands, data-splitting choices, transferability, and structured nested cross-validation for reliable model evaluation.",
+            "date_fetched": "2026-12-26 09:19:33"
+        }
+    ]
+}
