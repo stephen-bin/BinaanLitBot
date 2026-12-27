@@ -13539,6 +13539,36 @@
             "filtered": false,
             "reason": "This is relevant as background on external validation and calibration for biomedical prediction models, but it uses static heart disease records rather than longitudinal repeated-measures or omics time-series data.",
             "date_fetched": "2026-12-27 09:43:50"
+        },
+        {
+            "title": "Beyond Serotonin: The Role of the Dopamine Transporter (DAT) in Major Depressive Disorder (MDD)",
+            "link": "https://doi.org/10.1016/j.bbr.2026.116639",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review covers molecular biomarker evidence for dopamine transporter alterations in major depressive disorder, but it lacks circadian, metabolomic, hormonal rhythm, or longitudinal time-series components.",
+            "date_fetched": "2026-12-27 17:14:35"
+        },
+        {
+            "title": "Targeted Photodegradation of Misfolded Proteins via Self-Photosensitization With Molecularly Produced Light",
+            "link": "https://doi.org/10.1002/anie-26-23734",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper focuses on photodegradation therapy and imaging of misfolded proteins in neurodegenerative disease, with LC-MS used only for validation and no relevant metabolomics processing, rhythm analysis, mood disorder circadian biology, or longitudinal ML method.",
+            "date_fetched": "2026-12-27 17:14:35"
+        },
+        {
+            "title": "Achieving Visual Differentiation of Medicinal Plant Varieties, Origins, and Tissue Localization Using DESI-MRM-MS/MS Combining In Situ Acidification and Alkalization",
+            "link": "https://doi.org/10.1021/acs.analchem.6c07665",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it is an analytical mass spectrometry method for small-molecule imaging, it concerns medicinal plants and tissue localization rather than LC-MS metabolomics time-course processing, circadian analysis, or biomedical longitudinal modelling.",
+            "date_fetched": "2026-12-27 17:14:35"
         }
     ]
 }
