@@ -13729,6 +13729,16 @@
             "filtered": true,
             "reason": "It proposes and benchmarks a loss function for imbalanced biomedical neuroimaging classification, but it is not a longitudinal time-series method and has limited direct relevance to small repeated-measures metabolomics.",
             "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "DEEP LEARNING AND MACHINE LEARNING FOR EARLY DISEASE DETECTION IN PREDICTIVE HEALTHCARE ANALYTICS",
+            "link": "https://doi.org/10.84066/ijarv3i8i2026355",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares conventional machine learning with neural, CNN and LSTM models on clinical prediction datasets and notes boosted ensembles can match deep models on tabular cohorts, but it is generic healthcare analytics rather than small repeated-measures biomedical time series.",
+            "date_fetched": "2026-12-28 21:19:43"
         }
     ]
 }
