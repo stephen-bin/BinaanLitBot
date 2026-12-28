@@ -1,0 +1,164 @@
+{
+    "papers": [
+        {
+            "title": "Circadian drugs disrupt mitochondrial integrity and sensitize cancer cells to radiation and PPAR\u03b3 antagonism.",
+            "link": "https://doi.org/10.1016/j.celrep.2026.118545",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is circadian clock pharmacology in colorectal cancer with transcriptomic profiling, but it does not analyse rhythmic omics time series, mood disorders, LC-MS metabolomics processing, or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Identification and Quantification of 3-Oxobutyl Mercapturic Acid in Human and Mouse Urine",
+            "link": "https://doi.org/10.3390/metabo0004692909",
+            "relevance_score": 4,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "It reports LC-MS/MS quantification of a urinary metabolite with human and mouse diurnal variation, but it is a targeted single-biomarker study rather than high-dimensional circadian metabolomics or rhythm-method development.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Reduced Serum Fibronectin in Major Depressive Disorder Identified by Targeted Multiple Reaction Monitoring and Enzyme-linked Immunosorbent Assay",
+            "link": "https://doi.org/10.15324/kjcls.2026.58.4.506",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It uses targeted MRM proteomics and ELISA to evaluate a serum biomarker in major depressive disorder, relevant to molecular biomarkers in mood disorders but lacking circadian or longitudinal metabolomics.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "A Blood-Based Platform for Integrated GABAergic, Neurosteroidogenic, and Epigenetic Profiling in Women\u2019s Mental Health",
+            "link": "https://doi.org/10.3390/ijms0004661363",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It proposes a repeated-measures blood molecular profiling platform for neurosteroidogenic, GABAergic and epigenetic pathways in psychiatric populations, but it is not circadian-metabolomic or bipolar-specific.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Metabolic Phenotypes in Severe Mental Disorders: Does Diagnosis Matter?",
+            "link": "https://doi.org/10.52667/2712-9179-2026-6-4-24-37",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It studies transdiagnostic metabolic phenotypes in severe mental illness using fasting cardiometabolic variables and clustering, useful background but not metabolomics, circadian biology, or longitudinal sampling.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "An Empirical Evaluation of Feature Representation and Labeling Strategies for Robust CAPEC Classification Using XGBoost",
+            "link": "https://doi.org/10.63158/journalisi.v8i6.1935",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "Although in cybersecurity, it directly addresses leakage-aware evaluation using stratified group cross-validation, ablation of identifier-like predictors and temporal validation, which is methodologically relevant to repeated-measures validation.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "15N-Tracking of Metabolomic Recovery After Nitrogen Starvation in Leptolyngbya sp. IPPAS B-1204: Nitrate Versus Ammonium",
+            "link": "https://doi.org/10.3390/ijms0004747005",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is microbial isotope-tracing metabolomics during nitrogen recovery, with temporal patterns but no circadian rhythm analysis, mammalian relevance, or LC-MS time-course processing method.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Satellite-based retrieval and spatiotemporal dynamics of suspended sediment concentration in the upper Yangtze River under cascade reservoir regulation",
+            "link": "https://doi.org/10.1016/j.jag.2026.105743",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "It uses machine learning with nested cross-validation for structured spatiotemporal environmental data, but the domain and task are far from biomedical repeated-measures modelling.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Awareness of AI Ethics and Responsible Use Intention Among Fine Arts Students in Bangladesh",
+            "link": "https://doi.org/10.64907/xkmf.v6i1.pmas.9",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This survey of AI ethics awareness in fine arts education is unrelated to circadian omics, mood-disorder biology, metabolomics processing, or biomedical time-series machine learning.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Artificial Intelligence in Hematologic Malignancies: From Pathology to Precision Hemato-Oncology",
+            "link": "https://doi.org/10.3390/ijms0004751313",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review covers AI for hematopathology, multimodal oncology and digital pathology foundation models, but not longitudinal biomedical time-series methods or metabolomics/circadian applications.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "An Explainable Hybrid Deep Learning Framework for Early Heart Disease Prediction Using Tabular Clinical Data",
+            "link": "https://doi.org/10.21203/rs.3.rs-11263813/v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares an attention-based deep model with conventional tabular baselines on a small biomedical dataset and highlights single-run uncertainty, relevant as background for baseline-aware small-sample evaluation.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Genetic Algorithm-Based Hyperparameter Optimization For Diabetes Type Prediction Using SVM And LSTM",
+            "link": "https://doi.org/10.64252/t4zxfy90",
+            "relevance_score": 3,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares SVM and LSTM on a small static diabetes dataset with hyperparameter optimisation, but the simple split and non-longitudinal tabular task make it only weakly useful.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Comparative Analysis of Deep Learning Architectures for Medical Data Classification Based on the Effects of Activation, Optimizer, Loss Function, and Regularization",
+            "link": "https://doi.org/10.25105/v6i2.27306",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks multiple deep-learning architectures on public medical datasets using macro-F1 and AUC, providing general baseline-comparison context but little on subject-level validation or longitudinal data.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Does machine learning on Raman spectra still need preprocessing? A benchmark from chemometrics to tabular foundation models",
+            "link": "https://www.semanticscholar.org/paper/cb84f929a09878a9b340c2793c8cbe79e4cdf0ab",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It is a large benchmark of preprocessing choices, cross-validation and model families for high-dimensional spectral ML, relevant to robust modelling of analytical data though not LC-MS metabolomics or longitudinal sampling.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "Beyond Grades: Comparing Optimized Machine Learning Models for Multiclass Academic Risk Classification",
+            "link": "https://doi.org/10.18535/sshj.v10i12.2845",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This educational-risk classification study uses standard ML baselines and cross-validation, but it is not biomedical, longitudinal, circadian, or metabolomics-related.",
+            "date_fetched": "2026-12-28 10:44:42"
+        },
+        {
+            "title": "NLINEX: A hybrid loss function for artificial neural network optimisation in neuroimaging",
+            "link": "https://doi.org/10.36227/techrxiv.175459638.83475015/v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It proposes and benchmarks a loss function for imbalanced biomedical neuroimaging classification, but it is not a longitudinal time-series method and has limited direct relevance to small repeated-measures metabolomics.",
+            "date_fetched": "2026-12-28 10:44:42"
+        }
+    ]
+}
