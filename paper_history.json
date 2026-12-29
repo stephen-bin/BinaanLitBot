@@ -13929,6 +13929,36 @@
             "filtered": false,
             "reason": "It benchmarks standard classifiers on a small biomedical mortality dataset, explicitly removes a leakage-prone feature, and reports cross-validation and held-out performance, though it is cross-sectional rather than longitudinal.",
             "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Temporal transcriptomic patterns in the retina and hypothalamus of mackerel tuna ( Euthynnus affinis ) under contrasting natural light conditions",
+            "link": "https://doi.org/10.46989/001c.176824",
+            "relevance_score": 4,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a non-mammalian temporal RNA-seq study with circadian-related pathways, but it is descriptive, sparsely sampled, pooled, and not directly transferable to human metabolomics rhythm analysis.",
+            "date_fetched": "2026-12-29 18:29:31"
+        },
+        {
+            "title": "Diurnal glycome dynamics in mucus dictate microbiome rhythms and infection susceptibility",
+            "link": "https://doi.org/10.64898/2026.12.19.775060",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates diurnal glycomic and microbiome rhythm biology, but without an abstract the organism, sampling design, and computational rhythm methods are unclear, so relevance is limited.",
+            "date_fetched": "2026-12-29 18:29:31"
+        },
+        {
+            "title": "Advancing Lung Cancer Classification through Machine Learning: A Comprehensive Comparative Analysis of Model Performance",
+            "link": "https://doi.org/10.20944/preprints202406.0300.v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a generic static biomedical classification comparison using protein biomarkers and does not address longitudinal time series, repeated-measures validation, metabolomics processing, or circadian biology.",
+            "date_fetched": "2026-12-29 18:29:31"
         }
     ]
 }
