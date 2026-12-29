@@ -1,0 +1,194 @@
+{
+    "papers": [
+        {
+            "title": "Artificial light at night reshapes day-night transcriptomics in Dascyllus aruanus damselfish.",
+            "link": "https://doi.org/10.1016/j.envpol.2026.129792",
+            "relevance_score": 3,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "It studies day-night transcriptomic disruption by artificial light in a fish brain, but it is non-human/non-mammalian, not metabolomics, and appears to use simple day-night contrasts rather than transferable rhythm-analysis methods.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Tryptophan Metabolism as a Systems Hub in Diabetes Mellitus: A Narrative Review of the Kynurenine-Indole-Serotonin Axis and Therapeutic Implications",
+            "link": "https://doi.org/10.4103/aam.aam_901_26",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This diabetes-focused narrative review mentions metabolomics and circadian misalignment in tryptophan metabolism but is not about mood disorders, rhythm detection, LC-MS processing, or longitudinal ML.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Heart-Brain Phase-Amplitude Coupling in Major Depression and Its Association with TMS Response",
+            "link": "https://doi.org/10.64898/2026.12.25.26371474",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this concerns electrophysiological coupling and TMS response in depression but lacks a circadian, molecular, metabolic, hormonal, omics, or relevant ML component.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Cognition, Inflammatory Markers, and Appetite Hormones in Depressed Adolescents With and Without Severe Loneliness.",
+            "link": "https://doi.org/10.1017/neu.2026.10111",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates biological marker work in depression involving inflammatory markers and appetite hormones, which is relevant background for mood-disorder biomarker biology but not circadian or metabolomics-specific.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Clinical markers associated with illness stages in bipolar disorder: Cross-sectional findings from the multicenter integrated BOARDING-PASS study.",
+            "link": "https://doi.org/10.1016/j.jad.2026.122890",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it is about bipolar disorder, the title suggests cross-sectional clinical staging markers rather than molecular, metabolic, hormonal, clock-related, or longitudinal-method work.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Plasma Proteomic Markers of Acute Tubular Injury in Left Ventricular Assist Device Recipients",
+            "link": "https://doi.org/10.1016/j.ekir.2026.107211",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a small longitudinal LC-MS/MS plasma proteomics study of kidney injury after LVAD implantation, but it does not address rhythm analysis, metabolomics processing/QC, mood disorders, or ML validation methods.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Robust Operator Learning via Scalable Huber Regression",
+            "link": "https://arxiv.org/abs/2612.44424v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It proposes a general robust vector-valued kernel regression method for structured outputs with image reconstruction and signal denoising examples, but not biomedical longitudinal time series or omics.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Recurrence-free quantum reservoir computing for time-series forecasting of chaotic dynamics from partial differential equations",
+            "link": "https://arxiv.org/abs/2612.43044v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is quantum reservoir forecasting of chaotic PDE dynamics and does not provide biomedical time-series evaluation, conventional temporal ML benchmarking, or omics relevance.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Counterfactual Advantage-Guided Thompson Sampling for High-Dimensional Feature Selection",
+            "link": "https://arxiv.org/abs/2612.42752v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper develops a general high-dimensional feature-selection algorithm with LOOCV scoring, but it is not focused on longitudinal biomedical data, leakage-aware validation, or metabolomics.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Comparative Analysis of Large-Scale SVM Solvers: Convergence, Resource Consumption, and Energy Footprint",
+            "link": "https://arxiv.org/abs/2612.42736v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This benchmarks optimisation solvers for linear SVMs and energy use, but it is not about longitudinal biomedical time series, small-cohort evaluation, or omics analysis.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "OpenPAL: An Open Pet and Animal Longitudinal Data Standard",
+            "link": "https://arxiv.org/abs/2612.42430v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It introduces a longitudinal animal-data standard with explicit identity-aware split rules, duplicate detection, and leakage checks, directly relevant to correct evaluation in repeated-measures cohorts.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Opinion-conviction decoupling explains late-campaign electoral swings and how socio-technical counter-strategies neutralize them",
+            "link": "https://arxiv.org/abs/2612.42423v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an electoral opinion-dynamics modelling paper with no biomedical, omics, circadian, or relevant time-series ML evaluation content.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Measurement-Efficient Strategy for an Adaptive Trotter Algorithm",
+            "link": "https://arxiv.org/abs/2612.41936v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a quantum simulation measurement-efficiency paper and is unrelated to biomedical omics, circadian rhythms, LC-MS processing, or longitudinal ML.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Many-Electron Shadow Molecular Dynamics",
+            "link": "https://arxiv.org/abs/2612.41577v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This concerns ab initio molecular dynamics algorithms rather than metabolomics, LC-MS data processing, circadian biology, mood disorders, or biomedical time-series ML.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Dimension Reduction for Comparison and Optimization",
+            "link": "https://arxiv.org/abs/2612.42036v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is theoretical work on dimension reduction for comparison and Pareto optimisation, with no biomedical longitudinal or omics connection.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Trial End Points and Natural History in Patients with Bardet-Biedl Syndrome Type 10",
+            "link": "https://doi.org/10.1016/j.xops.2026.101456",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It is a small longitudinal natural-history study of retinal degeneration endpoints, but it lacks metabolomics, circadian biology, mood-disorder biology, or ML validation methodology.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Behavioral predictors of affect and stress: A stochastic search variable selection analysis.",
+            "link": "https://doi.org/10.1177/13591053261518714",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, it appears to use variable selection for behavioural predictors of affect and stress, but there is no clear biological, circadian, omics, longitudinal-validation, or time-series ML contribution.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Learning Curve based Comparison of Machine Learning and Deep Learning Models for Cardiovascular Disease Classification",
+            "link": "https://www.semanticscholar.org/paper/e9a681ae1481526f27a154afba5ce731c8fe1004",
+            "relevance_score": 7,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares conventional ML and deep models on a biomedical tabular classification task using learning curves, a held-out patient test set, bootstrap intervals, and leakage-free cross-validation pipelines.",
+            "date_fetched": "2026-12-29 10:21:33"
+        },
+        {
+            "title": "Comparative Analysis of Machine Learning Models for Early Mortality Prediction in Heart Failure Patients",
+            "link": "https://doi.org/10.1109/ICIIBMS70799.2026.11842504",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It benchmarks standard classifiers on a small biomedical mortality dataset, explicitly removes a leakage-prone feature, and reports cross-validation and held-out performance, though it is cross-sectional rather than longitudinal.",
+            "date_fetched": "2026-12-29 10:21:33"
+        }
+    ]
+}
