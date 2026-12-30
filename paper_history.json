@@ -13959,6 +13959,146 @@
             "filtered": true,
             "reason": "This is a generic static biomedical classification comparison using protein biomarkers and does not address longitudinal time series, repeated-measures validation, metabolomics processing, or circadian biology.",
             "date_fetched": "2026-12-29 18:29:31"
+        },
+        {
+            "title": "HPGDB: an integrative functional genomics hub revealing clues for flower color change in &lt;i&gt;Hibiscus&lt;/i&gt;",
+            "link": "https://doi.org/10.3389/fpls.2026.1980202",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a plant genomics database with a diurnal flower-colour case study, but it does not present transferable circadian rhythm analysis, mammalian omics time courses, metabolomics processing, or longitudinal biomedical ML.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "From GWAS to single-cell, spatial, and &lt;i&gt;in vivo&lt;/i&gt; expression validation: BHLHE40 linking atopic dermatitis risk to circadian-associated transcriptional programs in skin",
+            "link": "https://doi.org/10.3389/fmed.2026.2032437",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it implicates the clock-related gene BHLHE40 using human skin GWAS, single-cell and spatial transcriptomics, it is not a time-course rhythm analysis study and is outside mood disorders or metabolomics.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Continuous video tracking reveals daily locomotor rhythms in the aphid pest Rhopalosiphum padi when feeding on an artificial diet",
+            "link": "https://doi.org/10.64898/2026.12.20.775611",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper uses video tracking and Lomb-Scargle periodograms for insect locomotor rhythms, but it is behavioural rather than omics-based and not a biomedical or mammalian time-series method paper.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Time-Restricted Feeding Modulates Cellular Stress Responses, Mitochondrial Regulation, and Circadian-Associated Transcription Across Distinct In Vitro Models",
+            "link": "https://doi.org/10.20944/preprints202612.2894.v1",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "This uses time-series RT-qPCR of clock genes to compare rhythmic transcription under feeding schedules in mammalian cell models, but it is in vitro and not metabolomics or a dedicated rhythm-analysis method.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Linking play and damaging behaviour to brain neurochemicals in pigs: An exploratory study on affective states.",
+            "link": "https://doi.org/10.1016/j.bbr.2026.116641",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It measures neurochemical correlates of behaviour in pigs with some conceptual relevance to affective mechanisms, but it lacks circadian, metabolomics, severe mental illness, or longitudinal ML content.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Astrocyte Mitochondria and Bipolar Disorder: Targets of Early Developmental Stress and Treatment Efficacy by Mood Stabilizers, Ketamine and Hallucinogenics",
+            "link": "https://doi.org/10.31083/fbl56433",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review concerns bipolar disorder pathophysiology with mitochondrial, cortisol, melatonergic and circadian-process links, but it is not an original circadian metabolomics or time-resolved biomarker study.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Differential profiles of autonomic dysfunction in patients with major depressive disorder and Schizophrenia: A confounder-adjusted study",
+            "link": "https://doi.org/10.1016/j.psychres.2026.117726",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "It compares physiological HRV biomarkers in major depression and schizophrenia with confounder adjustment, but it lacks circadian timing, metabolomics, hormonal measurements, or molecular clock content.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Association between breast milk PFAS concentrations and infant sleep",
+            "link": "https://doi.org/10.1016/j.sleep.2026.109461",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study combines LC-MS/MS PFAS exposure measurements with infant actigraphy-estimated sleep, but it is not about mood disorders, circadian omics, LC-MS metabolomics processing, or longitudinal ML methods.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+            "link": "https://arxiv.org/abs/2612.46307v1",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "This biomedical time-series ML paper explicitly uses leakage-free subject-wise stratified cross-validation with nested model selection and compares against classical and GNN baselines, making it relevant to repeated-measures evaluation.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Low-energy graviton scattering in Matrix theory: Locality, crossing symmetry and full rotational invariance",
+            "link": "https://arxiv.org/abs/2612.45425v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This theoretical physics paper on graviton scattering in Matrix theory has no connection to circadian biology, metabolomics, biomedical longitudinal ML, or LC-MS processing.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Anisotropic Growth of Gold Nanorods through Competition between Surface Adatom Migration and Crystalline Incorporation",
+            "link": "https://arxiv.org/abs/2612.47135v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This materials chemistry modelling study of gold nanorod growth is unrelated to circadian omics, mood disorders, LC-MS metabolomics workflows, or biomedical time-series ML.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Simulation-free calibration for detecting common structure in correlation-based PCA",
+            "link": "https://arxiv.org/abs/2612.45783v1",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The work proposes a statistical calibration for correlation-based PCA and notes failures on an open metabolomics dataset and under serial dependence, but it is not specifically LC-MS processing, rhythm analysis, or biomedical longitudinal ML validation.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Artificial intelligence-driven multi-omics and multi-modal integration: a new paradigm for precision diagnosis and treatment of cholangiocarcinoma",
+            "link": "https://doi.org/10.1016/j.tranon.2026.103160",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad review of AI-driven multi-omics and multimodal integration in cholangiocarcinoma, without longitudinal time-series modelling, circadian biology, metabolomics processing, or small-cohort validation focus.",
+            "date_fetched": "2026-12-30 10:16:45"
+        },
+        {
+            "title": "Single-sample estimates of circadian amplitude capture biological variation",
+            "link": "https://doi.org/10.64898/2026.12.17.774435",
+            "relevance_score": 8,
+            "matched_arc": "Arc 4",
+            "theme": "R5",
+            "filtered": false,
+            "reason": "RADIUS estimates circadian transcriptional amplitude from single omics samples using reference-space projection and validates against dense time series, making it highly relevant to circadian omics state modelling though focused on transcriptomics rather than metabolomics.",
+            "date_fetched": "2026-12-30 10:16:45"
         }
     ]
 }
