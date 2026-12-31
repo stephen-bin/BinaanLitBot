@@ -119,6 +119,126 @@
             "filtered": false,
             "reason": "It discusses model comparison, repeated cross-validation, imbalanced-class F1 optimisation and out-of-fold threshold selection for biomedical tabular prediction, but not grouped longitudinal evaluation.",
             "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "PER2 phosphorylation defines a molecular link between the circadian clock and mood regulation",
+            "link": "https://doi.org/10.64898/2026.12.21.775938",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "The title indicates molecular clock biology linking PER2 phosphorylation to mood regulation, but without an abstract it is unclear whether it studies bipolar disorder, depression, or human biological rhythms directly.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Mapping the Heterogeneous Circadian Landscape Across Human Peripheral Immune Cell Types Using Single-Cell Multi-Omics",
+            "link": "https://doi.org/10.1002/advs.79576",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "This is a high-temporal-resolution 24 h human single-cell multi-omics study identifying oscillating genes and proteins across immune cell types, directly relevant to circadian omics time-course analysis though not metabolomics.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Maternal or Biparental Pu-erh tea Consumption Attenuates the Intergeneration Transmission of Circadian Rhythm Disruption Risk via Gut Microbiota-Cinnabarinic Acid Axis",
+            "link": "https://doi.org/10.1016/j.phrs.2026.109872",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The mouse study concerns circadian disruption, microbiota, metabolites, and clock genes, but it does not present rhythm-detection methods, human mood-disorder biology, or LC-MS time-course processing.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Desafios terap\u00eauticos no manejo farmacol\u00f3gico da depress\u00e3o resistente",
+            "link": "https://doi.org/10.69849/yxy1d160",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review covers pharmacological management of treatment-resistant depression and only mentions biomarkers or lithium broadly, without circadian, metabolomic, longitudinal, or computational time-series content.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Medication adherence and quality of life in bipolar disorder: The roles of illness perception and chronotype",
+            "link": "https://europepmc.org/article/PMC/PMC13924742",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it involves bipolar disorder and chronotype, the title suggests a questionnaire or clinical association study without molecular, hormonal, metabolic, actigraphy-linked, or clock-mechanistic measurements.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Targeted metabolomic profiling of Ceratitis capitata: Unveiling the impact of gamma radiation and mating status to optimize the sterile insect technique.",
+            "link": "https://doi.org/10.1371/journal.pone.0364508",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an insect targeted LC-MS/MS metabolomics application about irradiation and mating status, with no circadian design, human relevance, time-course processing method, or longitudinal ML.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "SMPD1 Variant Spectrum and Biochemical Profiles in a Multiethnic Cohort of 55 Patients with Acid Sphingomyelinase Deficiency",
+            "link": "https://doi.org/10.3390/genes0004767859",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper uses LC-MS/MS biochemical markers for a lysosomal storage disorder cohort, but it lacks circadian, mood-disorder, time-course metabolomics processing, or longitudinal ML content.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Longitudinal mycotoxin exposure during pregnancy and birth outcomes in a cohort of Nigerian women",
+            "link": "https://doi.org/10.1016/j.envint.2026.110685",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This longitudinal LC-MS/MS biomonitoring study has repeated pregnancy samples, but it is an exposure-outcome application rather than a metabolomics processing, circadian rhythm, or biomedical time-series ML paper.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Indoor pollutant source apportionment in university building microenvironments during COVID-19: An integrated EFA-RFECV-SHAP approach",
+            "link": "https://doi.org/10.1016/j.buildenv.2026.115761",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The study applies feature selection and SHAP to indoor air-quality measurements, but it is not biomedical, circadian, omics-based, longitudinal time-series modelling, or validation guidance.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "Multi-cohort analysis identifies candidate adipose-to-liver signals associated with MASLD severity",
+            "link": "https://doi.org/10.1016/j.isci.2026.118519",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This multi-cohort transcriptomic analysis of adipose-liver signalling in MASLD has omics content but no circadian time course, mood-disorder focus, LC-MS processing method, or longitudinal ML evaluation.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "An Intelligent Personal Monitoring System for Detecting Abnormal Body Temperature Patterns in Infants",
+            "link": "https://doi.org/10.58346/jowua.2026.i4.442",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "This biomedical wearable time-series study uses an individual circadian baseline and cumulative-sum anomaly rule and compares it with an LSTM autoencoder, making it useful background on simple baselines versus deep models in small repeated monitoring data.",
+            "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "BulkBridge: a unified framework for decoding bulk transcriptomes into proteomes using contextual gene representations",
+            "link": "https://doi.org/10.64898/2026.12.17.774781",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests an omics representation-learning framework for transcriptome-to-proteome decoding, but there is no indication of circadian rhythms, mood disorders, metabolomics processing, or longitudinal time-series modelling.",
+            "date_fetched": "2026-12-31 18:22:44"
         }
     ]
 }
