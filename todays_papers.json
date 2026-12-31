@@ -1,0 +1,124 @@
+{
+    "papers": [
+        {
+            "title": "Measurement of Human Body Season by Blood Metabolite Calendar.",
+            "link": "https://doi.org/10.1177/07487304261518366",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests temporal blood metabolomics, but it concerns seasonal rather than circadian or diurnal rhythms and no abstract is available to show transferable rhythm-analysis methods.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Phospholipase D-mediated phospholipid hydrolysis regulates circadian clock period in Arabidopsis.",
+            "link": "https://doi.org/10.1016/j.jbc.2026.113903",
+            "relevance_score": 4,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": true,
+            "reason": "It links lipidomic changes to circadian period, but the system is Arabidopsis and the abstract offers mechanistic biology rather than a transferable human omics rhythm-analysis method.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Optimal photoperiod improves growth and muscle quality of largemouth bass (Micropterus salmoides) by modulating muscle metabolism and gut microbiota.",
+            "link": "https://doi.org/10.1016/j.foodchem.2026.152875",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title mentions photoperiod and metabolism in fish aquaculture, but there is no evidence of circadian omics rhythm analysis, human metabolomics, mood disorder biology, or relevant ML evaluation.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Transcriptomics Analysis Reveals Circadian Oscillator Decoupling and Activator-Repressor Imbalance in the Alzheimer's Entorhinal Cortex",
+            "link": "https://europepmc.org/article/MED/43256370",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it analyses clock-gene dysregulation in human Alzheimer's transcriptomics, it is not a time-course rhythm-detection study and is outside mood disorders and metabolomics.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.",
+            "link": "https://doi.org/10.1002/jcph.70306",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "A first-in-human pharmacokinetic and pharmacodynamic drug study has no clear connection to circadian omics, LC-MS metabolomics processing, mood-disorder clock biology, or longitudinal ML methods.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Analysis of Dementia Risks and Biomarker Differences Between Early-Onset and Late-Onset Depression Patients With Age Matching",
+            "link": "https://doi.org/10.31083/ap50936",
+            "relevance_score": 4,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "It studies peripheral molecular biomarkers in major depressive disorder, but the biomarkers are dementia-related amyloid, tau and GFAP rather than circadian, hormonal, metabolomic or lipidomic measures.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Multivariate Hematological Dispersion in Bipolar Disorder: A Mahalanobis Distance-Based Approach to Routine Blood Cell Profiles",
+            "link": "https://doi.org/10.31083/ap58110",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It is biological biomarker work in bipolar disorder using multivariate routine blood-cell profiles, but it lacks circadian timing, metabolomics, lipidomics or longitudinal sampling.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Shared Plasma Metabolic Disturbances in Adolescent Autism Spectrum Disorder and Major Depressive Disorder",
+            "link": "https://doi.org/10.31083/ap51602",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It uses targeted plasma metabolomics and penalized logistic regression to identify metabolic biomarkers in major depressive disorder, but it is cross-sectional and not circadian or bipolar-focused.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+            "link": "https://arxiv.org/abs/2612.48856v1",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": true,
+            "reason": "It addresses reproducible biomedical ML evaluation through shared datasets, fixed execution and leaderboards, but it is centred on biomedical imaging rather than longitudinal biomedical time series.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Rare-species loss as a boundary-class transition in noisy Lotka-Volterra communities",
+            "link": "https://arxiv.org/abs/2612.47701v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is an ecological stochastic Lotka-Volterra and biodiversity time-series study, not circadian omics, biomedical metabolomics processing, mood-disorder biology, or relevant biomedical ML validation.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Physiology-Aware Machine Learning for Diabetes Risk Prediction and Robustness Assessment",
+            "link": "https://doi.org/10.1016/j.inhs.2026.100148",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It compares conventional biomedical risk-prediction models with calibration, parsimony and robustness assessment, useful as ML evaluation background but not longitudinal or repeated-measures time-series work.",
+            "date_fetched": "2026-12-31 10:03:32"
+        },
+        {
+            "title": "Effect of Optuna Tuning and Out-of-Fold Threshold Selection on a Neural Network for Diabetes Risk Screening",
+            "link": "https://doi.org/10.32664/smatika.v16i04.2676",
+            "relevance_score": 5,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "It discusses model comparison, repeated cross-validation, imbalanced-class F1 optimisation and out-of-fold threshold selection for biomedical tabular prediction, but not grouped longitudinal evaluation.",
+            "date_fetched": "2026-12-31 10:03:32"
+        }
+    ]
+}
