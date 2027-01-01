@@ -14439,6 +14439,396 @@
             "filtered": true,
             "reason": "The title suggests an omics representation-learning framework for transcriptome-to-proteome decoding, but there is no indication of circadian rhythms, mood disorders, metabolomics processing, or longitudinal time-series modelling.",
             "date_fetched": "2026-12-31 18:22:44"
+        },
+        {
+            "title": "The Lifestyle Metabolome of Healthy Ageing: Integrating Lifestyle Signatures for Biomarker Discovery and Precision Prevention",
+            "link": "https://doi.org/10.3390/metabo0004763227",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad narrative review of lifestyle-related metabolomic signatures in ageing and mentions sleep and circadian rhythms, but it lacks a usable rhythm time-series method, mood-disorder focus, or LC-MS processing guidance.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Circadian clock regulation in ornamental plants: Implications for flowering control, quality, and production systems",
+            "link": "https://doi.org/10.55257/ethabd.2063137",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it discusses circadian regulation, it is a plant production review focused on ornamental crops rather than transferable omics rhythm analysis or human biomedical rhythms.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "The Unique Mineralization of Thallium and Its Relationship with Gold Mineralization at the Khokhoy Deposit (Aldan Shield, Russia)",
+            "link": "https://doi.org/10.3390/min0004732227",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a mineralogy and ore-deposit geochemistry paper with no biomedical, metabolomics, circadian, or longitudinal ML relevance.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "REVISITING THE GUT\u2013BRAIN AXIS THROUGH AYURVEDA: IMPLICATIONS FOR FUNCTIONAL GASTROINTESTINAL AND STRESS-RELATED DISORDERS",
+            "link": "https://doi.org/10.67440/ahj.vi.5235",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad integrative review of Ayurveda and gut\u2013brain concepts with only passing mention of circadian regulation and no omics time series, severe mental illness biology, or computational method.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Testicular lipid metabolism in male reproductive dysfunction: a narrative review of cell-specific mechanisms and translational challenges",
+            "link": "https://doi.org/10.21037/tau-2026-0826",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This review concerns testicular lipid metabolism and male infertility, with only a minor mention of circadian regulation and no relevant rhythm analysis, psychiatric, or LC-MS processing component.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "A reference-calibrated snapshot framework for per-cell circadian amplitude reveals cell-type-resolved clock damping in human diabetic islets",
+            "link": "https://doi.org/10.64898/2026.12.29.776307",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "It introduces and validates a computational framework for estimating circadian amplitude from single-cell transcriptomic snapshots using time-resolved references and cosinor-style validation, making it relevant to omics rhythm modelling even though it is not metabolomics or mood-disorder data.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Metabolic differentiation of Dendrobium officinale stems from different geographical origins, associations with environmental factors, and in vitro antioxidant capacity",
+            "link": "https://doi.org/10.21203/rs.3.rs-11812249/v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is plant metabolomics for geographical origin and antioxidant capacity, with no circadian time course, human relevance, or LC-MS processing method.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "The Gut\u2013Brain Axis Interplay: How Microbiota-Derived Metabolites Influence Neuropharmacological Responses in Treatment-Resistant Depression",
+            "link": "https://doi.org/10.5530/ijopp.20270090",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review discusses microbial metabolites, kynurenine products, bile acids, inflammation, and antidepressant response in treatment-resistant depression, giving mood-disorder metabolic background but no circadian or time-resolved omics method.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Video Head Impulse and Suppression Head Impulse Tests of Vestibular Function in Remitted Bipolar I Disorder.",
+            "link": "https://doi.org/10.1111/bdi.70261",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title indicates a bipolar disorder clinical physiology study, but without molecular, metabolic, hormonal, clock-related, or omics content it does not fit the specified mood-disorder biology arc.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Peripheral monocytes in major depressive disorder: molecular and functional evidence of inflammatory dysregulation.",
+            "link": "https://doi.org/10.1080/17501911.2026.2784673",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "From the title, this appears to cover molecular and functional immune dysregulation in major depressive disorder, relevant as mood-disorder biology but without evidence of circadian or metabolomics data in the abstract.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Epigenetic Modifiers as Emerging Drug Targets in CNS Disorders: Mechanisms and Therapeutic Prospects Across Cognitive, Mood, Neurodegenerative, and Neurodevelopmental Conditions.",
+            "link": "https://doi.org/10.2174/0115672026521853261219054625",
+            "relevance_score": 3,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title suggests a broad molecular review that includes mood disorders, but it is not specific to bipolar disorder, depression rhythms, metabolism, or circadian mechanisms.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Lithium Chloride-Mediated Cytoprotection in Neuronal and Glial Cell Models of Ischemia is Associated with Cell-Specific Changes in Mitochondrial Membrane Potential and Lysosomal Status",
+            "link": "https://doi.org/10.15360/1813-9779-2027-1-2740",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although lithium is relevant to bipolar disorder in other contexts, this cell-culture ischemia study focuses on cytoprotection, mitochondrial potential, and lysosomes without mood-disorder or circadian-clock relevance.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "The relationship between vitamin D levels and the severity of symptoms in hospitalized patients with severe mental illnesses",
+            "link": "https://doi.org/10.63909/turkjclinres.00095",
+            "relevance_score": 6,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "It measures serum vitamin D in schizophrenia-spectrum and bipolar disorder in relation to symptom severity, making it a biological severe-mental-illness biomarker study, though not circadian or metabolomics-focused.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Enhancing Glycerophospholipid Characterization in COVID-19 Patient Plasma by Combining Nanoflow Liquid Chromatography with Ultraviolet Photodissociation Mass Spectrometry.",
+            "link": "https://doi.org/10.1021/acs.analchem.6c03113",
+            "relevance_score": 3,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": true,
+            "reason": "The title indicates an LC-MS/MS analytical method for lipid characterization and annotation, but with no abstract evidence of time-course design, LC-IM-MS, drift correction, or metabolomics workflow QC.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Occurrence of current-use pesticide residues in the urine of pregnant women from southern Brazil assessed by QuEChERS extraction and LC-MS/MS.",
+            "link": "https://doi.org/10.1080/03601234.2026.2783597",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This appears to be a targeted exposure measurement study using LC-MS/MS, not metabolomics processing, time-course analysis, or psychiatric/circadian biology.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Reference intervals for serum Vitamin C and 5-methyltetrahydrofolate in children aged 1\u201311 years in Henan",
+            "link": "https://doi.org/10.3389/fnut.2026.1898225",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This LC-MS/MS reference-interval study for pediatric vitamins includes temporal validation of a cohort but no metabolomics time-course processing, circadian analysis, or longitudinal ML method.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+            "link": "https://arxiv.org/abs/2612.51164v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a Bayesian inversion method for hydrology and physics-based simulators, with no biomedical time series, omics, circadian, or relevant ML evaluation component.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Twist-3 effects of the beam single spin asymmetry $A_{LU}^{\\sin \u03c6_h}$ in SIDIS process",
+            "link": "https://arxiv.org/abs/2612.50121v1",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a particle/nuclear physics paper on spin asymmetry in SIDIS and is unrelated to the PhD or BioTimeLab topics.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Addressing Selection Bias in Stepped Wedge Designs: Application to a Pragmatic Trial for Managing Posttraumatic Stress Disorder",
+            "link": "https://arxiv.org/abs/2612.49564v1",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It addresses selection bias, missing data, small-sample corrections, and valid inference in a clustered longitudinal pragmatic PTSD trial, which is useful background for leakage and evaluation issues in structured biomedical cohorts despite not being ML or omics.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "An attentive multi-branch deep learning framework for EEG-based classification of Alzheimer\u2019s disease, frontotemporal dementia, and cognitively normal subjects with subject-independent validation",
+            "link": "https://doi.org/10.1016/j.ibmed.2026.100561",
+            "relevance_score": 9,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It directly contrasts subject-overlapping segment-level evaluation with subject-independent grouped cross-validation in a small biomedical repeated-segment dataset, illustrating leakage and realistic performance estimation for unseen individuals.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "XDOF-3D solid finite elements with arbitrary shape functions for different displacement components",
+            "link": "https://doi.org/10.1016/j.rineng.2026.114968",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a structural engineering finite-element formulation paper with no biomedical, circadian, omics, or longitudinal ML relevance.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Do scenario generators preserve financial risk structure? Evidence from intraday equity returns",
+            "link": "https://doi.org/10.1016/j.finr.2026.100211",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a finance scenario-generation study on intraday equity returns, which falls under the hard exclusion for finance forecasting or risk modelling rather than a general time-series benchmark.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Leveraging large language model embeddings for node semantic enrichment in drug repositioning link prediction",
+            "link": "https://doi.org/10.1016/j.ibmed.2026.100567",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is static graph-based drug repositioning with LLM embeddings and cross-validation, not longitudinal biomedical time-series modelling, rhythm analysis, or metabolomics processing.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Seismic performance of CFRP-reinforced concrete columns: A finite element parametric study",
+            "link": "https://doi.org/10.12989/eas.2027.32.1.02",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a civil engineering finite-element study of reinforced concrete columns and is unrelated to biomedical omics, circadian biology, or ML for biomedical time series.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Biological age for cardiovascular risk stratification in prediabetes: a machine learning-based validation study using CHARLS and NHANES",
+            "link": "https://doi.org/10.1016/j.heliyon.2026.e45950",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R1",
+            "filtered": false,
+            "reason": "It uses leakage-free training, held-out testing, external zero-retraining validation, PR-AUC and calibration metrics in biomedical risk prediction, making it useful evaluation background though not a repeated-measures time-series or omics study.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "AI Assisted Sustainable Design Management and Innovation Capability among GDM Students in Bangladesh",
+            "link": "https://doi.org/10.64907/xkmf.v7i1.jfis.3",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a survey of generative AI expectations in design education and does not address biomedical time series, omics rhythms, metabolomics processing, or relevant validation methods.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "CRAFT: Contrastive learning with parameter-efficient fine-tuning for multi-label factor identification in small-sample UAS accident reports",
+            "link": "https://doi.org/10.1016/j.aap.2026.108867",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses report-level cross-validation on a small corpus, it is an NLP method for aviation accident narratives rather than biomedical longitudinal time series or metabolomics.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Integrated High Dose Rate (HDR) Brachytherapy for Recurrent Buccal Carcinoma: Combining Interstitial and Custom, Monoblock, Lead Shielded Appliance",
+            "link": "https://doi.org/10.1111/scd.70321",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This clinical brachytherapy case report has no computational, circadian, metabolomics, or longitudinal machine-learning component.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "From Planimetry to Pathology: A Porcine Full-Thickness Burn Model to Evaluate Regenerative Skin Therapies",
+            "link": "https://doi.org/10.1007/978-1-0716-5614-3_26",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The chapter describes longitudinal wound assessment in a porcine model, but lacks omics, circadian analysis, LC-MS processing, or relevant biomedical time-series ML methodology.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+            "link": "https://arxiv.org/abs/2612.50396v1",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This multi-omics Transformer predicts cytokine perturbation responses across modalities, but it is not focused on longitudinal time series, circadian biology, metabolomics LC-MS processing, or phase/state prediction.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "AI-driven pangenomics, metabolomics and temporal dynamics for next-generation crop breeding.",
+            "link": "https://doi.org/10.1093/jxb/erag647",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "From the title only, this appears to concern crop breeding with metabolomics and temporal dynamics, but there is no clear human or mammalian circadian omics method or biomedical time-series evaluation.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Life From the Yeast End",
+            "link": "https://doi.org/10.1093/femsyr/foag074",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This autobiographical yeast research article only mentions metabolomics historically and provides no relevant method or data for circadian metabolomics, LC-MS processing, or biomedical time-series ML.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "ARTIFICIAL INTELLIGENCE IN AGRICULTURE: FROM PRECISION FARMING TO AI-ENABLED CROP IMPROVEMENT AND CLIMATE-RESILIENT AGRICULTURE",
+            "link": "https://doi.org/10.68525/ijgrd1046",
+            "relevance_score": 0,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad agriculture AI review focused on farming, crop improvement, and remote sensing, without transferable circadian omics or biomedical longitudinal time-series methodology.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Artificial Intelligence and Deep Learning Approaches in Genome-Wide Association Studies",
+            "link": "https://doi.org/10.1007/978-1-0716-5695-2_6",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The chapter reviews AI methods for GWAS and variant prioritisation, but it is not about longitudinal biomedical time series, repeated-measures validation, metabolomics processing, or circadian rhythms.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Multi-Task Learning for Precision Medicine: Architectures, Applications, and Future Directions",
+            "link": "https://doi.org/10.1007/978-1-0716-5695-2_11",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "This precision-medicine review discusses multi-task learning for scarce high-dimensional biomedical data and the need for standardised benchmarks, making it weakly relevant to small-sample biomedical ML evaluation but not specific to longitudinal time series.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Annotating Tandem Mass Spectra in Metabolomics with DreaMS and MassSpecGym",
+            "link": "https://doi.org/10.1007/978-1-0716-5519-1_14",
+            "relevance_score": 7,
+            "matched_arc": "Arc 3",
+            "theme": "",
+            "filtered": false,
+            "reason": "This provides a practical untargeted metabolomics MS/MS annotation workflow using DreaMS and MassSpecGym, directly relevant to feature annotation even though it is not specific to time-course LC-IM-MS.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Toward Continuous Monitoring: Biosensor Technologies for Capturing Cortisol Dynamics",
+            "link": "https://doi.org/10.1016/j.cpnec.2026.100409",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The review concerns continuous cortisol biosensing and circadian endocrine dynamics, but it lacks mood-disorder biology, omics, LC-MS processing, or a concrete longitudinal ML method.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Sparsity-Driven Uncertainty in Synthetic Clinical Data: Implications for Generative Models and Evaluation Practices",
+            "link": "https://doi.org/10.1109/ISAS70650.2026.11844693",
+            "relevance_score": 6,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": false,
+            "reason": "This biomedical ML evaluation study examines small training subsets, calibration, uncertainty, and minority-class detection, which is useful background for robust evaluation in small cohorts despite not being longitudinal.",
+            "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "A Comprehensive Assessment of Mining Accident Severity Using Machine Learning Methods",
+            "link": "https://doi.org/10.22541/au.175473364.44826283/v1",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a static machine-learning classification study of mining accident severity and lacks biomedical data, longitudinal structure, circadian rhythms, or transferable evaluation guidance beyond routine metrics.",
+            "date_fetched": "2027-01-01 10:33:55"
         }
     ]
 }
