@@ -14829,6 +14829,126 @@
             "filtered": true,
             "reason": "This is a static machine-learning classification study of mining accident severity and lacks biomedical data, longitudinal structure, circadian rhythms, or transferable evaluation guidance beyond routine metrics.",
             "date_fetched": "2027-01-01 10:33:55"
+        },
+        {
+            "title": "Hepatic FBXO21 integrates nutritional and circadian dynamics to control glucose homeostasis",
+            "link": "https://doi.org/10.1126/sciadv.aej6797",
+            "relevance_score": 5,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "Mammalian liver proteomics and metabolomics are linked to fasting-feeding and circadian cues, but the abstract is mainly mechanistic glucose biology rather than a transferable rhythm-analysis method or human metabolomics study.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Neurobehavioral effects of chronic 2,2,2-trifluoroethyl 1-(1-phenylethyl)-1H-imidazole-5-carboxylate (TFET) exposure in adult zebrafish: evidence from mirror attack test, novel object exploration, transcriptomics, and metabolomics",
+            "link": "https://doi.org/10.1016/j.taap.2026.118158",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Although it uses transcriptomics and metabolomics and reports enrichment of circadian regulation pathways, it is a zebrafish toxicology exposure study without rhythm time-series methods, mammalian relevance, or mood-disorder biology.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Skeletal muscle as a neuroendocrine-immune Interface in healthy ageing and Alzheimer's disease: Bidirectional neuroendocrine Signalling and Immunometabolic crosstalk",
+            "link": "https://doi.org/10.1016/j.yfrne.2026.101318",
+            "relevance_score": 1,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "This is a broad ageing and Alzheimer's disease review with only passing mention of circadian timing and proteomics, and it lacks omics rhythm methods, LC-MS processing, mood-disorder focus, or longitudinal ML.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "In vivo circadian gene expression in paediatric asthma.",
+            "link": "https://doi.org/10.1136/thorax-2025-224560",
+            "relevance_score": 8,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "The study applies CYCLOPS inferred circadian ordering and compareRhythms cosinor analysis to human RNA-seq data, making it a relevant example of computational circadian omics analysis even though it is transcriptomics in asthma rather than metabolomics or mood disorder.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Living on Borrowed Time: Exercise Training Reprograms Circadian Clocks in Muscle and Liver of Very Old Mice.",
+            "link": "https://doi.org/10.1093/geroni/igag127.1390",
+            "relevance_score": 7,
+            "matched_arc": "Arc 1",
+            "theme": "",
+            "filtered": false,
+            "reason": "This mouse 24-hour transcriptome time-course uses RAIN to quantify rhythmic genes across age and exercise conditions, providing a transferable mammalian circadian omics analysis example.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Circadian Rest/Activity Rhythms and Blood Biomarkers of Alzheimer\u2019s Disease and Related Dementias",
+            "link": "https://doi.org/10.1093/geroni/igag127.1783",
+            "relevance_score": 3,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "It uses cosinor and non-parametric actigraphy rhythm metrics with dementia blood biomarkers, but it is not an omics time-course, mood-disorder molecular study, LC-MS workflow, or ML evaluation paper.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Sleep Regularity and Rest-Activity Rhythms as Emerging Digital Biomarkers of Mild Cognitive Impairment",
+            "link": "https://doi.org/10.1093/geroni/igag127.4238",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The paper analyzes actigraphy-derived rest-activity and sleep regularity metrics in mild cognitive impairment, but lacks molecular measurements, mood-disorder biology, metabolomics processing, or longitudinal ML methodology.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Transcranial direct current stimulation in major depressive disorder: A review of efficacy, optimization, and clinical utility",
+            "link": "https://doi.org/10.67731/ijbs.102.0001",
+            "relevance_score": 2,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "Despite focusing on major depressive disorder, this is a clinical tDCS treatment review without molecular, metabolic, hormonal, clock-related, omics, or longitudinal ML content.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Decoding the Microbiota\u2013Gut\u2013Immune\u2013Brain Axis: Dietary Modulation, Microbial Therapies, and Neurobehavioral Health Across the Lifespan",
+            "link": "https://doi.org/10.1155/sci5/1458965",
+            "relevance_score": 5,
+            "matched_arc": "Arc 2",
+            "theme": "",
+            "filtered": false,
+            "reason": "This review covers biological and metabolic mechanisms linking gut microbiota, microbial metabolites such as SCFAs, inflammation, anxiety and depression, but it is broad background rather than circadian or bipolar metabolomics.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Intraday and interday variations of uromodulin in serum and urine: An exploratory prospective study on sampling standardization",
+            "link": "https://doi.org/10.1016/j.plabm.2026.e00573",
+            "relevance_score": 4,
+            "matched_arc": "None",
+            "theme": "",
+            "filtered": true,
+            "reason": "The serial 24-hour and multi-day sampling design with CV and ICC estimates is useful background for within-person biomarker variability, but it is not omics, LC-MS processing, rhythm detection, mood disorder biology, or ML.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "Heart Disease Prediction Using Gradient Boosting, AdaBoost, and XGBoost: Robust Ensemble Learning for Improved Diagnostic Accuracy",
+            "link": "https://www.semanticscholar.org/paper/0fca6900f9fc8be3892b0352048446cc293fbfc4",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "It compares conventional ensemble baselines with standard classification metrics for a biomedical prediction task, but appears to use static heart-disease data and lacks repeated-measures, participant-level validation, or time-series modelling.",
+            "date_fetched": "2027-01-02 09:50:37"
+        },
+        {
+            "title": "A Comprehensive Review on Predicting Heart Failure with Ensemble Learning: Integrating Environmental Variables and Health Perspectives",
+            "link": "https://www.semanticscholar.org/paper/44899ad841fb584c8beb9d7b42657a2bd3172377",
+            "relevance_score": 4,
+            "matched_arc": "Arc 4",
+            "theme": "R2",
+            "filtered": true,
+            "reason": "This review summarizes ensemble ML baselines, imbalance and feature-selection issues for heart-failure prediction, but it is not focused on longitudinal biomedical time series or leakage-aware evaluation in repeated-measures cohorts.",
+            "date_fetched": "2027-01-02 09:50:37"
         }
     ]
 }
